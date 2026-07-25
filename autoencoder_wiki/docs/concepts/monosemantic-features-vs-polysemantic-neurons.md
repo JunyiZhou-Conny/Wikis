@@ -11,6 +11,7 @@ tags:
 distilled_from:
   - "[[2023-bricken-towards-monosemanticity]]"
   - "[[2006-hinton-deep-autoencoder]]"
+  - "[[2025-marks-sparse-feature-circuits]]"
 ---
 
 # Monosemantic features vs polysemantic neurons
@@ -42,4 +43,6 @@ features ([[2023-bricken-towards-monosemanticity]]).
 - introduces [[2023-bricken-towards-monosemanticity]] — SAEs as a practical route to monosemantic features in LM MLPs
 - background-for [[2006-hinton-deep-autoencoder]] — bottleneck codes are useful representations, not a claim of monosemantic neurons
 - applies [[sparse-autoencoder-dictionary-learning]] — the decomposition method that targets this distinction
+- applies [[2025-marks-sparse-feature-circuits]] — feature vs neuron bake-off inside faithful circuits and SHIFT editing
 - contrasts [[passive-latent-dimensions]] — mixed-but-active neurons vs collapsed unused latent axes
+- background-for [[sparse-feature-circuits]] — monosemantic units are what make feature circuits editable by humans
