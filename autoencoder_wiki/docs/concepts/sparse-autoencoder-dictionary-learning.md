@@ -11,6 +11,7 @@ tags:
 distilled_from:
   - "[[2023-bricken-towards-monosemanticity]]"
   - "[[2006-hinton-deep-autoencoder]]"
+  - "[[2025-marks-sparse-feature-circuits]]"
 ---
 
 # Sparse autoencoder as weak dictionary learning
@@ -43,4 +44,5 @@ interpretability of language-model MLPs ([[2023-bricken-towards-monosemanticity]
 - introduces [[2023-bricken-towards-monosemanticity]] — detailed SAE success on a 512-neuron MLP LM
 - extends [[2006-hinton-deep-autoencoder]] — same reconstructive AE skeleton, opposite capacity regime (overcomplete + sparse vs bottleneck)
 - background-for [[monosemantic-features-vs-polysemantic-neurons]] — the tool used to obtain monosemantic units
+- background-for [[sparse-feature-circuits]] — dictionaries become the node vocabulary for IE-scored causal graphs ([[2025-marks-sparse-feature-circuits]])
 - contrasts [[linear-autoencoder-pca-equivalence]] — ordered PCA/LAE axes vs overcomplete sparse dictionary atoms
