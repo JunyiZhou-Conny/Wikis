@@ -12,6 +12,7 @@ distilled_from:
   - "[[2023-bunne-cellot-neural-ot]]"
   - "[[2019-peyre-computational-optimal-transport]]"
   - "[[2023-korotin-neural-optimal-transport]]"
+  - "[[2020-makkuva-icnn-optimal-transport]]"
 ---
 
 # Wasserstein distance
@@ -28,7 +29,8 @@ as a loss/geometry in generative modeling, alignment, and single-cell trajectory
 ## Details
 
 - W₂ (squared-Euclidean cost) is the case used by most ML work, including neural OT
-  ([[2023-bunne-cellot-neural-ot]], [[2023-korotin-neural-optimal-transport]]).
+  ([[2020-makkuva-icnn-optimal-transport]], [[2023-bunne-cellot-neural-ot]],
+  [[2023-korotin-neural-optimal-transport]]).
 - Computing it exactly is an LP; entropic regularization gives the fast **Sinkhorn distance**
   surrogate ([[2013-cuturi-sinkhorn-distances]]).
 - Full definitions, metric properties, and geodesics: [[2019-peyre-computational-optimal-transport]].
@@ -36,6 +38,7 @@ as a loss/geometry in generative modeling, alignment, and single-cell trajectory
 ## Related
 
 - background-for [[2013-cuturi-sinkhorn-distances]] — the smoothed, fast approximation
+- applies [[2020-makkuva-icnn-optimal-transport]] — learns unregularized \(W_2\) maps via ICNN dual
 - applies [[2023-bunne-cellot-neural-ot]] — optimizes the W₂ dual with neural potentials
 - applies [[2023-korotin-neural-optimal-transport]] — learns W₂ / γ-weak quadratic maps and plans
 - introduces [[2019-peyre-computational-optimal-transport]] — reference definitions and properties
