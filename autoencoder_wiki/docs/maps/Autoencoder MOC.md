@@ -14,6 +14,9 @@ Single-cell VAE / autoencoder topic index.
 
 - [[2006-hinton-deep-autoencoder]] — the original **deep autoencoder** (encoder/decoder/bottleneck, beats PCA). Tier A. Root of the general-AE thread.
 - [[2013-kingma-vae]] — the original **VAE** (reparameterization trick, ELBO). Tier A. Root of the VAE thread below.
+- [[2017-oord-vq-vae]] — **VQ-VAE** (discrete codebook latents + commitment loss; PixelCNN/WaveNet prior). Tier A. Classic discrete fork off the VAE.
+
+Concept: [[vector-quantized-vae]] — hard VQ bottleneck instead of continuous reparameterized latents
 
 ### Perturbation prediction stack (refs 12–14)
 
@@ -68,6 +71,7 @@ Concepts: [[choosing-latent-dimension]] · [[linear-autoencoder-pca-equivalence]
 - [[latent-arithmetic-vs-global-shift]]
 - [[sparse-autoencoder-dictionary-learning]]
 - [[monosemantic-features-vs-polysemantic-neurons]]
+- [[vector-quantized-vae]]
 
 ### Sparse autoencoders & monosemantic features (2026-07-10)
 
