@@ -71,6 +71,7 @@ one-to-many) with a single \(\gamma\) knob controlling conditional diversity.
 - applies [[monge-kantorovich-formulations]] — dual weak/strong OT; stochastic maps realize Kantorovich plans
 - background-for [[wasserstein-distance]] — \(\mathbb{W}_2\) and \(\gamma\)-weak quadratic costs as the working geometry
 - extends [[2023-bunne-cellot-neural-ot]] — method-level neural OT (stochastic plans, weak costs) vs CellOT's ICNN Monge maps for single-cell
+- extends [[2020-makkuva-icnn-optimal-transport]] — generalizes beyond ICNN Brenier maps to weak costs and stochastic plans \(T(x,z)\)
 - benchmarks [[2019-yang-scalable-unbalanced-ot-gans]] — sibling neural transport-map learner; NOT targets balanced weak/strong OT rather than unbalanced mass scaling
 - [[Sources MOC]]
 - [[Optimal Transport MOC]]

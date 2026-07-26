@@ -12,6 +12,7 @@ distilled_from:
   - "[[2023-bunne-cellot-neural-ot]]"
   - "[[2019-yang-scalable-unbalanced-ot-gans]]"
   - "[[2023-korotin-neural-optimal-transport]]"
+  - "[[2020-makkuva-icnn-optimal-transport]]"
 ---
 
 # Neural optimal transport
@@ -28,9 +29,10 @@ generative modeling, unpaired translation, and single-cell perturbation predicti
 
 ## Details
 
-- **Dual-potential approach:** learn convex potentials (e.g. via **input-convex neural networks**)
-  and recover the Monge map as their gradient; trained as a max–min over two ICNNs
-  ([[2023-bunne-cellot-neural-ot]]).
+- **Dual-potential / ICNN approach:** learn convex Kantorovich potentials with **input-convex
+  neural networks** and recover the Monge map as \(\nabla g\); Makkuva et al. give the canonical
+  max–min formulation ([[2020-makkuva-icnn-optimal-transport]]), which CellOT applies to
+  single-cell perturbations ([[2023-bunne-cellot-neural-ot]]).
 - **Adversarial / maximin map approach:** learn a transport map (and, for unbalanced OT, a scaling
   factor) with GAN-style or dual-maximin updates ([[2019-yang-scalable-unbalanced-ot-gans]],
   [[2023-korotin-neural-optimal-transport]]). Korotin et al. cover **weak** costs and stochastic
@@ -40,7 +42,8 @@ generative modeling, unpaired translation, and single-cell perturbation predicti
 
 ## Related
 
-- introduces [[2023-bunne-cellot-neural-ot]] — ICNN dual potentials → Monge map
+- introduces [[2020-makkuva-icnn-optimal-transport]] — ICNN maximin dual → Brenier \(W_2\) map
+- introduces [[2023-bunne-cellot-neural-ot]] — applies the ICNN dual to single-cell perturbation maps
 - applies [[2019-yang-scalable-unbalanced-ot-gans]] — GAN-style neural solver, extended to unbalanced OT
 - introduces [[2023-korotin-neural-optimal-transport]] — maximin neural solver for strong/weak OT plans
 - extends [[monge-kantorovich-formulations]] — a neural parameterization of the OT dual

@@ -62,6 +62,7 @@ cells and patients.
 - applies [[monge-kantorovich-formulations]] — parameterizes the Kantorovich dual to recover a Monge map
 - introduces [[neural-optimal-transport]] — ICNN dual potentials as a scalable OT-map solver
 - background-for [[wasserstein-distance]] — the W₂ objective whose dual it optimizes
+- extends [[2020-makkuva-icnn-optimal-transport]] — applies Makkuva's ICNN maximin dual to unpaired single-cell maps
 - benchmarks [[2019-yang-scalable-unbalanced-ot-gans]] — sibling neural-OT approach; motivates unbalanced extensions for growth/death
 - extends [[2013-cuturi-sinkhorn-distances]] — cites entropic OT as the fast discrete solver it replaces with a neural dual
 - [[Sources MOC]]
