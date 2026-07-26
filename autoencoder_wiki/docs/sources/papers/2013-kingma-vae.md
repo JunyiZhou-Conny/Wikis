@@ -60,5 +60,7 @@ is the **variational autoencoder**.
 - introduces [[vae-elbo-scrna-count-models]] — the ELBO / KL objective these count models adapt
 - contrasts [[probabilistic-vae-vs-count-autoencoder]] — defines the "variational" side of that split
 - contrasts [[2023-bricken-towards-monosemanticity]] — end-to-end ELBO latents vs post-hoc L1-sparse AE on frozen activations
+- contrasts [[2017-oord-vq-vae]] — continuous reparameterized Gaussian latents vs hard discrete VQ codes
+- background-for [[vector-quantized-vae]] — VQ-VAE keeps the AE/ELBO framing but replaces the continuous posterior
 - [[Sources MOC]]
 - [[Autoencoder MOC]]
