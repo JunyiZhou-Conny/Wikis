@@ -11,6 +11,7 @@ tags:
 distilled_from:
   - "[[2023-bricken-towards-monosemanticity]]"
   - "[[2006-hinton-deep-autoencoder]]"
+  - "[[2025-karvonen-saebench]]"
 ---
 
 # Sparse autoencoder as weak dictionary learning
@@ -44,3 +45,5 @@ interpretability of language-model MLPs ([[2023-bricken-towards-monosemanticity]
 - extends [[2006-hinton-deep-autoencoder]] — same reconstructive AE skeleton, opposite capacity regime (overcomplete + sparse vs bottleneck)
 - background-for [[monosemantic-features-vs-polysemantic-neurons]] — the tool used to obtain monosemantic units
 - contrasts [[linear-autoencoder-pca-equivalence]] — ordered PCA/LAE axes vs overcomplete sparse dictionary atoms
+- benchmarks [[2025-karvonen-saebench]] — multi-architecture SAE bake-off scores how well these dictionaries transfer beyond MSE+\(L_0\)
+- background-for [[sae-proxy-vs-downstream-evaluation]] — the dictionary-learning substrate whose proxy vs downstream scores can diverge
