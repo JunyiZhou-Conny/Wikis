@@ -12,6 +12,7 @@ distilled_from:
   - "[[2023-bunne-cellot-neural-ot]]"
   - "[[2019-yang-scalable-unbalanced-ot-gans]]"
   - "[[2023-korotin-neural-optimal-transport]]"
+  - "[[2024-mokrov-energy-guided-entropic-ot]]"
 ---
 
 # Neural optimal transport
@@ -35,6 +36,9 @@ generative modeling, unpaired translation, and single-cell perturbation predicti
   factor) with GAN-style or dual-maximin updates ([[2019-yang-scalable-unbalanced-ot-gans]],
   [[2023-korotin-neural-optimal-transport]]). Korotin et al. cover **weak** costs and stochastic
   plans \(T(x,z)\), recovering deterministic strong-cost maps as a special case.
+- **Energy-based / EOT approach:** parameterize the weak dual of conditional entropic OT so
+  Langevin sampling from a Gibbs energy recovers EOT conditionals
+  ([[2024-mokrov-energy-guided-entropic-ot]]).
 - Both rest on OT **duality** ([[monge-kantorovich-formulations]]); stability comes from
   architectural inductive biases (convexity constraints) or saddle-point training schedules.
 
@@ -43,4 +47,5 @@ generative modeling, unpaired translation, and single-cell perturbation predicti
 - introduces [[2023-bunne-cellot-neural-ot]] — ICNN dual potentials → Monge map
 - applies [[2019-yang-scalable-unbalanced-ot-gans]] — GAN-style neural solver, extended to unbalanced OT
 - introduces [[2023-korotin-neural-optimal-transport]] — maximin neural solver for strong/weak OT plans
+- introduces [[2024-mokrov-energy-guided-entropic-ot]] — EBM weak dual → continuous conditional EOT plans
 - extends [[monge-kantorovich-formulations]] — a neural parameterization of the OT dual
