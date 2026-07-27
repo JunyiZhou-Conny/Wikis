@@ -11,6 +11,7 @@ tags:
 distilled_from:
   - "[[2023-bricken-towards-monosemanticity]]"
   - "[[2006-hinton-deep-autoencoder]]"
+  - "[[2025-karvonen-saebench]]"
 ---
 
 # Monosemantic features vs polysemantic neurons
@@ -43,3 +44,5 @@ features ([[2023-bricken-towards-monosemanticity]]).
 - background-for [[2006-hinton-deep-autoencoder]] — bottleneck codes are useful representations, not a claim of monosemantic neurons
 - applies [[sparse-autoencoder-dictionary-learning]] — the decomposition method that targets this distinction
 - contrasts [[passive-latent-dimensions]] — mixed-but-active neurons vs collapsed unused latent axes
+- benchmarks [[2025-karvonen-saebench]] — sparse probing / autointerp / absorption score whether latents behave as isolatable concepts
+- background-for [[sae-proxy-vs-downstream-evaluation]] — monosemanticity claims need downstream metrics, not only sparsity–fidelity

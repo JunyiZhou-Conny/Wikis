@@ -71,5 +71,7 @@ neuron basis, enabling inspection, steering, and basic circuit-style analysis.
 - introduces [[sparse-autoencoder-dictionary-learning]] — SAE as scalable weak dictionary learning for superposition
 - introduces [[monosemantic-features-vs-polysemantic-neurons]] — features (linear directions) as the right analysis unit over neurons
 - contrasts [[passive-latent-dimensions]] — SAE L1 sparsity + dead-feature resampling vs VAE posterior collapse as two different "unused axis" stories
+- background-for [[2025-karvonen-saebench]] — ReLU L1 SAE recipe that SAEBench treats as the shared baseline architecture
+- background-for [[sae-proxy-vs-downstream-evaluation]] — early SAE eval leaned on reconstruction + case studies; later work separates proxies from downstream metrics
 - [[Sources MOC]]
 - [[Autoencoder MOC]]
