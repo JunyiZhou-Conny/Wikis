@@ -39,3 +39,5 @@ Pick based on whether you need **generative latent inference** or **denoised cou
 - extends [[vae-elbo-scrna-count-models]] — the ELBO/count-likelihood objective this split turns on
 - introduces [[2018-lopez-scvi]] — the variational (scVI) side of the split
 - contrasts [[2019-eraslan-dca]] — the deterministic count-autoencoder (DCA) side
+- contrasts [[2016-makhzani-adversarial-autoencoders]] — AAE is a third pattern: generative AE with adversarial aggregate prior matching, not ELBO-VAE or count AE
+- contrasts [[adversarial-autoencoder]] — aggregate GAN matching vs the scVI/DCA objective split

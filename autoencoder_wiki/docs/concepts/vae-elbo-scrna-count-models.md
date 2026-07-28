@@ -33,3 +33,5 @@ Plain MSE autoencoders treat expression as Gaussian — a poor match for sparse 
 - [[probabilistic-vae-vs-count-autoencoder]]
 - [[2018-lopez-scvi]]
 - [[2021-xu-scanvi]]
+- contrasts [[2016-makhzani-adversarial-autoencoders]] — AAE replaces ELBO/KL prior matching with a latent GAN on aggregated \(q(z)\)
+- contrasts [[adversarial-autoencoder]] — the aggregate-adversarial regularizer path off this ELBO framing
