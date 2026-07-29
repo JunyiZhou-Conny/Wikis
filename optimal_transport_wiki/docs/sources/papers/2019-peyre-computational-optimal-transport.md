@@ -47,9 +47,11 @@ Sinkhorn algorithm, Wasserstein barycenters, Gromov-Wasserstein, and extensions 
 ## Related
 
 - extends [[2013-cuturi-sinkhorn-distances]] — systematizes the entropic/Sinkhorn method it helped popularize
+- extends [[2015-solomon-convolutional-wasserstein]] — surveys convolutional / geometric Sinkhorn among scalable OT tools
 - introduces [[wasserstein-distance]] — canonical reference definition used across the wiki
 - background-for [[monge-kantorovich-formulations]] — textbook treatment of primal/dual OT
 - background-for [[gromov-wasserstein-distance]] — surveys GW among OT extensions
 - background-for [[balanced-vs-unbalanced-ot]] — situates unbalanced OT within computational OT
+- background-for [[convolutional-wasserstein]] — reference treatment of heat-kernel / convolutional OT
 - [[Sources MOC]]
 - [[Optimal Transport MOC]]

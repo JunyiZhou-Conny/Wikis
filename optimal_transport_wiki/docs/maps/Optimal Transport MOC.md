@@ -23,6 +23,7 @@ Topic index for optimal transport: from Monge/Kantorovich foundations to neural 
 
 ## Distances & couplings
 
+- [[2015-solomon-convolutional-wasserstein]] — convolutional / heat-kernel Sinkhorn for \(W_2\) on images and meshes (SIGGRAPH / ACM TOG 2015). Tier A.
 - [[2018-alvarez-melis-gromov-wasserstein-alignment]] — Gromov-Wasserstein for aligning incomparable spaces (EMNLP 2018). Tier A.
 
 ## Neural / large-scale OT
@@ -42,6 +43,7 @@ Topic index for optimal transport: from Monge/Kantorovich foundations to neural 
 - [[monge-kantorovich-formulations]]
 - [[wasserstein-distance]]
 - [[entropic-regularization-sinkhorn]]
+- [[convolutional-wasserstein]]
 - [[gromov-wasserstein-distance]]
 - [[balanced-vs-unbalanced-ot]]
 - [[wasserstein-fisher-rao-metric]]
