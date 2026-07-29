@@ -9,6 +9,7 @@ tags:
   - topic/wasserstein
 distilled_from:
   - "[[2013-cuturi-sinkhorn-distances]]"
+  - "[[2015-solomon-convolutional-wasserstein]]"
   - "[[2023-bunne-cellot-neural-ot]]"
   - "[[2019-peyre-computational-optimal-transport]]"
   - "[[2023-korotin-neural-optimal-transport]]"
@@ -30,12 +31,14 @@ as a loss/geometry in generative modeling, alignment, and single-cell trajectory
 - W₂ (squared-Euclidean cost) is the case used by most ML work, including neural OT
   ([[2023-bunne-cellot-neural-ot]], [[2023-korotin-neural-optimal-transport]]).
 - Computing it exactly is an LP; entropic regularization gives the fast **Sinkhorn distance**
-  surrogate ([[2013-cuturi-sinkhorn-distances]]).
+  surrogate ([[2013-cuturi-sinkhorn-distances]]); on geometric domains, **convolutional /
+  heat-kernel** Sinkhorn avoids pairwise costs ([[2015-solomon-convolutional-wasserstein]]).
 - Full definitions, metric properties, and geodesics: [[2019-peyre-computational-optimal-transport]].
 
 ## Related
 
 - background-for [[2013-cuturi-sinkhorn-distances]] — the smoothed, fast approximation
+- applies [[2015-solomon-convolutional-wasserstein]] — convolutional \(W_2\) on images and meshes
 - applies [[2023-bunne-cellot-neural-ot]] — optimizes the W₂ dual with neural potentials
 - applies [[2023-korotin-neural-optimal-transport]] — learns W₂ / γ-weak quadratic maps and plans
 - introduces [[2019-peyre-computational-optimal-transport]] — reference definitions and properties
