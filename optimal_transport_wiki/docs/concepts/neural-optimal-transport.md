@@ -12,6 +12,7 @@ distilled_from:
   - "[[2023-bunne-cellot-neural-ot]]"
   - "[[2019-yang-scalable-unbalanced-ot-gans]]"
   - "[[2023-korotin-neural-optimal-transport]]"
+  - "[[2024-korotin-light-schrodinger-bridge]]"
 ---
 
 # Neural optimal transport
@@ -35,6 +36,9 @@ generative modeling, unpaired translation, and single-cell perturbation predicti
   factor) with GAN-style or dual-maximin updates ([[2019-yang-scalable-unbalanced-ot-gans]],
   [[2023-korotin-neural-optimal-transport]]). Korotin et al. cover **weak** costs and stochastic
   plans \(T(x,z)\), recovering deterministic strong-cost maps as a special case.
+- **Lightweight SB / EOT baseline:** parameterize Schrödinger potentials as Gaussian mixtures and
+  minimize a non-minimax KL objective — simulation-free continuous entropic OT
+  ([[2024-korotin-light-schrodinger-bridge]]).
 - Both rest on OT **duality** ([[monge-kantorovich-formulations]]); stability comes from
   architectural inductive biases (convexity constraints) or saddle-point training schedules.
 
@@ -43,4 +47,5 @@ generative modeling, unpaired translation, and single-cell perturbation predicti
 - introduces [[2023-bunne-cellot-neural-ot]] — ICNN dual potentials → Monge map
 - applies [[2019-yang-scalable-unbalanced-ot-gans]] — GAN-style neural solver, extended to unbalanced OT
 - introduces [[2023-korotin-neural-optimal-transport]] — maximin neural solver for strong/weak OT plans
+- introduces [[2024-korotin-light-schrodinger-bridge]] — GMM Schrödinger potentials as a light continuous SB / EOT solver
 - extends [[monge-kantorovich-formulations]] — a neural parameterization of the OT dual
