@@ -10,6 +10,7 @@ tags:
 distilled_from:
   - "[[2018-chizat-unbalanced-ot-formulations]]"
   - "[[2018-chizat-scaling-algorithms-unbalanced]]"
+  - "[[2018-liero-hellinger-kantorovich]]"
   - "[[2019-sejourne-unbalanced-sinkhorn-divergences]]"
   - "[[2019-yang-scalable-unbalanced-ot-gans]]"
 ---
@@ -30,9 +31,11 @@ robust to outliers/noise than balanced OT.
 ## Details
 
 - **Mechanism:** replace the hard constraints γ1 = μ, γᵀ1 = ν with soft **divergence penalties**
-  (KL / Fisher-Rao / TV) on the marginals ([[2018-chizat-unbalanced-ot-formulations]]).
+  (KL / Fisher-Rao / TV) on the marginals — the **Entropy-Transport** class
+  ([[2018-chizat-unbalanced-ot-formulations]], [[2018-liero-hellinger-kantorovich]],
+  [[entropy-transport]]).
 - **Distinguished metric:** Wasserstein-Fisher-Rao / Hellinger-Kantorovich interpolates transport
-  and growth ([[2018-chizat-unbalanced-ot-formulations]]).
+  and growth ([[2018-chizat-unbalanced-ot-formulations]], [[2018-liero-hellinger-kantorovich]]).
 - **Algorithms:** Sinkhorn-style diagonal scaling against the soft penalties
   ([[2018-chizat-scaling-algorithms-unbalanced]]); debiased **unbalanced Sinkhorn divergences** as
   ML losses ([[2019-sejourne-unbalanced-sinkhorn-divergences]]).
@@ -43,8 +46,10 @@ robust to outliers/noise than balanced OT.
 ## Related
 
 - introduces [[2018-chizat-unbalanced-ot-formulations]] — dynamic & Kantorovich definitions of unbalanced OT
+- introduces [[2018-liero-hellinger-kantorovich]] — Entropy-Transport theory + Hellinger–Kantorovich metric
 - extends [[2018-chizat-scaling-algorithms-unbalanced]] — Sinkhorn scaling for the unbalanced problem
 - applies [[2019-yang-scalable-unbalanced-ot-gans]] — neural map + scaling factor for mass change
+- applies [[entropy-transport]] — static ET is the variational mechanism for soft marginals
 - background-for [[2019-sejourne-unbalanced-sinkhorn-divergences]] — robust debiased losses for the regime
 - background-for [[wasserstein-fisher-rao-metric]] — its distinguished metric interpolating transport and growth
 - contrasts [[monge-kantorovich-formulations]] — the balanced, exact-marginal baseline
