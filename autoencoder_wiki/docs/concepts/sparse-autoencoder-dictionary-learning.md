@@ -44,3 +44,5 @@ interpretability of language-model MLPs ([[2023-bricken-towards-monosemanticity]
 - extends [[2006-hinton-deep-autoencoder]] — same reconstructive AE skeleton, opposite capacity regime (overcomplete + sparse vs bottleneck)
 - background-for [[monosemantic-features-vs-polysemantic-neurons]] — the tool used to obtain monosemantic units
 - contrasts [[linear-autoencoder-pca-equivalence]] — ordered PCA/LAE axes vs overcomplete sparse dictionary atoms
+- background-for [[2024-lindsey-sparse-crosscoders]] — single-site SAE objective generalized to multi-site crosscoders
+- background-for [[sparse-crosscoder]] — crosscoders keep weak dictionary learning, change the I/O graph

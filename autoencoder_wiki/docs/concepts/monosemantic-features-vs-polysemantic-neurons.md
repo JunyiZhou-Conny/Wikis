@@ -43,3 +43,5 @@ features ([[2023-bricken-towards-monosemanticity]]).
 - background-for [[2006-hinton-deep-autoencoder]] — bottleneck codes are useful representations, not a claim of monosemantic neurons
 - applies [[sparse-autoencoder-dictionary-learning]] — the decomposition method that targets this distinction
 - contrasts [[passive-latent-dimensions]] — mixed-but-active neurons vs collapsed unused latent axes
+- applies [[2024-lindsey-sparse-crosscoders]] — shared monosemantic features across layers / finetunes via crosscoders
+- applies [[sparse-crosscoder]] — multi-site dictionaries as another route to feature-level (not neuron-level) units
