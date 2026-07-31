@@ -10,6 +10,7 @@ tags:
 distilled_from:
   - "[[2018-chizat-unbalanced-ot-formulations]]"
   - "[[2018-chizat-scaling-algorithms-unbalanced]]"
+  - "[[2018-liero-hellinger-kantorovich]]"
 ---
 
 # Wasserstein-Fisher-Rao metric
@@ -33,13 +34,18 @@ when supports or masses differ.
   create and destroy mass ([[2018-chizat-unbalanced-ot-formulations]]).
 - **Unifies independent constructions:** the same metric was introduced concurrently as
   Wasserstein-Fisher-Rao and as Hellinger-Kantorovich (Chizat et al.; Kondratyev et al.; Liero et
-  al.) ([[2018-chizat-unbalanced-ot-formulations]]).
+  al.) ([[2018-chizat-unbalanced-ot-formulations]], [[2018-liero-hellinger-kantorovich]]).
+- **Static ET side:** Logarithmic Entropy-Transport with truncated squared cost, equivalently
+  Wasserstein distance of homogeneous lifts on the metric cone
+  ([[2018-liero-hellinger-kantorovich]], [[entropy-transport]]).
 - **Computation:** falls inside the generic unbalanced problem class solved by Sinkhorn-type
   diagonal-scaling iterations ([[2018-chizat-scaling-algorithms-unbalanced]]).
 
 ## Related
 
 - introduces [[2018-chizat-unbalanced-ot-formulations]] — defines WFR / Hellinger-Kantorovich as the distinguished member, via equivalent dynamic and static formulations
+- introduces [[2018-liero-hellinger-kantorovich]] — Hellinger–Kantorovich via Logarithmic Entropy-Transport and cone lifting
 - applies [[2018-chizat-scaling-algorithms-unbalanced]] — its scaling iterations compute WFR-type unbalanced transport
 - applies [[balanced-vs-unbalanced-ot]] — WFR is the canonical metric realizing the unbalanced (mass-changing) regime
+- applies [[entropy-transport]] — logarithmic ET is the static variational definition of HK / WFR
 - extends [[wasserstein-distance]] — generalizes W₂ with a Fisher-Rao growth term for unequal mass

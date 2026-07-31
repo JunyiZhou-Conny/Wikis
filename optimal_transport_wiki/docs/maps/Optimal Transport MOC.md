@@ -34,6 +34,7 @@ Topic index for optimal transport: from Monge/Kantorovich foundations to neural 
 ## Unbalanced OT (mass creation / destruction)
 
 - [[2018-chizat-unbalanced-ot-formulations]] — dynamic & Kantorovich formulations for arbitrary positive measures (J. Functional Analysis 2018). Tier A. Theory root.
+- [[2018-liero-hellinger-kantorovich]] — Entropy-Transport theory + Hellinger–Kantorovich distance (Inventiones Mathematicae 2018). Tier A. Concurrent HK / WFR root.
 - [[2018-chizat-scaling-algorithms-unbalanced]] — Sinkhorn-type scaling algorithms for unbalanced OT (Mathematics of Computation 2018). Tier A.
 - [[2019-sejourne-unbalanced-sinkhorn-divergences]] — debiased Sinkhorn divergences for the unbalanced setting. **Tier C (preprint)**.
 
@@ -44,6 +45,7 @@ Topic index for optimal transport: from Monge/Kantorovich foundations to neural 
 - [[entropic-regularization-sinkhorn]]
 - [[gromov-wasserstein-distance]]
 - [[balanced-vs-unbalanced-ot]]
+- [[entropy-transport]]
 - [[wasserstein-fisher-rao-metric]]
 - [[neural-optimal-transport]]
 

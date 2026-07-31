@@ -51,7 +51,9 @@ high-dimensional continuous distributions where discrete solvers cannot.
 
 - introduces [[balanced-vs-unbalanced-ot]] — learns a scaling factor to allow mass creation/destruction
 - applies [[neural-optimal-transport]] — a GAN-style neural solver for OT maps
+- applies [[entropy-transport]] — neural map + scaling realizes a static ET / soft-marginal problem
 - benchmarks [[2023-bunne-cellot-neural-ot]] — sibling neural-OT method (ICNN dual vs GAN saddle point)
 - extends [[2018-chizat-unbalanced-ot-formulations]] — neural realization related to static unbalanced OT
+- extends [[2018-liero-hellinger-kantorovich]] — grounds the static unbalanced formulation in Liero et al.'s ET theory
 - [[Sources MOC]]
 - [[Optimal Transport MOC]]

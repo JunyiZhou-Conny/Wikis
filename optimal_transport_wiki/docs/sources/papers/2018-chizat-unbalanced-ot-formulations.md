@@ -50,7 +50,9 @@ contribution. The **Wasserstein-Fisher-Rao** (WFR) metric is a distinguished mem
 
 - introduces [[balanced-vs-unbalanced-ot]] — defines the unbalanced problem via marginal relaxation
 - introduces [[wasserstein-fisher-rao-metric]] — defines this distinguished metric as a special member
+- introduces [[entropy-transport]] — static Kantorovich form with divergence-penalized marginals
 - extends [[monge-kantorovich-formulations]] — generalizes the Kantorovich coupling to unequal mass
+- benchmarks [[2018-liero-hellinger-kantorovich]] — concurrent Hellinger–Kantorovich / Logarithmic Entropy-Transport construction of the same geometry
 - background-for [[2018-chizat-scaling-algorithms-unbalanced]] — the theory its scaling algorithms solve
 - background-for [[2019-sejourne-unbalanced-sinkhorn-divergences]] — formal basis for unbalanced Sinkhorn divergences
 - [[Sources MOC]]
