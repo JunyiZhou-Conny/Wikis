@@ -50,3 +50,5 @@ data, not the model).
 - background-for [[choosing-latent-dimension]] — passive-dimension signals as a way to pick/verify latent size
 - contrasts [[intrinsic-dimension-latent-sizing]] — model-side collapse vs data-side degrees of freedom
 - contrasts [[monosemantic-features-vs-polysemantic-neurons]] — collapsed unused VAE axes vs mixed-but-active polysemantic neurons
+- background-for [[2018-kim-factor-vae]] — FactorVAE notes TC = 0 under full collapse, so independence needs active latents
+- applies [[factor-vae-total-correlation]] — TC penalty is vacuous if surplus axes have already fallen back to the prior
