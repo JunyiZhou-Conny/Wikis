@@ -13,6 +13,7 @@ distilled_from:
   - "[[2018-alvarez-melis-gromov-wasserstein-alignment]]"
   - "[[2018-chizat-scaling-algorithms-unbalanced]]"
   - "[[2019-sejourne-unbalanced-sinkhorn-divergences]]"
+  - "[[2024-gushchin-light-optimal-schrodinger-bridge-matching]]"
 ---
 
 # Entropic regularization & the Sinkhorn algorithm
@@ -37,6 +38,9 @@ Gromov-Wasserstein and to unbalanced problems.
   ([[2018-chizat-scaling-algorithms-unbalanced]]).
 - Entropic OT is **biased** (nonzero for equal inputs); **Sinkhorn divergences** debias it
   ([[2019-sejourne-unbalanced-sinkhorn-divergences]]).
+- Continuous / dynamic lift: Schrödinger Bridges recover quadratic-cost EOT as endpoint
+  marginals of a diffusion; LightSB-M solves that SB by one optimal bridge-matching step
+  ([[2024-gushchin-light-optimal-schrodinger-bridge-matching]]).
 
 ## Related
 
@@ -44,3 +48,4 @@ Gromov-Wasserstein and to unbalanced problems.
 - applies [[2018-alvarez-melis-gromov-wasserstein-alignment]] — Sinkhorn as the inner GW solver
 - extends [[2018-chizat-scaling-algorithms-unbalanced]] — unbalanced generalization of the scaling iterations
 - contrasts [[2019-sejourne-unbalanced-sinkhorn-divergences]] — debiases the entropic estimate
+- extends [[2024-gushchin-light-optimal-schrodinger-bridge-matching]] — continuous SB / EOT via optimal bridge matching
