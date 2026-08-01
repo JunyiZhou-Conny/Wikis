@@ -43,3 +43,5 @@ features ([[2023-bricken-towards-monosemanticity]]).
 - background-for [[2006-hinton-deep-autoencoder]] — bottleneck codes are useful representations, not a claim of monosemantic neurons
 - applies [[sparse-autoencoder-dictionary-learning]] — the decomposition method that targets this distinction
 - contrasts [[passive-latent-dimensions]] — mixed-but-active neurons vs collapsed unused latent axes
+- contrasts [[2018-kim-factor-vae]] — post-hoc SAE monosemanticity vs end-to-end FactorVAE factor independence
+- contrasts [[factor-vae-total-correlation]] — generative TC factorization vs sparse dictionary features
