@@ -13,6 +13,7 @@ distilled_from:
   - "[[2018-alvarez-melis-gromov-wasserstein-alignment]]"
   - "[[2018-chizat-scaling-algorithms-unbalanced]]"
   - "[[2019-sejourne-unbalanced-sinkhorn-divergences]]"
+  - "[[2019-feydy-sinkhorn-divergences]]"
 ---
 
 # Entropic regularization & the Sinkhorn algorithm
@@ -36,11 +37,12 @@ Gromov-Wasserstein and to unbalanced problems.
 - Generalizes to **unbalanced** OT by scaling against soft marginal penalties
   ([[2018-chizat-scaling-algorithms-unbalanced]]).
 - Entropic OT is **biased** (nonzero for equal inputs); **Sinkhorn divergences** debias it
-  ([[2019-sejourne-unbalanced-sinkhorn-divergences]]).
+  ([[2019-feydy-sinkhorn-divergences]], [[2019-sejourne-unbalanced-sinkhorn-divergences]]).
 
 ## Related
 
 - introduces [[2013-cuturi-sinkhorn-distances]] — the entropic-OT / Sinkhorn method
 - applies [[2018-alvarez-melis-gromov-wasserstein-alignment]] — Sinkhorn as the inner GW solver
 - extends [[2018-chizat-scaling-algorithms-unbalanced]] — unbalanced generalization of the scaling iterations
-- contrasts [[2019-sejourne-unbalanced-sinkhorn-divergences]] — debiases the entropic estimate
+- contrasts [[2019-feydy-sinkhorn-divergences]] — debiased Sinkhorn divergence with OT↔MMD interpolation
+- contrasts [[2019-sejourne-unbalanced-sinkhorn-divergences]] — debiases the entropic estimate in the unbalanced case
