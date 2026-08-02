@@ -11,6 +11,7 @@ tags:
 distilled_from:
   - "[[2023-bricken-towards-monosemanticity]]"
   - "[[2006-hinton-deep-autoencoder]]"
+  - "[[2024-dunefsky-transcoders]]"
 ---
 
 # Sparse autoencoder as weak dictionary learning
@@ -37,6 +38,8 @@ interpretability of language-model MLPs ([[2023-bricken-towards-monosemanticity]
   stop firing; monitor live-feature count, density, and reconstruction — not a single loss.
 - **Resolution knob:** wider SAEs **split** coarse features into finer families rather than just
   adding noise.
+- **Sibling objective:** the same ReLU+L1 dictionary can target **MLP outputs** instead of
+  autoencoding activations ([[mlp-transcoder]], [[2024-dunefsky-transcoders]]).
 
 ## Related
 
@@ -44,3 +47,5 @@ interpretability of language-model MLPs ([[2023-bricken-towards-monosemanticity]
 - extends [[2006-hinton-deep-autoencoder]] — same reconstructive AE skeleton, opposite capacity regime (overcomplete + sparse vs bottleneck)
 - background-for [[monosemantic-features-vs-polysemantic-neurons]] — the tool used to obtain monosemantic units
 - contrasts [[linear-autoencoder-pca-equivalence]] — ordered PCA/LAE axes vs overcomplete sparse dictionary atoms
+- applies [[2024-dunefsky-transcoders]] — dictionary learning retargeted to approximate MLP computation (transcoders)
+- background-for [[mlp-transcoder]] — sparse dictionary substrate shared by SAEs and MLP replacements

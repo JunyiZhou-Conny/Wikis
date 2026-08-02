@@ -68,14 +68,16 @@ Concepts: [[choosing-latent-dimension]] · [[linear-autoencoder-pca-equivalence]
 - [[latent-arithmetic-vs-global-shift]]
 - [[sparse-autoencoder-dictionary-learning]]
 - [[monosemantic-features-vs-polysemantic-neurons]]
+- [[mlp-transcoder]]
 
 ### Sparse autoencoders & monosemantic features (2026-07-10)
 
 *Planned "denoising / sparse autoencoders" thread — frontier interpretability use of AEs:*
 
 - [[2023-bricken-towards-monosemanticity]] — Anthropic SAE dictionary learning on LM MLP activations (Transformer Circuits 2023). Tier A.
+- [[2024-dunefsky-transcoders]] — MLP **transcoders** for input-invariant feature circuits through MLPs (NeurIPS 2024). Tier A.
 
-Concepts: [[sparse-autoencoder-dictionary-learning]] · [[monosemantic-features-vs-polysemantic-neurons]]
+Concepts: [[sparse-autoencoder-dictionary-learning]] · [[monosemantic-features-vs-polysemantic-neurons]] · [[mlp-transcoder]]
 
 ## General topics (planned)
 
