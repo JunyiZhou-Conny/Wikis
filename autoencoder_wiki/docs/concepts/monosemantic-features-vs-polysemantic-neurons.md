@@ -11,6 +11,7 @@ tags:
 distilled_from:
   - "[[2023-bricken-towards-monosemanticity]]"
   - "[[2006-hinton-deep-autoencoder]]"
+  - "[[2024-dunefsky-transcoders]]"
 ---
 
 # Monosemantic features vs polysemantic neurons
@@ -43,3 +44,5 @@ features ([[2023-bricken-towards-monosemanticity]]).
 - background-for [[2006-hinton-deep-autoencoder]] — bottleneck codes are useful representations, not a claim of monosemantic neurons
 - applies [[sparse-autoencoder-dictionary-learning]] — the decomposition method that targets this distinction
 - contrasts [[passive-latent-dimensions]] — mixed-but-active neurons vs collapsed unused latent axes
+- applies [[2024-dunefsky-transcoders]] — transcoder features as monosemantic units for circuits *through* MLPs
+- background-for [[mlp-transcoder]] — why replacing polysemantic MLP neurons needs a sparse feature basis
