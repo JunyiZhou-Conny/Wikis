@@ -14,6 +14,7 @@ Single-cell VAE / autoencoder topic index.
 
 - [[2006-hinton-deep-autoencoder]] — the original **deep autoencoder** (encoder/decoder/bottleneck, beats PCA). Tier A. Root of the general-AE thread.
 - [[2013-kingma-vae]] — the original **VAE** (reparameterization trick, ELBO). Tier A. Root of the VAE thread below.
+- [[2019-zhao-infovae]] — **InfoVAE / MMD-VAE** (AAAI 2019). Tier A. Diagnoses ELBO inference + latent-ignoring failures; aggregate prior matching + MI weight. Concept: [[info-vae-objective]].
 
 ### Perturbation prediction stack (refs 12–14)
 
@@ -66,6 +67,7 @@ Concepts: [[choosing-latent-dimension]] · [[linear-autoencoder-pca-equivalence]
 - [[hyperparameter-sensitivity-vae-scrna]]
 - [[probabilistic-vae-vs-count-autoencoder]]
 - [[latent-arithmetic-vs-global-shift]]
+- [[info-vae-objective]]
 - [[sparse-autoencoder-dictionary-learning]]
 - [[monosemantic-features-vs-polysemantic-neurons]]
 

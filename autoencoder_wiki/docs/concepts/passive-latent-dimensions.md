@@ -50,3 +50,5 @@ data, not the model).
 - background-for [[choosing-latent-dimension]] — passive-dimension signals as a way to pick/verify latent size
 - contrasts [[intrinsic-dimension-latent-sizing]] — model-side collapse vs data-side degrees of freedom
 - contrasts [[monosemantic-features-vs-polysemantic-neurons]] — collapsed unused VAE axes vs mixed-but-active polysemantic neurons
+- applies [[2019-zhao-infovae]] — InfoVAE’s information-preference analysis + \(\alpha\) MI term target decoder-ignored / unused latents
+- applies [[info-vae-objective]] — objective knobs aimed at keeping \(I(x;z)\) while matching \(q(z)\) to the prior
