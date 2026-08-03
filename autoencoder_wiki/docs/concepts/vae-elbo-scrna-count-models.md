@@ -33,3 +33,5 @@ Plain MSE autoencoders treat expression as Gaussian — a poor match for sparse 
 - [[probabilistic-vae-vs-count-autoencoder]]
 - [[2018-lopez-scvi]]
 - [[2021-xu-scanvi]]
+- contrasts [[2019-zhao-infovae]] — InfoVAE replaces/reweights the ELBO’s prior terms with aggregate \(D(q(z)\|p(z))\) + MI
+- contrasts [[info-vae-objective]] — non-ELBO VAE objective family when latent information or aggregate matching is the priority
