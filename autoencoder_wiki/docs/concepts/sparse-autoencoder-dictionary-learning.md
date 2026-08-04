@@ -11,6 +11,7 @@ tags:
 distilled_from:
   - "[[2023-bricken-towards-monosemanticity]]"
   - "[[2006-hinton-deep-autoencoder]]"
+  - "[[2025-ameisen-circuit-tracing]]"
 ---
 
 # Sparse autoencoder as weak dictionary learning
@@ -44,3 +45,6 @@ interpretability of language-model MLPs ([[2023-bricken-towards-monosemanticity]
 - extends [[2006-hinton-deep-autoencoder]] — same reconstructive AE skeleton, opposite capacity regime (overcomplete + sparse vs bottleneck)
 - background-for [[monosemantic-features-vs-polysemantic-neurons]] — the tool used to obtain monosemantic units
 - contrasts [[linear-autoencoder-pca-equivalence]] — ordered PCA/LAE axes vs overcomplete sparse dictionary atoms
+- applies [[2025-ameisen-circuit-tracing]] — JumpReLU CLTs reuse sparse dictionary learning as the substrate for attribution graphs
+- background-for [[cross-layer-transcoder]] — CLTs are sparse dictionaries with cross-layer write-outs
+- background-for [[attribution-graph]] — graph nodes are the sparse dictionary features
