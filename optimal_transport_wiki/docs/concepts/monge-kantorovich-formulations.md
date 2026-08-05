@@ -13,6 +13,7 @@ distilled_from:
   - "[[2018-alvarez-melis-gromov-wasserstein-alignment]]"
   - "[[2019-peyre-computational-optimal-transport]]"
   - "[[2023-korotin-neural-optimal-transport]]"
+  - "[[1998-jordan-variational-fokker-planck]]"
 ---
 
 # Monge and Kantorovich formulations of OT
@@ -45,3 +46,5 @@ map as their gradient). Knowing the primal/dual pair explains why methods look s
 - applies [[2023-korotin-neural-optimal-transport]] — maximin dual for strong/weak costs → stochastic maps
 - background-for [[2018-alvarez-melis-gromov-wasserstein-alignment]] — GW builds on the coupling polytope
 - extends [[balanced-vs-unbalanced-ot]] — unbalanced OT relaxes the Kantorovich marginal constraints
+- applies [[1998-jordan-variational-fokker-planck]] — each JKO step is a quadratic Monge–Kantorovich problem between successive measures
+- background-for [[wasserstein-gradient-flow]] — gradient-flow steps reuse the quadratic OT problem
