@@ -14,12 +14,14 @@ Single-cell VAE / autoencoder topic index.
 
 - [[2006-hinton-deep-autoencoder]] — the original **deep autoencoder** (encoder/decoder/bottleneck, beats PCA). Tier A. Root of the general-AE thread.
 - [[2013-kingma-vae]] — the original **VAE** (reparameterization trick, ELBO). Tier A. Root of the VAE thread below.
+- [[2014-kingma-semi-supervised-dgm]] — **M1 / M2 semi-supervised VAE** (NIPS 2014). Tier A. Missing labels as latents; style–content separation. Concept: [[semi-supervised-vae-m1-m2]].
 
 ### Perturbation prediction stack (refs 12–14)
 
 - [[2018-lopez-scvi]] — scVI, foundational scRNA **VAE** (Lopez et al. 2018)
 - [[2019-lotfollahi-scgen]] — scGen **VAE + latent arithmetic** (Lotfollahi et al. 2019)
 - [[2020-yang-cellot]] — CellOT **AE + optimal transport** (Yang et al. 2020)
+- [[2021-xu-scanvi]] — scANVI **semi-supervised** extension of scVI (Xu et al. 2021); descends from the M1/M2 template above
 
 Concept: [[latent-arithmetic-vs-global-shift]] — Stage 0 Fig5 vs Arm A `transport_scgen`
 
@@ -66,6 +68,7 @@ Concepts: [[choosing-latent-dimension]] · [[linear-autoencoder-pca-equivalence]
 - [[hyperparameter-sensitivity-vae-scrna]]
 - [[probabilistic-vae-vs-count-autoencoder]]
 - [[latent-arithmetic-vs-global-shift]]
+- [[semi-supervised-vae-m1-m2]]
 - [[sparse-autoencoder-dictionary-learning]]
 - [[monosemantic-features-vs-polysemantic-neurons]]
 
