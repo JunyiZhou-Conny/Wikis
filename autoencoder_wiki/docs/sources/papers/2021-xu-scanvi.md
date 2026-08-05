@@ -47,6 +47,8 @@ Xu et al., *Molecular Systems Biology* 2021. Extends **scVI** with semi-supervis
 ## Related
 
 - extends [[2018-lopez-scvi]] — scANVI adds semi-supervised labels on top of scVI's latent
+- extends [[2014-kingma-semi-supervised-dgm]] — same generative-SSL idea (labels in the model / missing-\(y\) inference), specialized to scRNA counts + batches
+- applies [[semi-supervised-vae-m1-m2]] — label-aware VAE descendant of the M1/M2 template
 - applies [[probabilistic-vae-vs-count-autoencoder]] — a variational (scVI-family) model, not a deterministic count AE
 - background-for [[vae-elbo-scrna-count-models]] — extends the scVI ELBO with label-conditioned components
 - background-for [[2026-06-17-002-vae-scrna-effectiveness-synthesis]] — ecosystem-extension anchor paper
