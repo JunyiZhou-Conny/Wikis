@@ -18,6 +18,7 @@ Topic index for optimal transport: from Monge/Kantorovich foundations to neural 
 
 ## Foundations
 
+- [[1998-jordan-variational-fokker-planck]] — JKO scheme: Fokker–Planck as Wasserstein gradient flow of free energy (SIAM J. Math. Anal. 1998). Tier A.
 - [[2013-cuturi-sinkhorn-distances]] — entropic regularization + Sinkhorn scaling (NeurIPS 2013). Tier A. The computational root of modern OT.
 - [[2019-peyre-computational-optimal-transport]] — the standard computational-OT monograph (Peyré & Cuturi). Tier A.
 
@@ -41,6 +42,7 @@ Topic index for optimal transport: from Monge/Kantorovich foundations to neural 
 
 - [[monge-kantorovich-formulations]]
 - [[wasserstein-distance]]
+- [[wasserstein-gradient-flow]]
 - [[entropic-regularization-sinkhorn]]
 - [[gromov-wasserstein-distance]]
 - [[balanced-vs-unbalanced-ot]]

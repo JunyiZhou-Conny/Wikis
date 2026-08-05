@@ -43,3 +43,4 @@ when supports or masses differ.
 - applies [[2018-chizat-scaling-algorithms-unbalanced]] — its scaling iterations compute WFR-type unbalanced transport
 - applies [[balanced-vs-unbalanced-ot]] — WFR is the canonical metric realizing the unbalanced (mass-changing) regime
 - extends [[wasserstein-distance]] — generalizes W₂ with a Fisher-Rao growth term for unequal mass
+- extends [[wasserstein-gradient-flow]] — WFR supplies the unbalanced metric for steepest-descent dynamics when mass changes

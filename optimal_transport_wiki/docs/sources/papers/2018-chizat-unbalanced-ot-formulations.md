@@ -53,5 +53,7 @@ contribution. The **Wasserstein-Fisher-Rao** (WFR) metric is a distinguished mem
 - extends [[monge-kantorovich-formulations]] — generalizes the Kantorovich coupling to unequal mass
 - background-for [[2018-chizat-scaling-algorithms-unbalanced]] — the theory its scaling algorithms solve
 - background-for [[2019-sejourne-unbalanced-sinkhorn-divergences]] — formal basis for unbalanced Sinkhorn divergences
+- extends [[1998-jordan-variational-fokker-planck]] — unbalanced dynamic formulations generalize the Wasserstein gradient-flow geometry beyond equal mass
+- extends [[wasserstein-gradient-flow]] — WFR geodesics are the unbalanced analogue of W₂ steepest descent
 - [[Sources MOC]]
 - [[Optimal Transport MOC]]
