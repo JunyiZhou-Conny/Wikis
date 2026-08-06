@@ -53,5 +53,6 @@ contribution. The **Wasserstein-Fisher-Rao** (WFR) metric is a distinguished mem
 - extends [[monge-kantorovich-formulations]] — generalizes the Kantorovich coupling to unequal mass
 - background-for [[2018-chizat-scaling-algorithms-unbalanced]] — the theory its scaling algorithms solve
 - background-for [[2019-sejourne-unbalanced-sinkhorn-divergences]] — formal basis for unbalanced Sinkhorn divergences
+- background-for [[2024-choi-scalable-jko-unbalanced]] — S-JKO identifies each JKO step with source-fixed UOT from this framework
 - [[Sources MOC]]
 - [[Optimal Transport MOC]]

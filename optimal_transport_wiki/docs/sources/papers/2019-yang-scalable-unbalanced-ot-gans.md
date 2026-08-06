@@ -53,5 +53,6 @@ high-dimensional continuous distributions where discrete solvers cannot.
 - applies [[neural-optimal-transport]] — a GAN-style neural solver for OT maps
 - benchmarks [[2023-bunne-cellot-neural-ot]] — sibling neural-OT method (ICNN dual vs GAN saddle point)
 - extends [[2018-chizat-unbalanced-ot-formulations]] — neural realization related to static unbalanced OT
+- background-for [[2024-choi-scalable-jko-unbalanced]] — S-JKO chains source-fixed UOT map steps along a WGF path vs single unbalanced GAN map
 - [[Sources MOC]]
 - [[Optimal Transport MOC]]
