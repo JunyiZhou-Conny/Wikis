@@ -43,3 +43,5 @@ features ([[2023-bricken-towards-monosemanticity]]).
 - background-for [[2006-hinton-deep-autoencoder]] — bottleneck codes are useful representations, not a claim of monosemantic neurons
 - applies [[sparse-autoencoder-dictionary-learning]] — the decomposition method that targets this distinction
 - contrasts [[passive-latent-dimensions]] — mixed-but-active neurons vs collapsed unused latent axes
+- background-for [[2025-lindsey-biology-llm]] — Haiku case studies group monosemantic features into supernodes for multi-hop, planning, refusal, …
+- background-for [[llm-internal-planning]] — “planned word” nodes are readable only as feature directions, not neurons
