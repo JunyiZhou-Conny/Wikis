@@ -74,8 +74,9 @@ Concepts: [[choosing-latent-dimension]] · [[linear-autoencoder-pca-equivalence]
 *Planned "denoising / sparse autoencoders" thread — frontier interpretability use of AEs:*
 
 - [[2023-bricken-towards-monosemanticity]] — Anthropic SAE dictionary learning on LM MLP activations (Transformer Circuits 2023). Tier A.
+- [[2025-lindsey-biology-llm]] — Anthropic attribution-graph **biology** case studies on Claude 3.5 Haiku (Transformer Circuits 2025). Tier A. Companion to Circuit Tracing (open PR).
 
-Concepts: [[sparse-autoencoder-dictionary-learning]] · [[monosemantic-features-vs-polysemantic-neurons]]
+Concepts: [[sparse-autoencoder-dictionary-learning]] · [[monosemantic-features-vs-polysemantic-neurons]] · [[llm-internal-planning]]
 
 ## General topics (planned)
 

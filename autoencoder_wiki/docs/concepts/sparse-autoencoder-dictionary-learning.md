@@ -44,3 +44,5 @@ interpretability of language-model MLPs ([[2023-bricken-towards-monosemanticity]
 - extends [[2006-hinton-deep-autoencoder]] — same reconstructive AE skeleton, opposite capacity regime (overcomplete + sparse vs bottleneck)
 - background-for [[monosemantic-features-vs-polysemantic-neurons]] — the tool used to obtain monosemantic units
 - contrasts [[linear-autoencoder-pca-equivalence]] — ordered PCA/LAE axes vs overcomplete sparse dictionary atoms
+- background-for [[2025-lindsey-biology-llm]] — JumpReLU CLT dictionary is the sparse-AE substrate for Haiku attribution-graph case studies
+- background-for [[llm-internal-planning]] — planned-token features are sparse dictionary atoms steered mid-generation
