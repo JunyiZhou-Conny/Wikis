@@ -33,3 +33,4 @@ Plain MSE autoencoders treat expression as Gaussian — a poor match for sparse 
 - [[probabilistic-vae-vs-count-autoencoder]]
 - [[2018-lopez-scvi]]
 - [[2021-xu-scanvi]]
+- background-for [[2016-sonderby-ladder-vae]] — same ELBO / IW likelihood machinery; LVAE contributes hierarchical inference, not count models

@@ -12,6 +12,7 @@ distilled_from:
   - "[[2025-saha-ard-vae]]"
   - "[[2022-bonheme-fondue]]"
   - "[[2026-ritschel-vae-knowledge-compression]]"
+  - "[[2016-sonderby-ladder-vae]]"
 ---
 
 # Passive latent dimensions & posterior collapse
@@ -50,3 +51,5 @@ data, not the model).
 - background-for [[choosing-latent-dimension]] — passive-dimension signals as a way to pick/verify latent size
 - contrasts [[intrinsic-dimension-latent-sizing]] — model-side collapse vs data-side degrees of freedom
 - contrasts [[monosemantic-features-vs-polysemantic-neurons]] — collapsed unused VAE axes vs mixed-but-active polysemantic neurons
+- applies [[2016-sonderby-ladder-vae]] — KL warm-up + per-unit KL maps as classical anti-collapse tools for deep hierarchical VAEs
+- applies [[ladder-vae-top-down-inference]] — Ladder top-down \(q\) keeps higher stochastic layers active vs bottom-up VAE collapse
