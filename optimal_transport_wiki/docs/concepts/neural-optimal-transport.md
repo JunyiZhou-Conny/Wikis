@@ -12,6 +12,7 @@ distilled_from:
   - "[[2023-bunne-cellot-neural-ot]]"
   - "[[2019-yang-scalable-unbalanced-ot-gans]]"
   - "[[2023-korotin-neural-optimal-transport]]"
+  - "[[1991-brenier-polar-factorization]]"
 ---
 
 # Neural optimal transport
@@ -30,7 +31,8 @@ generative modeling, unpaired translation, and single-cell perturbation predicti
 
 - **Dual-potential approach:** learn convex potentials (e.g. via **input-convex neural networks**)
   and recover the Monge map as their gradient; trained as a max–min over two ICNNs
-  ([[2023-bunne-cellot-neural-ot]]).
+  ([[2023-bunne-cellot-neural-ot]]). Convexity encodes [[brenier-theorem]]
+  ([[1991-brenier-polar-factorization]]).
 - **Adversarial / maximin map approach:** learn a transport map (and, for unbalanced OT, a scaling
   factor) with GAN-style or dual-maximin updates ([[2019-yang-scalable-unbalanced-ot-gans]],
   [[2023-korotin-neural-optimal-transport]]). Korotin et al. cover **weak** costs and stochastic
@@ -44,3 +46,5 @@ generative modeling, unpaired translation, and single-cell perturbation predicti
 - applies [[2019-yang-scalable-unbalanced-ot-gans]] — GAN-style neural solver, extended to unbalanced OT
 - introduces [[2023-korotin-neural-optimal-transport]] — maximin neural solver for strong/weak OT plans
 - extends [[monge-kantorovich-formulations]] — a neural parameterization of the OT dual
+- applies [[brenier-theorem]] — ICNN / gradient-map solvers encode Brenier structure of W₂ maps
+- background-for [[1991-brenier-polar-factorization]] — theory root for convex-potential Monge maps
