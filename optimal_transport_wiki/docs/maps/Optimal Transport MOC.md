@@ -18,6 +18,7 @@ Topic index for optimal transport: from Monge/Kantorovich foundations to neural 
 
 ## Foundations
 
+- [[1991-brenier-polar-factorization]] — Brenier theorem / polar factorization: quadratic Monge maps are gradients of convex potentials (Comm. Pure Appl. Math. 1991). Tier A.
 - [[2013-cuturi-sinkhorn-distances]] — entropic regularization + Sinkhorn scaling (NeurIPS 2013). Tier A. The computational root of modern OT.
 - [[2019-peyre-computational-optimal-transport]] — the standard computational-OT monograph (Peyré & Cuturi). Tier A.
 
@@ -40,6 +41,7 @@ Topic index for optimal transport: from Monge/Kantorovich foundations to neural 
 ## Concepts
 
 - [[monge-kantorovich-formulations]]
+- [[brenier-theorem]]
 - [[wasserstein-distance]]
 - [[entropic-regularization-sinkhorn]]
 - [[gromov-wasserstein-distance]]
