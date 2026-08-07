@@ -14,6 +14,9 @@ Single-cell VAE / autoencoder topic index.
 
 - [[2006-hinton-deep-autoencoder]] — the original **deep autoencoder** (encoder/decoder/bottleneck, beats PCA). Tier A. Root of the general-AE thread.
 - [[2013-kingma-vae]] — the original **VAE** (reparameterization trick, ELBO). Tier A. Root of the VAE thread below.
+- [[2016-sonderby-ladder-vae]] — **Ladder VAE**: hierarchical generative model + precision-weighted top-down inference (NIPS 2016). Tier A.
+
+Concept: [[ladder-vae-top-down-inference]] — bottom-up likelihood merged with generative prior at each stochastic layer
 
 ### Perturbation prediction stack (refs 12–14)
 
@@ -68,6 +71,7 @@ Concepts: [[choosing-latent-dimension]] · [[linear-autoencoder-pca-equivalence]
 - [[latent-arithmetic-vs-global-shift]]
 - [[sparse-autoencoder-dictionary-learning]]
 - [[monosemantic-features-vs-polysemantic-neurons]]
+- [[ladder-vae-top-down-inference]]
 
 ### Sparse autoencoders & monosemantic features (2026-07-10)
 
