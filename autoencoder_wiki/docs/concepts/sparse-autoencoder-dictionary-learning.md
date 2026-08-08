@@ -44,3 +44,5 @@ interpretability of language-model MLPs ([[2023-bricken-towards-monosemanticity]
 - extends [[2006-hinton-deep-autoencoder]] — same reconstructive AE skeleton, opposite capacity regime (overcomplete + sparse vs bottleneck)
 - background-for [[monosemantic-features-vs-polysemantic-neurons]] — the tool used to obtain monosemantic units
 - contrasts [[linear-autoencoder-pca-equivalence]] — ordered PCA/LAE axes vs overcomplete sparse dictionary atoms
+- background-for [[feature-absorption]] — L1/L0 sparsity on hierarchical features is exactly the incentive Chanin et al. show causes absorption
+- applies [[2025-chanin-feature-absorption]] — measures when sparse dictionary latents stop being reliable parent-feature classifiers

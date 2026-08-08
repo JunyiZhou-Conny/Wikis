@@ -71,5 +71,7 @@ neuron basis, enabling inspection, steering, and basic circuit-style analysis.
 - introduces [[sparse-autoencoder-dictionary-learning]] — SAE as scalable weak dictionary learning for superposition
 - introduces [[monosemantic-features-vs-polysemantic-neurons]] — features (linear directions) as the right analysis unit over neurons
 - contrasts [[passive-latent-dimensions]] — SAE L1 sparsity + dead-feature resampling vs VAE posterior collapse as two different "unused axis" stories
+- background-for [[2025-chanin-feature-absorption]] — feature splitting / width-as-resolution is the parent observation that Chanin et al. sharpen into absorption
+- background-for [[feature-absorption]] — coarser→finer families under wider SAEs set up the hierarchical co-occurrence absorption exploits
 - [[Sources MOC]]
 - [[Autoencoder MOC]]
