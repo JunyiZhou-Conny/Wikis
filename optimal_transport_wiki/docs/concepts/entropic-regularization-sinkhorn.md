@@ -10,6 +10,7 @@ tags:
   - method/sinkhorn
 distilled_from:
   - "[[2013-cuturi-sinkhorn-distances]]"
+  - "[[2017-altschuler-near-linear-sinkhorn]]"
   - "[[2018-alvarez-melis-gromov-wasserstein-alignment]]"
   - "[[2018-chizat-scaling-algorithms-unbalanced]]"
   - "[[2019-sejourne-unbalanced-sinkhorn-divergences]]"
@@ -31,6 +32,9 @@ Gromov-Wasserstein and to unbalanced problems.
 
 - Solution form Γ* = diag(u) K diag(v), K = exp(−C/λ); Sinkhorn alternately rescales rows/columns
   ([[2013-cuturi-sinkhorn-distances]]).
+- With tuned temperature + rounding, Sinkhorn (or greedy **Greenkhorn**) is a **near-linear**
+  additive approximation algorithm for discrete OT ([[2017-altschuler-near-linear-sinkhorn]],
+  [[near-linear-sinkhorn]]).
 - Each **Gromov-Wasserstein** iteration is an inner Sinkhorn solve
   ([[2018-alvarez-melis-gromov-wasserstein-alignment]]).
 - Generalizes to **unbalanced** OT by scaling against soft marginal penalties
@@ -41,6 +45,8 @@ Gromov-Wasserstein and to unbalanced problems.
 ## Related
 
 - introduces [[2013-cuturi-sinkhorn-distances]] — the entropic-OT / Sinkhorn method
+- extends [[2017-altschuler-near-linear-sinkhorn]] — near-linear complexity + Greenkhorn for Sinkhorn
 - applies [[2018-alvarez-melis-gromov-wasserstein-alignment]] — Sinkhorn as the inner GW solver
 - extends [[2018-chizat-scaling-algorithms-unbalanced]] — unbalanced generalization of the scaling iterations
 - contrasts [[2019-sejourne-unbalanced-sinkhorn-divergences]] — debiases the entropic estimate
+- applies [[near-linear-sinkhorn]] — the complexity / Greenkhorn viewpoint on Sinkhorn

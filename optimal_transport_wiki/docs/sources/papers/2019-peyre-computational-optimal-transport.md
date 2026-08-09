@@ -47,6 +47,7 @@ Sinkhorn algorithm, Wasserstein barycenters, Gromov-Wasserstein, and extensions 
 ## Related
 
 - extends [[2013-cuturi-sinkhorn-distances]] — systematizes the entropic/Sinkhorn method it helped popularize
+- extends [[2017-altschuler-near-linear-sinkhorn]] — situates the near-linear Sinkhorn/Greenkhorn complexity result
 - introduces [[wasserstein-distance]] — canonical reference definition used across the wiki
 - background-for [[monge-kantorovich-formulations]] — textbook treatment of primal/dual OT
 - background-for [[gromov-wasserstein-distance]] — surveys GW among OT extensions
