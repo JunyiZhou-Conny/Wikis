@@ -33,3 +33,4 @@ Plain MSE autoencoders treat expression as Gaussian — a poor match for sparse 
 - [[probabilistic-vae-vs-count-autoencoder]]
 - [[2018-lopez-scvi]]
 - [[2021-xu-scanvi]]
+- applies [[2015-rezende-normalizing-flows]] — normalizing-flow \(q\) tightens the same ELBO by reducing posterior mismatch (orthogonal to count likelihood choice)

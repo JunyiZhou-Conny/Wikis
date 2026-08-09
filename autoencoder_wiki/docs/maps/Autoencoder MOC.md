@@ -14,6 +14,9 @@ Single-cell VAE / autoencoder topic index.
 
 - [[2006-hinton-deep-autoencoder]] — the original **deep autoencoder** (encoder/decoder/bottleneck, beats PCA). Tier A. Root of the general-AE thread.
 - [[2013-kingma-vae]] — the original **VAE** (reparameterization trick, ELBO). Tier A. Root of the VAE thread below.
+- [[2015-rezende-normalizing-flows]] — **normalizing-flow VAE**: invertible pushforward posteriors with tractable Jacobians (ICML 2015). Tier A.
+
+Concept: [[normalizing-flow-posterior]] — enrich amortized \(q(z|x)\) beyond diagonal Gaussians via finite / infinitesimal flows
 
 ### Perturbation prediction stack (refs 12–14)
 
@@ -68,6 +71,7 @@ Concepts: [[choosing-latent-dimension]] · [[linear-autoencoder-pca-equivalence]
 - [[latent-arithmetic-vs-global-shift]]
 - [[sparse-autoencoder-dictionary-learning]]
 - [[monosemantic-features-vs-polysemantic-neurons]]
+- [[normalizing-flow-posterior]]
 
 ### Sparse autoencoders & monosemantic features (2026-07-10)
 
