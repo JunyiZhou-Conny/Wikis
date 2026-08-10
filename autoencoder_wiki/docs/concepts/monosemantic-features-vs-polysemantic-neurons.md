@@ -43,3 +43,4 @@ features ([[2023-bricken-towards-monosemanticity]]).
 - background-for [[2006-hinton-deep-autoencoder]] — bottleneck codes are useful representations, not a claim of monosemantic neurons
 - applies [[sparse-autoencoder-dictionary-learning]] — the decomposition method that targets this distinction
 - contrasts [[passive-latent-dimensions]] — mixed-but-active neurons vs collapsed unused latent axes
+- benchmarks [[2025-mudide-switch-sae]] — Switch SAE auto-interp detection stays comparable to dense TopK when FLOP-matched
