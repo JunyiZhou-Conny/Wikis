@@ -68,14 +68,16 @@ Concepts: [[choosing-latent-dimension]] · [[linear-autoencoder-pca-equivalence]
 - [[latent-arithmetic-vs-global-shift]]
 - [[sparse-autoencoder-dictionary-learning]]
 - [[monosemantic-features-vs-polysemantic-neurons]]
+- [[switch-sae-expert-routing]]
 
 ### Sparse autoencoders & monosemantic features (2026-07-10)
 
 *Planned "denoising / sparse autoencoders" thread — frontier interpretability use of AEs:*
 
 - [[2023-bricken-towards-monosemanticity]] — Anthropic SAE dictionary learning on LM MLP activations (Transformer Circuits 2023). Tier A.
+- [[2025-mudide-switch-sae]] — **Switch SAEs**: MoE-routed TopK expert SAEs for compute-efficient dictionary scaling (ICLR 2025). Tier A.
 
-Concepts: [[sparse-autoencoder-dictionary-learning]] · [[monosemantic-features-vs-polysemantic-neurons]]
+Concepts: [[sparse-autoencoder-dictionary-learning]] · [[monosemantic-features-vs-polysemantic-neurons]] · [[switch-sae-expert-routing]]
 
 ## General topics (planned)
 
