@@ -12,6 +12,7 @@ distilled_from:
   - "[[2023-bunne-cellot-neural-ot]]"
   - "[[2019-peyre-computational-optimal-transport]]"
   - "[[2023-korotin-neural-optimal-transport]]"
+  - "[[2025-hertrich-importance-corrected-neural-jko]]"
 ---
 
 # Wasserstein distance
@@ -32,11 +33,15 @@ as a loss/geometry in generative modeling, alignment, and single-cell trajectory
 - Computing it exactly is an LP; entropic regularization gives the fast **Sinkhorn distance**
   surrogate ([[2013-cuturi-sinkhorn-distances]]).
 - Full definitions, metric properties, and geodesics: [[2019-peyre-computational-optimal-transport]].
+- Discrete **JKO** steps use the same \(W_2\) geometry as a proximal penalty; neural JKO CNFs
+  realize the dynamic / Benamou–Brenier form of each step
+  ([[2025-hertrich-importance-corrected-neural-jko]]).
 
 ## Related
 
 - background-for [[2013-cuturi-sinkhorn-distances]] — the smoothed, fast approximation
 - applies [[2023-bunne-cellot-neural-ot]] — optimizes the W₂ dual with neural potentials
 - applies [[2023-korotin-neural-optimal-transport]] — learns W₂ / γ-weak quadratic maps and plans
+- applies [[2025-hertrich-importance-corrected-neural-jko]] — \(W_2\) proximal / dynamic OT inside iterative neural JKO sampling
 - introduces [[2019-peyre-computational-optimal-transport]] — reference definitions and properties
 - extends [[monge-kantorovich-formulations]] — the distance is the optimal value of those problems
