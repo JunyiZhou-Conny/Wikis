@@ -9,6 +9,7 @@ tags:
   - topic/autoencoder
   - topic/dimensionality-reduction
 distilled_from:
+  - "[[1989-baldi-lae-pca]]"
   - "[[2020-bao-regularized-lae-pca]]"
   - "[[2019-rolinek-vae-pca-directions]]"
   - "[[2022-pham-pca-ae]]"
@@ -26,9 +27,12 @@ PCA variance threshold is meaningful depends entirely on whether the AE's axes a
 
 ## Details
 
+- **Classical theorem:** Baldi & Hornik prove the LAE MSE landscape has a unique global minimum
+  equal to orthogonal projection onto the leading \(p\)-PC subspace, with every other critical
+  point a saddle; \(A,B\) remain defined only up to invertible \(C\) ([[1989-baldi-lae-pca]]).
 - **Subspace, not axes:** an unregularized LAE recovers the PC subspace up to an invertible
   transform — axes are rotated/mixed, so per-axis variance is not a ranking
-  ([[2020-bao-regularized-lae-pca]]).
+  ([[2020-bao-regularized-lae-pca]], building on [[1989-baldi-lae-pca]]).
 - **Restoring order:** non-uniform ℓ2 regularization or (deterministic) nested dropout makes the
   LAE recover the exact ordered PCs; convergence is slow and worsens with latent dim
   ([[2020-bao-regularized-lae-pca]]).
@@ -40,7 +44,8 @@ PCA variance threshold is meaningful depends entirely on whether the AE's axes a
 
 ## Related
 
-- introduces [[2020-bao-regularized-lae-pca]] — exact condition for recovering ordered PCs from an LAE
+- introduces [[1989-baldi-lae-pca]] — canonical LAE↔PCA subspace theorem and saddle landscape
+- extends [[2020-bao-regularized-lae-pca]] — exact condition for recovering ordered PCs from an LAE
 - background-for [[2019-rolinek-vae-pca-directions]] — why VAE latents resemble PCA directions
 - applies [[2022-pham-pca-ae]] — an AE built to keep PCA ordering nonlinearly
 - background-for [[choosing-latent-dimension]] — explains when a PCA variance cutoff is even well-defined
