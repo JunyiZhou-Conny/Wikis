@@ -51,6 +51,7 @@ A common intuition: run PCA, count PCs for ~95% variance, use that as the latent
 
 ## Related
 
+- background-for [[1989-baldi-lae-pca]] — LAE optimum is the PC *subspace* (not ordered axes), so variance ceilings need extra structure
 - applies [[2020-raimundo-dr-parameter-tuning]] — shows scVI latent dim needs per-dataset tuning
 - introduces [[2026-zhan-pcae-ordered-latent]] — cumulative-variance selection when latents are PCA-ordered
 - contrasts [[2025-saha-ard-vae]] — learn/prune relevant dims instead of a fixed rule

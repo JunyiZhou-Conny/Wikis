@@ -56,6 +56,7 @@ components. It also analyzes convergence speed and proposes a gradient fix.
 
 ## Related
 
+- extends [[1989-baldi-lae-pca]] — takes Baldi & Hornik's unique PC-*subspace* minimum and adds regularizers that recover ordered, axis-aligned PCs
 - extends [[2006-hinton-deep-autoencoder]] — sharpens the classic "AE generalizes PCA" claim into an exact ordered-recovery condition
 - introduces [[linear-autoencoder-pca-equivalence]] — the formal LAE↔PCA correspondence and when ordering is recovered
 - background-for [[choosing-latent-dimension]] — explains why variance-thresholding needs *ordered* latent axes
