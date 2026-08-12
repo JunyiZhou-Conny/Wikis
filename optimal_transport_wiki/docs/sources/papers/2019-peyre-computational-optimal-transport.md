@@ -51,5 +51,7 @@ Sinkhorn algorithm, Wasserstein barycenters, Gromov-Wasserstein, and extensions 
 - background-for [[monge-kantorovich-formulations]] — textbook treatment of primal/dual OT
 - background-for [[gromov-wasserstein-distance]] — surveys GW among OT extensions
 - background-for [[balanced-vs-unbalanced-ot]] — situates unbalanced OT within computational OT
+- extends [[2016-genevay-stochastic-ot]] — surveys the stochastic / semi-discrete dual solvers that paper introduced
+- background-for [[stochastic-dual-ot]] — reference treatment of large-scale dual OT algorithms
 - [[Sources MOC]]
 - [[Optimal Transport MOC]]
