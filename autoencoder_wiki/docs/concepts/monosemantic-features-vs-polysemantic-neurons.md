@@ -43,3 +43,5 @@ features ([[2023-bricken-towards-monosemanticity]]).
 - background-for [[2006-hinton-deep-autoencoder]] — bottleneck codes are useful representations, not a claim of monosemantic neurons
 - applies [[sparse-autoencoder-dictionary-learning]] — the decomposition method that targets this distinction
 - contrasts [[passive-latent-dimensions]] — mixed-but-active neurons vs collapsed unused latent axes
+- contrasts [[2025-sun-dense-sae-latents]] — dense fire-rate ≠ polysemantic junk; some high-density SAE directions are coherent mechanistic features
+- contrasts [[dense-sae-latents]] — always-on residual signals vs the sparse monosemantic ideal
