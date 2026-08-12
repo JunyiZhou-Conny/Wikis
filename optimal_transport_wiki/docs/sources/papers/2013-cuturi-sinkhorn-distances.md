@@ -55,5 +55,7 @@ solvers and trivially GPU-parallel.
 - applies [[monge-kantorovich-formulations]] — regularizes the Kantorovich primal
 - background-for [[2019-peyre-computational-optimal-transport]] — the algorithmic core that monograph systematizes
 - benchmarks [[2018-alvarez-melis-gromov-wasserstein-alignment]] — used there as the inner solver for GW
+- background-for [[2016-genevay-stochastic-ot]] — Sinkhorn is the batch baseline that paper's SAG dual solver races
+- background-for [[stochastic-dual-ot]] — entropic dual geometry reused by sample-based dual ascent
 - [[Sources MOC]]
 - [[Optimal Transport MOC]]
