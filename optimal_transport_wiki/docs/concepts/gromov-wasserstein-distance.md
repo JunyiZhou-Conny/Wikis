@@ -10,6 +10,7 @@ tags:
 distilled_from:
   - "[[2018-alvarez-melis-gromov-wasserstein-alignment]]"
   - "[[2019-peyre-computational-optimal-transport]]"
+  - "[[2024-klein-genot]]"
 ---
 
 # Gromov-Wasserstein distance
@@ -33,10 +34,14 @@ objective.
   is an entropic OT (Sinkhorn) solve.
 - With L = L², GW½ is a genuine distance on metric-measure spaces (Mémoli 2011); surveyed in
   [[2019-peyre-computational-optimal-transport]].
+- **Neural / continuous:** GENOT parameterizes entropic (fused / unbalanced) GW conditionals with
+  flow matching so the coupling extrapolates beyond the training mini-batch
+  ([[2024-klein-genot]]).
 
 ## Related
 
 - introduces [[2018-alvarez-melis-gromov-wasserstein-alignment]] — GW for unsupervised cross-lingual alignment
 - background-for [[2019-peyre-computational-optimal-transport]] — GW among OT extensions
+- applies [[2024-klein-genot]] — neural entropic (fused/unbalanced) GW via conditional flow matching
 - extends [[monge-kantorovich-formulations]] — a quadratic relative of the Kantorovich coupling problem
 - applies [[entropic-regularization-sinkhorn]] — uses Sinkhorn as the inner solver
