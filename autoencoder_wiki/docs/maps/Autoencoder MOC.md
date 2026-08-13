@@ -12,6 +12,7 @@ Single-cell VAE / autoencoder topic index.
 
 ### Foundations
 
+- [[1988-bourlard-autoassociation-svd]] — **auto-associative MLP ↔ SVD / KL**: optimal bottleneck AE is truncated SVD; hidden nonlinearities useless (Bourlard & Kamp 1988). Tier A. Classical linear-AE root.
 - [[2006-hinton-deep-autoencoder]] — the original **deep autoencoder** (encoder/decoder/bottleneck, beats PCA). Tier A. Root of the general-AE thread.
 - [[2013-kingma-vae]] — the original **VAE** (reparameterization trick, ELBO). Tier A. Root of the VAE thread below.
 
@@ -39,6 +40,7 @@ Master notes: [[2026-06-17-002-vae-scrna-effectiveness-synthesis]] · Seed: [[20
 
 *Does PCA explained variance set a ceiling for the autoencoder latent dim?* Ingested sources:
 
+- [[1988-bourlard-autoassociation-svd]] — classical auto-associative MLP ↔ truncated SVD / PC-subspace theorem (Biological Cybernetics 1988). Tier A.
 - [[2019-rolinek-vae-pca-directions]] — **why** VAE latents resemble PCA directions (CVPR 2019). Tier A.
 - [[2020-bao-regularized-lae-pca]] — LAEs recover *ordered* PCs only with regularization (NeurIPS 2020). Tier A.
 - [[2025-saha-ard-vae]] — ARD prior prunes irrelevant VAE latent axes (WACV 2025). Tier B.

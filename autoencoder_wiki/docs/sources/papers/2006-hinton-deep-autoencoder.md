@@ -54,6 +54,7 @@ reconstruction and downstream visualization/classification.
 
 <Typed links — this is the general-AE root the VAE thread and DR work descend from.>
 
+- extends [[1988-bourlard-autoassociation-svd]] — moves from linear AE≡SVD/PCA to deep nonlinear codes that beat PCA
 - background-for [[2013-kingma-vae]] — the VAE adds a probabilistic latent + ELBO on top of this encoder/decoder/bottleneck idea
 - background-for [[2020-li-dr-benchmark]] — establishes the "nonlinear AE vs PCA" comparison this benchmark later runs at scale on scRNA
 - introduces [[vae-vs-linear-nonlinear-dr-benchmarks]] — the original "autoencoder beats linear DR" result

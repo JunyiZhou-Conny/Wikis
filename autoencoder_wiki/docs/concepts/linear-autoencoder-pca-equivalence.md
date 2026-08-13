@@ -9,6 +9,7 @@ tags:
   - topic/autoencoder
   - topic/dimensionality-reduction
 distilled_from:
+  - "[[1988-bourlard-autoassociation-svd]]"
   - "[[2020-bao-regularized-lae-pca]]"
   - "[[2019-rolinek-vae-pca-directions]]"
   - "[[2022-pham-pca-ae]]"
@@ -26,9 +27,14 @@ PCA variance threshold is meaningful depends entirely on whether the AE's axes a
 
 ## Details
 
+- **Classical SVD theorem:** Bourlard & Kamp prove that an auto-associative MLP with linear
+  outputs and bottleneck \(p < n\) has an MSE optimum given by truncated SVD of the centered
+  data — equivalently projection onto the leading \(p\)-PC / Karhunen–Loève subspace — and that
+  hidden nonlinearities are unnecessary; latent codes remain free up to invertible \(T\)
+  ([[1988-bourlard-autoassociation-svd]]).
 - **Subspace, not axes:** an unregularized LAE recovers the PC subspace up to an invertible
   transform — axes are rotated/mixed, so per-axis variance is not a ranking
-  ([[2020-bao-regularized-lae-pca]]).
+  ([[2020-bao-regularized-lae-pca]], building on [[1988-bourlard-autoassociation-svd]]).
 - **Restoring order:** non-uniform ℓ2 regularization or (deterministic) nested dropout makes the
   LAE recover the exact ordered PCs; convergence is slow and worsens with latent dim
   ([[2020-bao-regularized-lae-pca]]).
@@ -40,6 +46,7 @@ PCA variance threshold is meaningful depends entirely on whether the AE's axes a
 
 ## Related
 
+- introduces [[1988-bourlard-autoassociation-svd]] — canonical auto-associative MLP ↔ truncated SVD / PC-subspace theorem
 - introduces [[2020-bao-regularized-lae-pca]] — exact condition for recovering ordered PCs from an LAE
 - background-for [[2019-rolinek-vae-pca-directions]] — why VAE latents resemble PCA directions
 - applies [[2022-pham-pca-ae]] — an AE built to keep PCA ordering nonlinearly
