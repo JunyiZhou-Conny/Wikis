@@ -12,6 +12,7 @@ distilled_from:
   - "[[2018-chizat-scaling-algorithms-unbalanced]]"
   - "[[2019-sejourne-unbalanced-sinkhorn-divergences]]"
   - "[[2019-yang-scalable-unbalanced-ot-gans]]"
+  - "[[2024-klein-genot]]"
 ---
 
 # Balanced vs unbalanced optimal transport
@@ -37,7 +38,8 @@ robust to outliers/noise than balanced OT.
   ([[2018-chizat-scaling-algorithms-unbalanced]]); debiased **unbalanced Sinkhorn divergences** as
   ML losses ([[2019-sejourne-unbalanced-sinkhorn-divergences]]).
 - **Neural / scalable:** learn a transport map **plus a scaling factor** for mass, GAN-style
-  ([[2019-yang-scalable-unbalanced-ot-gans]]).
+  ([[2019-yang-scalable-unbalanced-ot-gans]]); or re-balance unbalanced EOT and regress neural
+  re-weightings while flow-matching conditionals ([[2024-klein-genot]]).
 - Balanced OT ([[monge-kantorovich-formulations]]) is the equal-mass special case.
 
 ## Related
@@ -45,6 +47,7 @@ robust to outliers/noise than balanced OT.
 - introduces [[2018-chizat-unbalanced-ot-formulations]] — dynamic & Kantorovich definitions of unbalanced OT
 - extends [[2018-chizat-scaling-algorithms-unbalanced]] — Sinkhorn scaling for the unbalanced problem
 - applies [[2019-yang-scalable-unbalanced-ot-gans]] — neural map + scaling factor for mass change
+- applies [[2024-klein-genot]] — U-GENOT: unbalanced linear/GW/fused EOT via re-balancing + conditional FM
 - background-for [[2019-sejourne-unbalanced-sinkhorn-divergences]] — robust debiased losses for the regime
 - background-for [[wasserstein-fisher-rao-metric]] — its distinguished metric interpolating transport and growth
 - contrasts [[monge-kantorovich-formulations]] — the balanced, exact-marginal baseline
