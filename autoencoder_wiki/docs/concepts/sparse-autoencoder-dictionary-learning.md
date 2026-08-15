@@ -11,6 +11,7 @@ tags:
 distilled_from:
   - "[[2023-bricken-towards-monosemanticity]]"
   - "[[2006-hinton-deep-autoencoder]]"
+  - "[[2024-braun-e2e-sae]]"
 ---
 
 # Sparse autoencoder as weak dictionary learning
@@ -44,3 +45,5 @@ interpretability of language-model MLPs ([[2023-bricken-towards-monosemanticity]
 - extends [[2006-hinton-deep-autoencoder]] — same reconstructive AE skeleton, opposite capacity regime (overcomplete + sparse vs bottleneck)
 - background-for [[monosemantic-features-vs-polysemantic-neurons]] — the tool used to obtain monosemantic units
 - contrasts [[linear-autoencoder-pca-equivalence]] — ordered PCA/LAE axes vs overcomplete sparse dictionary atoms
+- applies [[2024-braun-e2e-sae]] — e2e SAEs keep the overcomplete sparse AE form but train against model KL(+downstream MSE) instead of local activation MSE
+- background-for [[end-to-end-sae]] — local dictionary learning is the baseline the e2e objective revises

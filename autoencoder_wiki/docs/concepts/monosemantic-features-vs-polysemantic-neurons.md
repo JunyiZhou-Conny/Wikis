@@ -11,6 +11,7 @@ tags:
 distilled_from:
   - "[[2023-bricken-towards-monosemanticity]]"
   - "[[2006-hinton-deep-autoencoder]]"
+  - "[[2024-braun-e2e-sae]]"
 ---
 
 # Monosemantic features vs polysemantic neurons
@@ -43,3 +44,5 @@ features ([[2023-bricken-towards-monosemanticity]]).
 - background-for [[2006-hinton-deep-autoencoder]] — bottleneck codes are useful representations, not a claim of monosemantic neurons
 - applies [[sparse-autoencoder-dictionary-learning]] — the decomposition method that targets this distinction
 - contrasts [[passive-latent-dimensions]] — mixed-but-active neurons vs collapsed unused latent axes
+- applies [[2024-braun-e2e-sae]] — e2e training asks which candidate features are functionally important for model outputs, not only reconstructible
+- background-for [[end-to-end-sae]] — monosemantic candidates are the units e2e ranking tries to prioritize by behavior
