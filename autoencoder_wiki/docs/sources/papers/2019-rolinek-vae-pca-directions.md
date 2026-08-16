@@ -61,5 +61,6 @@ directions of the data, collapsing to PCA in the linear case.
 - background-for [[choosing-latent-dimension]] — the "VAE ≈ local PCA" result people cite when proposing PCA-style latent sizing
 - introduces [[linear-autoencoder-pca-equivalence]] — the linear-case collapse of VAE/AE onto PCA directions
 - benchmarks [[2018-way-tybalt]] — sibling VAE source in the vault where latent structure/tuning matters
+- benchmarks [[2019-locatello-disentanglement-challenging]] — sibling 2019 critique: local PCA alignment vs factor-metric disentanglement claims
 - [[Sources MOC]]
 - [[Autoencoder MOC]]
