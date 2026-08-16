@@ -50,3 +50,5 @@ data, not the model).
 - background-for [[choosing-latent-dimension]] — passive-dimension signals as a way to pick/verify latent size
 - contrasts [[intrinsic-dimension-latent-sizing]] — model-side collapse vs data-side degrees of freedom
 - contrasts [[monosemantic-features-vs-polysemantic-neurons]] — collapsed unused VAE axes vs mixed-but-active polysemantic neurons
+- contrasts [[unsupervised-disentanglement-impossibility]] — unused-axis collapse vs non-identifiability of the *active* factor basis
+- applies [[2019-locatello-disentanglement-challenging]] — score noise / seed dominance partly reflects which axes stay informative

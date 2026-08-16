@@ -14,6 +14,9 @@ Single-cell VAE / autoencoder topic index.
 
 - [[2006-hinton-deep-autoencoder]] — the original **deep autoencoder** (encoder/decoder/bottleneck, beats PCA). Tier A. Root of the general-AE thread.
 - [[2013-kingma-vae]] — the original **VAE** (reparameterization trick, ELBO). Tier A. Root of the VAE thread below.
+- [[2019-locatello-disentanglement-challenging]] — **unsupervised disentanglement reality check** (ICML 2019 Best Paper): impossibility without inductive bias + 12k-model study. Tier A.
+
+Concept: [[unsupervised-disentanglement-impossibility]] — factorized-prior non-identifiability of disentangled latents
 
 ### Perturbation prediction stack (refs 12–14)
 
@@ -68,6 +71,7 @@ Concepts: [[choosing-latent-dimension]] · [[linear-autoencoder-pca-equivalence]
 - [[latent-arithmetic-vs-global-shift]]
 - [[sparse-autoencoder-dictionary-learning]]
 - [[monosemantic-features-vs-polysemantic-neurons]]
+- [[unsupervised-disentanglement-impossibility]]
 
 ### Sparse autoencoders & monosemantic features (2026-07-10)
 
