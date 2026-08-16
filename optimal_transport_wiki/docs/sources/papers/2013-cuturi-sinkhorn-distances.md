@@ -54,6 +54,8 @@ solvers and trivially GPU-parallel.
 - background-for [[wasserstein-distance]] — a fast smoothed surrogate for the Wasserstein distance
 - applies [[monge-kantorovich-formulations]] — regularizes the Kantorovich primal
 - background-for [[2019-peyre-computational-optimal-transport]] — the algorithmic core that monograph systematizes
+- background-for [[2019-genevay-sample-complexity-sinkhorn]] — Genevay et al. prove \(1/\sqrt{n}\) sample rates for Sinkhorn / Sinkhorn divergences
+- background-for [[sample-complexity-ot]] — computational Sinkhorn is what unlocks better statistical rates
 - benchmarks [[2018-alvarez-melis-gromov-wasserstein-alignment]] — used there as the inner solver for GW
 - [[Sources MOC]]
 - [[Optimal Transport MOC]]

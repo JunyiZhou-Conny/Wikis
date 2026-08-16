@@ -20,6 +20,7 @@ Topic index for optimal transport: from Monge/Kantorovich foundations to neural 
 
 - [[2013-cuturi-sinkhorn-distances]] — entropic regularization + Sinkhorn scaling (NeurIPS 2013). Tier A. The computational root of modern OT.
 - [[2019-peyre-computational-optimal-transport]] — the standard computational-OT monograph (Peyré & Cuturi). Tier A.
+- [[2019-genevay-sample-complexity-sinkhorn]] — sample complexity of Sinkhorn divergences: \(1/\sqrt{n}\) rates bridging OT↔MMD (AISTATS 2019). Tier A.
 
 ## Distances & couplings
 
@@ -42,6 +43,7 @@ Topic index for optimal transport: from Monge/Kantorovich foundations to neural 
 - [[monge-kantorovich-formulations]]
 - [[wasserstein-distance]]
 - [[entropic-regularization-sinkhorn]]
+- [[sample-complexity-ot]]
 - [[gromov-wasserstein-distance]]
 - [[balanced-vs-unbalanced-ot]]
 - [[wasserstein-fisher-rao-metric]]

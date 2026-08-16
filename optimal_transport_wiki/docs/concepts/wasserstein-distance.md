@@ -12,6 +12,7 @@ distilled_from:
   - "[[2023-bunne-cellot-neural-ot]]"
   - "[[2019-peyre-computational-optimal-transport]]"
   - "[[2023-korotin-neural-optimal-transport]]"
+  - "[[2019-genevay-sample-complexity-sinkhorn]]"
 ---
 
 # Wasserstein distance
@@ -31,6 +32,9 @@ as a loss/geometry in generative modeling, alignment, and single-cell trajectory
   ([[2023-bunne-cellot-neural-ot]], [[2023-korotin-neural-optimal-transport]]).
 - Computing it exactly is an LP; entropic regularization gives the fast **Sinkhorn distance**
   surrogate ([[2013-cuturi-sinkhorn-distances]]).
+- Empirically estimated \(W_p\) suffers a **curse of dimensionality**; Sinkhorn divergences
+  restore \(1/\sqrt{n}\) rates at finite \(\varepsilon\)
+  ([[2019-genevay-sample-complexity-sinkhorn]], [[sample-complexity-ot]]).
 - Full definitions, metric properties, and geodesics: [[2019-peyre-computational-optimal-transport]].
 
 ## Related
@@ -40,3 +44,4 @@ as a loss/geometry in generative modeling, alignment, and single-cell trajectory
 - applies [[2023-korotin-neural-optimal-transport]] — learns W₂ / γ-weak quadratic maps and plans
 - introduces [[2019-peyre-computational-optimal-transport]] — reference definitions and properties
 - extends [[monge-kantorovich-formulations]] — the distance is the optimal value of those problems
+- contrasts [[2019-genevay-sample-complexity-sinkhorn]] — Sinkhorn regularization buys parametric sample rates vs plain \(W_p\)
