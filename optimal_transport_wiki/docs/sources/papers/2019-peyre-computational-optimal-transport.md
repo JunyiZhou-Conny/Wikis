@@ -51,5 +51,7 @@ Sinkhorn algorithm, Wasserstein barycenters, Gromov-Wasserstein, and extensions 
 - background-for [[monge-kantorovich-formulations]] — textbook treatment of primal/dual OT
 - background-for [[gromov-wasserstein-distance]] — surveys GW among OT extensions
 - background-for [[balanced-vs-unbalanced-ot]] — situates unbalanced OT within computational OT
+- background-for [[2019-genevay-sample-complexity-sinkhorn]] — Genevay et al. fill the sample-complexity half of the OT↔MMD bridge surveyed here
+- background-for [[sample-complexity-ot]] — monograph backdrop for OT vs MMD statistical rates
 - [[Sources MOC]]
 - [[Optimal Transport MOC]]
