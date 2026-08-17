@@ -11,6 +11,7 @@ tags:
 distilled_from:
   - "[[2023-bricken-towards-monosemanticity]]"
   - "[[2006-hinton-deep-autoencoder]]"
+  - "[[2025-pach-sae-vlm-monosemantic]]"
 ---
 
 # Monosemantic features vs polysemantic neurons
@@ -41,5 +42,7 @@ features ([[2023-bricken-towards-monosemanticity]]).
 
 - introduces [[2023-bricken-towards-monosemanticity]] — SAEs as a practical route to monosemantic features in LM MLPs
 - background-for [[2006-hinton-deep-autoencoder]] — bottleneck codes are useful representations, not a claim of monosemantic neurons
+- applies [[2025-pach-sae-vlm-monosemantic]] — measures and improves the monosemantic gap for CLIP neurons vs vision SAE latents; steers MLLMs from monosemantic vision features
 - applies [[sparse-autoencoder-dictionary-learning]] — the decomposition method that targets this distinction
+- applies [[vision-sae-monosemanticity-score]] — scalable image-similarity proxy for monosemantic vs polysemantic units in vision
 - contrasts [[passive-latent-dimensions]] — mixed-but-active neurons vs collapsed unused latent axes

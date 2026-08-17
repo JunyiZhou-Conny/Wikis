@@ -11,6 +11,7 @@ tags:
 distilled_from:
   - "[[2023-bricken-towards-monosemanticity]]"
   - "[[2006-hinton-deep-autoencoder]]"
+  - "[[2025-pach-sae-vlm-monosemantic]]"
 ---
 
 # Sparse autoencoder as weak dictionary learning
@@ -24,7 +25,8 @@ reconstruct activations as a sparse sum of learned feature directions.
 Classic deep autoencoders compress through a bottleneck ([[2006-hinton-deep-autoencoder]]). SAEs
 flip that goal: expand the code and force sparsity so each active unit is a candidate
 **feature**, not a dense compressed coordinate. That is the workhorse for modern mechanistic
-interpretability of language-model MLPs ([[2023-bricken-towards-monosemanticity]]).
+interpretability of language-model MLPs ([[2023-bricken-towards-monosemanticity]]) and, more
+recently, vision–language encoders ([[2025-pach-sae-vlm-monosemantic]]).
 
 ## Details
 
@@ -42,5 +44,7 @@ interpretability of language-model MLPs ([[2023-bricken-towards-monosemanticity]
 
 - introduces [[2023-bricken-towards-monosemanticity]] — detailed SAE success on a 512-neuron MLP LM
 - extends [[2006-hinton-deep-autoencoder]] — same reconstructive AE skeleton, opposite capacity regime (overcomplete + sparse vs bottleneck)
+- applies [[2025-pach-sae-vlm-monosemantic]] — BatchTopK / Matryoshka SAEs on CLIP activations, scored with vision MS and used to steer LLaVA
 - background-for [[monosemantic-features-vs-polysemantic-neurons]] — the tool used to obtain monosemantic units
+- background-for [[vision-sae-monosemanticity-score]] — dictionary atoms that MS ranks for visual coherence
 - contrasts [[linear-autoencoder-pca-equivalence]] — ordered PCA/LAE axes vs overcomplete sparse dictionary atoms
