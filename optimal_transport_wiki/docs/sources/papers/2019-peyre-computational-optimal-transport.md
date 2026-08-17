@@ -51,5 +51,6 @@ Sinkhorn algorithm, Wasserstein barycenters, Gromov-Wasserstein, and extensions 
 - background-for [[monge-kantorovich-formulations]] — textbook treatment of primal/dual OT
 - background-for [[gromov-wasserstein-distance]] — surveys GW among OT extensions
 - background-for [[balanced-vs-unbalanced-ot]] — situates unbalanced OT within computational OT
+- background-for [[displacement-interpolation]] — DI / dynamic OT surveyed among computational tools
 - [[Sources MOC]]
 - [[Optimal Transport MOC]]
