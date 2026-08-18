@@ -23,6 +23,7 @@ Topic index for optimal transport: from Monge/Kantorovich foundations to neural 
 
 ## Distances & couplings
 
+- [[2015-fournier-empirical-wasserstein-rates]] — empirical \(W_p(\mu_N,\mu)\) rates + concentration (PTRF 2015). Tier A. Statistical root.
 - [[2018-alvarez-melis-gromov-wasserstein-alignment]] — Gromov-Wasserstein for aligning incomparable spaces (EMNLP 2018). Tier A.
 
 ## Neural / large-scale OT
@@ -41,6 +42,7 @@ Topic index for optimal transport: from Monge/Kantorovich foundations to neural 
 
 - [[monge-kantorovich-formulations]]
 - [[wasserstein-distance]]
+- [[empirical-wasserstein-rates]]
 - [[entropic-regularization-sinkhorn]]
 - [[gromov-wasserstein-distance]]
 - [[balanced-vs-unbalanced-ot]]
