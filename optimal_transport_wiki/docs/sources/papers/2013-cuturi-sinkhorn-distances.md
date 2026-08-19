@@ -55,5 +55,6 @@ solvers and trivially GPU-parallel.
 - applies [[monge-kantorovich-formulations]] — regularizes the Kantorovich primal
 - background-for [[2019-peyre-computational-optimal-transport]] — the algorithmic core that monograph systematizes
 - benchmarks [[2018-alvarez-melis-gromov-wasserstein-alignment]] — used there as the inner solver for GW
+- background-for [[2025-geuter-universal-neural-ot]] — UNOT amortizes these scaling iterates (predict \(g\), then 1–few Sinkhorn steps)
 - [[Sources MOC]]
 - [[Optimal Transport MOC]]
