@@ -64,5 +64,7 @@ cells and patients.
 - background-for [[wasserstein-distance]] — the W₂ objective whose dual it optimizes
 - benchmarks [[2019-yang-scalable-unbalanced-ot-gans]] — sibling neural-OT approach; motivates unbalanced extensions for growth/death
 - extends [[2013-cuturi-sinkhorn-distances]] — cites entropic OT as the fast discrete solver it replaces with a neural dual
+- applies [[c-concave-potentials]] — ICNN convex \(g\) is the quadratic \(c\)-concave potential; \(T=\nabla g\)
+- applies [[1996-gangbo-geometry-optimal-transport]] — uses the Brenier special case of the general-cost map theorem
 - [[Sources MOC]]
 - [[Optimal Transport MOC]]

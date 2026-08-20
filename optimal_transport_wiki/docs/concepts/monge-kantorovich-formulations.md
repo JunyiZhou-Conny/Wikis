@@ -13,6 +13,7 @@ distilled_from:
   - "[[2018-alvarez-melis-gromov-wasserstein-alignment]]"
   - "[[2019-peyre-computational-optimal-transport]]"
   - "[[2023-korotin-neural-optimal-transport]]"
+  - "[[1996-gangbo-geometry-optimal-transport]]"
 ---
 
 # Monge and Kantorovich formulations of OT
@@ -36,6 +37,9 @@ map as their gradient). Knowing the primal/dual pair explains why methods look s
   optimal map to ∇f*, which **neural OT** exploits ([[2023-bunne-cellot-neural-ot]]). Weak OT
   extends the dual via a \(C\)-transform over conditional measures, enabling stochastic plans
   ([[2023-korotin-neural-optimal-transport]]).
+- **When a map exists:** for strictly convex \(c(x,y)=h(x-y)\), an absolutely continuous source
+  yields a unique Kantorovich plan induced by \(s=\mathrm{id}-(\nabla h)^{-1}\circ\nabla\psi\)
+  with \(\psi\) \(c\)-concave ([[1996-gangbo-geometry-optimal-transport]], [[c-concave-potentials]]).
 - The monograph [[2019-peyre-computational-optimal-transport]] is the reference treatment.
 
 ## Related
@@ -45,3 +49,4 @@ map as their gradient). Knowing the primal/dual pair explains why methods look s
 - applies [[2023-korotin-neural-optimal-transport]] — maximin dual for strong/weak costs → stochastic maps
 - background-for [[2018-alvarez-melis-gromov-wasserstein-alignment]] — GW builds on the coupling polytope
 - extends [[balanced-vs-unbalanced-ot]] — unbalanced OT relaxes the Kantorovich marginal constraints
+- applies [[1996-gangbo-geometry-optimal-transport]] — geometric conditions under which the Kantorovich plan is a unique Monge map

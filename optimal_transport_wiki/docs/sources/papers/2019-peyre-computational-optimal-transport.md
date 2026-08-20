@@ -51,5 +51,7 @@ Sinkhorn algorithm, Wasserstein barycenters, Gromov-Wasserstein, and extensions 
 - background-for [[monge-kantorovich-formulations]] — textbook treatment of primal/dual OT
 - background-for [[gromov-wasserstein-distance]] — surveys GW among OT extensions
 - background-for [[balanced-vs-unbalanced-ot]] — situates unbalanced OT within computational OT
+- extends [[1996-gangbo-geometry-optimal-transport]] — surveys the Brenier–Gangbo–McCann map theorem and \(c\)-transforms
+- background-for [[c-concave-potentials]] — computational reference for \(c\)-concave dual potentials
 - [[Sources MOC]]
 - [[Optimal Transport MOC]]
