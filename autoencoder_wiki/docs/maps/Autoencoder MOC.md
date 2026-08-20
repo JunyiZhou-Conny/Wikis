@@ -15,6 +15,12 @@ Single-cell VAE / autoencoder topic index.
 - [[2006-hinton-deep-autoencoder]] — the original **deep autoencoder** (encoder/decoder/bottleneck, beats PCA). Tier A. Root of the general-AE thread.
 - [[2013-kingma-vae]] — the original **VAE** (reparameterization trick, ELBO). Tier A. Root of the VAE thread below.
 
+### Unsupervised disentanglement (classic VAE thread)
+
+- [[2018-chen-beta-tcvae]] — **β-TCVAE**: ELBO KL = index-code MI + total correlation + dimension-wise KL; reweight only TC; introduce MIG (NeurIPS 2018). Tier A.
+
+Concept: [[elbo-tc-decomposition]] — isolate the TC already inside the VAE encoder KL
+
 ### Perturbation prediction stack (refs 12–14)
 
 - [[2018-lopez-scvi]] — scVI, foundational scRNA **VAE** (Lopez et al. 2018)
@@ -68,6 +74,7 @@ Concepts: [[choosing-latent-dimension]] · [[linear-autoencoder-pca-equivalence]
 - [[latent-arithmetic-vs-global-shift]]
 - [[sparse-autoencoder-dictionary-learning]]
 - [[monosemantic-features-vs-polysemantic-neurons]]
+- [[elbo-tc-decomposition]]
 
 ### Sparse autoencoders & monosemantic features (2026-07-10)
 

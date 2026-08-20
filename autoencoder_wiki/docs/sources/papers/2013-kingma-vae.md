@@ -60,5 +60,7 @@ is the **variational autoencoder**.
 - introduces [[vae-elbo-scrna-count-models]] — the ELBO / KL objective these count models adapt
 - contrasts [[probabilistic-vae-vs-count-autoencoder]] — defines the "variational" side of that split
 - contrasts [[2023-bricken-towards-monosemanticity]] — end-to-end ELBO latents vs post-hoc L1-sparse AE on frozen activations
+- background-for [[2018-chen-beta-tcvae]] — the encoder KL this paper introduces is later split into index-code MI + TC + dimension-wise KL
+- introduces [[elbo-tc-decomposition]] — the three-way split lives inside the unmodified ELBO
 - [[Sources MOC]]
 - [[Autoencoder MOC]]
