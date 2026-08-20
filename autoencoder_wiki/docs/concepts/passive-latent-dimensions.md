@@ -50,3 +50,5 @@ data, not the model).
 - background-for [[choosing-latent-dimension]] — passive-dimension signals as a way to pick/verify latent size
 - contrasts [[intrinsic-dimension-latent-sizing]] — model-side collapse vs data-side degrees of freedom
 - contrasts [[monosemantic-features-vs-polysemantic-neurons]] — collapsed unused VAE axes vs mixed-but-active polysemantic neurons
+- applies [[2018-chen-beta-tcvae]] — dimension-wise KL in the ELBO TC-split is the per-axis complexity penalty; TC also hits 0 under full collapse
+- background-for [[elbo-tc-decomposition]] — unused-axis story is term (iii) of that split, not the TC independence term
