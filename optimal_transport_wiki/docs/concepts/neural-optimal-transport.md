@@ -12,6 +12,7 @@ distilled_from:
   - "[[2023-bunne-cellot-neural-ot]]"
   - "[[2019-yang-scalable-unbalanced-ot-gans]]"
   - "[[2023-korotin-neural-optimal-transport]]"
+  - "[[1996-gangbo-geometry-optimal-transport]]"
 ---
 
 # Neural optimal transport
@@ -44,3 +45,5 @@ generative modeling, unpaired translation, and single-cell perturbation predicti
 - applies [[2019-yang-scalable-unbalanced-ot-gans]] — GAN-style neural solver, extended to unbalanced OT
 - introduces [[2023-korotin-neural-optimal-transport]] — maximin neural solver for strong/weak OT plans
 - extends [[monge-kantorovich-formulations]] — a neural parameterization of the OT dual
+- applies [[c-concave-potentials]] — ICNN / dual-potential solvers learn the potential that generates the map
+- applies [[1996-gangbo-geometry-optimal-transport]] — existence of the strong-cost Monge map those networks target
