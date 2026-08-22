@@ -18,6 +18,7 @@ Topic index for optimal transport: from Monge/Kantorovich foundations to neural 
 
 ## Foundations
 
+- [[1942-kantorovich-translocation-of-masses]] — coupling / translocation formulation and potential criterion (Doklady AN SSSR 1942). Tier A. The formulation modern OT is named for.
 - [[2013-cuturi-sinkhorn-distances]] — entropic regularization + Sinkhorn scaling (NeurIPS 2013). Tier A. The computational root of modern OT.
 - [[2019-peyre-computational-optimal-transport]] — the standard computational-OT monograph (Peyré & Cuturi). Tier A.
 

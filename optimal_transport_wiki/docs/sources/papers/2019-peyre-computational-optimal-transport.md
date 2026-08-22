@@ -46,6 +46,7 @@ Sinkhorn algorithm, Wasserstein barycenters, Gromov-Wasserstein, and extensions 
 
 ## Related
 
+- extends [[1942-kantorovich-translocation-of-masses]] — textbook treatment of the Kantorovich problem and dual that the 1942 note introduces
 - extends [[2013-cuturi-sinkhorn-distances]] — systematizes the entropic/Sinkhorn method it helped popularize
 - introduces [[wasserstein-distance]] — canonical reference definition used across the wiki
 - background-for [[monge-kantorovich-formulations]] — textbook treatment of primal/dual OT
