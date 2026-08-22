@@ -61,5 +61,7 @@ reconstruction and downstream visualization/classification.
 - background-for [[2023-bricken-towards-monosemanticity]] — SAE reuses AE reconstruction but targets overcomplete sparse features, not a compressive bottleneck
 - background-for [[sparse-autoencoder-dictionary-learning]] — the reconstructive AE skeleton SAEs inherit and invert (expand + sparsify)
 - background-for [[monosemantic-features-vs-polysemantic-neurons]] — useful codes ≠ monosemantic neuron axes
+- background-for [[2025-chen-dc-ae]] — DC-AE keeps the reconstructive bottleneck but makes it a spatial (H/f × W/f) grid for latent diffusion
+- background-for [[spatial-compression-autoencoder]] — the vector-code ancestor of today's spatial-f image AEs
 - [[Sources MOC]]
 - [[Autoencoder MOC]]
