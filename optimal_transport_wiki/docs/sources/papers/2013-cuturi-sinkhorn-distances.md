@@ -52,6 +52,7 @@ solvers and trivially GPU-parallel.
 
 - introduces [[entropic-regularization-sinkhorn]] — the entropic-OT / Sinkhorn scheme itself
 - background-for [[wasserstein-distance]] — a fast smoothed surrogate for the Wasserstein distance
+- applies [[1942-kantorovich-translocation-of-masses]] — entropic regularization of Kantorovich's linear program over couplings
 - applies [[monge-kantorovich-formulations]] — regularizes the Kantorovich primal
 - background-for [[2019-peyre-computational-optimal-transport]] — the algorithmic core that monograph systematizes
 - benchmarks [[2018-alvarez-melis-gromov-wasserstein-alignment]] — used there as the inner solver for GW

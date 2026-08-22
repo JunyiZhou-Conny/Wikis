@@ -8,6 +8,7 @@ tags:
   - domain/math
   - topic/wasserstein
 distilled_from:
+  - "[[1942-kantorovich-translocation-of-masses]]"
   - "[[2013-cuturi-sinkhorn-distances]]"
   - "[[2023-bunne-cellot-neural-ot]]"
   - "[[2019-peyre-computational-optimal-transport]]"
@@ -32,9 +33,13 @@ as a loss/geometry in generative modeling, alignment, and single-cell trajectory
 - Computing it exactly is an LP; entropic regularization gives the fast **Sinkhorn distance**
   surrogate ([[2013-cuturi-sinkhorn-distances]]).
 - Full definitions, metric properties, and geodesics: [[2019-peyre-computational-optimal-transport]].
+- The metrization itself is already proposed in [[1942-kantorovich-translocation-of-masses]]:
+  take \(r=\rho\) and use the minimal translocation work \(W(\Phi,\Phi')\) as "the most natural"
+  distance on mass distributions.
 
 ## Related
 
+- introduces [[1942-kantorovich-translocation-of-masses]] — proposes \(W\) as a metric on mass distributions
 - background-for [[2013-cuturi-sinkhorn-distances]] — the smoothed, fast approximation
 - applies [[2023-bunne-cellot-neural-ot]] — optimizes the W₂ dual with neural potentials
 - applies [[2023-korotin-neural-optimal-transport]] — learns W₂ / γ-weak quadratic maps and plans
