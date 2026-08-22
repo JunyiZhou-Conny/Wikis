@@ -14,6 +14,7 @@ distilled_from:
   - "[[2026-zhan-pcae-ordered-latent]]"
   - "[[2020-raimundo-dr-parameter-tuning]]"
   - "[[2022-bonheme-fondue]]"
+  - "[[2025-chen-dc-ae]]"
 ---
 
 # Choosing the latent dimension of an autoencoder / VAE
@@ -48,6 +49,9 @@ A common intuition: run PCA, count PCs for ~95% variance, use that as the latent
   ([[2022-bonheme-fondue]]) find relevant dims without full grid search.
 - **Track intrinsic dimension** — size to the data's ID ([[intrinsic-dimension-latent-sizing]]);
   one preprint argues **2–3× ID** to protect rare subtypes ([[2026-ritschel-vae-knowledge-compression]]).
+- **Spatial vs channel factorization** (image AEs) — hold total latent volume roughly fixed
+  and trade grid size against channels (raise C as f grows). [[2025-chen-dc-ae]] shows that
+  matched volume does *not* make high-f training as easy as f8.
 
 ## Related
 
@@ -56,3 +60,5 @@ A common intuition: run PCA, count PCs for ~95% variance, use that as the latent
 - contrasts [[2025-saha-ard-vae]] — learn/prune relevant dims instead of a fixed rule
 - background-for [[intrinsic-dimension-latent-sizing]] — intrinsic dimension as the underlying target
 - extends [[hyperparameter-sensitivity-vae-scrna]] — the vault's existing "sweep, don't default" note
+- applies [[2025-chen-dc-ae]] — (f, C) factorization of a fixed latent volume; high-f still harder to optimize than f8
+- applies [[spatial-compression-autoencoder]] — for image AEs the “latent dim” knob is often spatial ratio f, not a vector width
