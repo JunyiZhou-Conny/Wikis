@@ -24,12 +24,14 @@ Topic index for optimal transport: from Monge/Kantorovich foundations to neural 
 ## Distances & couplings
 
 - [[2018-alvarez-melis-gromov-wasserstein-alignment]] — Gromov-Wasserstein for aligning incomparable spaces (EMNLP 2018). Tier A.
+- [[2025-mazelet-ulot-fugw-plan-prediction]] — ULOT: amortized FUGW plan prediction on unbalanced graphs (NeurIPS 2025). Tier A.
 
 ## Neural / large-scale OT
 
 - [[2023-korotin-neural-optimal-transport]] — Neural OT: maximin dual solver for strong/weak costs and stochastic plans (ICLR 2023 spotlight). Tier A.
 - [[2023-bunne-cellot-neural-ot]] — CellOT: neural OT via input-convex nets for single-cell perturbations (Nature Methods 2023). Tier A.
 - [[2019-yang-scalable-unbalanced-ot-gans]] — unbalanced OT via a GAN-style transport map + scaling factor (ICLR 2019). Tier A.
+- [[2025-mazelet-ulot-fugw-plan-prediction]] — ULOT: GNN + cross-attention predicts FUGW couplings in \(O(n_1 n_2)\) (NeurIPS 2025). Tier A.
 
 ## Unbalanced OT (mass creation / destruction)
 
