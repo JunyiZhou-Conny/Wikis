@@ -12,6 +12,7 @@ source_doc: "[[2018-lopez-scvi]]"
 distilled_from:
   - "[[2018-lopez-scvi]]"
   - "[[2026-06-17-002-vae-scrna-effectiveness-synthesis]]"
+  - "[[2015-sohn-cvae]]"
 ---
 
 # VAE and ELBO for scRNA count data
@@ -33,3 +34,5 @@ Plain MSE autoencoders treat expression as Gaussian — a poor match for sparse 
 - [[probabilistic-vae-vs-count-autoencoder]]
 - [[2018-lopez-scvi]]
 - [[2021-xu-scanvi]]
+- applies [[2015-sohn-cvae]] — same SGVB / KL bound, written as a *conditional* \(\log p(y|x)\) ELBO
+- applies [[conditional-vae]] — the observation-modulated prior is how this ELBO becomes task-conditional
