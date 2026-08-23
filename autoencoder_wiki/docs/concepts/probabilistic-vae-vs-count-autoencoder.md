@@ -13,6 +13,7 @@ source_doc: "[[2018-lopez-scvi]]"
 distilled_from:
   - "[[2018-lopez-scvi]]"
   - "[[2019-eraslan-dca]]"
+  - "[[2015-sohn-cvae]]"
 ---
 
 # Probabilistic VAE vs count autoencoder (scVI vs DCA)
@@ -39,3 +40,5 @@ Pick based on whether you need **generative latent inference** or **denoised cou
 - extends [[vae-elbo-scrna-count-models]] — the ELBO/count-likelihood objective this split turns on
 - introduces [[2018-lopez-scvi]] — the variational (scVI) side of the split
 - contrasts [[2019-eraslan-dca]] — the deterministic count-autoencoder (DCA) side
+- applies [[2015-sohn-cvae]] — CVAE is the structured-output / multimodal example of the variational side
+- applies [[conditional-vae]] — conditioning the prior does not leave the variational family

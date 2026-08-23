@@ -14,6 +14,15 @@ Single-cell VAE / autoencoder topic index.
 
 - [[2006-hinton-deep-autoencoder]] — the original **deep autoencoder** (encoder/decoder/bottleneck, beats PCA). Tier A. Root of the general-AE thread.
 - [[2013-kingma-vae]] — the original **VAE** (reparameterization trick, ELBO). Tier A. Root of the VAE thread below.
+- [[2015-sohn-cvae]] — the original **conditional VAE** (observation-modulated prior \(p(z|x)\), structured \(p(y|x)\)). Tier A.
+
+### Conditional / structured-output VAE (2026-08-23)
+
+*One-to-many \(p(y|x)\) instead of unconditional \(p(x)\) — the template behind label-conditioned scRNA VAEs:*
+
+- [[2015-sohn-cvae]] — CVAE / GSNN: observation-modulated prior, hybrid train/test objective (NIPS 2015). Tier A.
+
+Concept: [[conditional-vae]]
 
 ### Perturbation prediction stack (refs 12–14)
 
@@ -66,6 +75,7 @@ Concepts: [[choosing-latent-dimension]] · [[linear-autoencoder-pca-equivalence]
 - [[hyperparameter-sensitivity-vae-scrna]]
 - [[probabilistic-vae-vs-count-autoencoder]]
 - [[latent-arithmetic-vs-global-shift]]
+- [[conditional-vae]]
 - [[sparse-autoencoder-dictionary-learning]]
 - [[monosemantic-features-vs-polysemantic-neurons]]
 

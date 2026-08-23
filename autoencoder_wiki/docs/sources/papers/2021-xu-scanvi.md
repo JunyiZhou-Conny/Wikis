@@ -48,6 +48,8 @@ Xu et al., *Molecular Systems Biology* 2021. Extends **scVI** with semi-supervis
 
 - extends [[2018-lopez-scvi]] — scANVI adds semi-supervised labels on top of scVI's latent
 - applies [[probabilistic-vae-vs-count-autoencoder]] — a variational (scVI-family) model, not a deterministic count AE
+- applies [[conditional-vae]] — label / batch-conditioned generation is the CVAE pattern on a count decoder
+- applies [[2015-sohn-cvae]] — same observation-modulated \(p(y|x,z)\) idea; here \(x\) is expression and \(y\) includes labels
 - background-for [[vae-elbo-scrna-count-models]] — extends the scVI ELBO with label-conditioned components
 - background-for [[2026-06-17-002-vae-scrna-effectiveness-synthesis]] — ecosystem-extension anchor paper
 - [[Sources MOC]]
