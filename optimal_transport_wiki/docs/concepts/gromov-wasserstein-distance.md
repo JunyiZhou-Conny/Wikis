@@ -10,6 +10,7 @@ tags:
 distilled_from:
   - "[[2018-alvarez-melis-gromov-wasserstein-alignment]]"
   - "[[2019-peyre-computational-optimal-transport]]"
+  - "[[2025-mazelet-ulot-fugw-plan-prediction]]"
 ---
 
 # Gromov-Wasserstein distance
@@ -33,6 +34,9 @@ objective.
   is an entropic OT (Sinkhorn) solve.
 - With L = L², GW½ is a genuine distance on metric-measure spaces (Mémoli 2011); surveyed in
   [[2019-peyre-computational-optimal-transport]].
+- **Fused / unbalanced GW** adds a Wasserstein feature term and KL marginal penalties (FUGW).
+  [[2025-mazelet-ulot-fugw-plan-prediction]] amortizes those plans with a GNN rather than
+  iterating cubic linearizations.
 
 ## Related
 
@@ -40,3 +44,4 @@ objective.
 - background-for [[2019-peyre-computational-optimal-transport]] — GW among OT extensions
 - extends [[monge-kantorovich-formulations]] — a quadratic relative of the Kantorovich coupling problem
 - applies [[entropic-regularization-sinkhorn]] — uses Sinkhorn as the inner solver
+- applies [[2025-mazelet-ulot-fugw-plan-prediction]] — amortized FUGW plans; GW term plus features and unbalanced mass

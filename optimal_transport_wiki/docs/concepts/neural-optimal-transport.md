@@ -12,6 +12,7 @@ distilled_from:
   - "[[2023-bunne-cellot-neural-ot]]"
   - "[[2019-yang-scalable-unbalanced-ot-gans]]"
   - "[[2023-korotin-neural-optimal-transport]]"
+  - "[[2025-mazelet-ulot-fugw-plan-prediction]]"
 ---
 
 # Neural optimal transport
@@ -35,8 +36,11 @@ generative modeling, unpaired translation, and single-cell perturbation predicti
   factor) with GAN-style or dual-maximin updates ([[2019-yang-scalable-unbalanced-ot-gans]],
   [[2023-korotin-neural-optimal-transport]]). Korotin et al. cover **weak** costs and stochastic
   plans \(T(x,z)\), recovering deterministic strong-cost maps as a special case.
-- Both rest on OT **duality** ([[monge-kantorovich-formulations]]); stability comes from
-  architectural inductive biases (convexity constraints) or saddle-point training schedules.
+- **Amortized plan prediction:** one network maps *pairs* of inputs (and OT hyperparameters)
+  to a coupling, trained by the OT loss itself rather than a per-pair saddle
+  ([[2025-mazelet-ulot-fugw-plan-prediction]]). Complements per-instance neural OT.
+- Dual / maximin methods rest on OT **duality** ([[monge-kantorovich-formulations]]); stability
+  comes from architectural inductive biases (convexity constraints) or saddle-point schedules.
 
 ## Related
 
@@ -44,3 +48,4 @@ generative modeling, unpaired translation, and single-cell perturbation predicti
 - applies [[2019-yang-scalable-unbalanced-ot-gans]] — GAN-style neural solver, extended to unbalanced OT
 - introduces [[2023-korotin-neural-optimal-transport]] — maximin neural solver for strong/weak OT plans
 - extends [[monge-kantorovich-formulations]] — a neural parameterization of the OT dual
+- applies [[2025-mazelet-ulot-fugw-plan-prediction]] — unsupervised amortized FUGW plans on graphs
