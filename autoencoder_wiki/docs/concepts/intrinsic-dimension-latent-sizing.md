@@ -14,6 +14,7 @@ distilled_from:
   - "[[2019-bahadur-ae-dimension-estimation]]"
   - "[[2025-biondo-intrinsic-dimension-expression]]"
   - "[[2026-ritschel-vae-knowledge-compression]]"
+  - "[[2025-kouzelis-eq-vae]]"
 ---
 
 # Intrinsic dimension as the target for latent sizing
@@ -46,3 +47,4 @@ adds passive/unused dimensions. So ID is the natural anchor for choosing the bot
 - applies [[2019-bahadur-ae-dimension-estimation]] — singular-value proxies for AE dimension estimation
 - background-for [[2025-biondo-intrinsic-dimension-expression]] — scRNA intrinsic-dimension estimates
 - extends [[choosing-latent-dimension]] — the target quantity behind the latent-dim choice
+- applies [[2025-kouzelis-eq-vae]] — TwoNN ID of a *fixed-width* spatial latent falls under equivariance regularization and tracks generative FID (complexity probe, not a width rule)
