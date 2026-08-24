@@ -13,6 +13,7 @@ distilled_from:
   - "[[2018-alvarez-melis-gromov-wasserstein-alignment]]"
   - "[[2019-peyre-computational-optimal-transport]]"
   - "[[2023-korotin-neural-optimal-transport]]"
+  - "[[2011-agueh-wasserstein-barycenters]]"
 ---
 
 # Monge and Kantorovich formulations of OT
@@ -37,6 +38,9 @@ map as their gradient). Knowing the primal/dual pair explains why methods look s
   extends the dual via a \(C\)-transform over conditional measures, enabling stochastic plans
   ([[2023-korotin-neural-optimal-transport]]).
 - The monograph [[2019-peyre-computational-optimal-transport]] is the reference treatment.
+- **Multi-marginal / barycenters:** Agueh & Carlier recast the $W_2$ barycenter as a quadratic
+  multi-marginal Kantorovich problem (Gangbo–Święch) whose Euclidean-barycenter push-forward is
+  the Fréchet mean ([[2011-agueh-wasserstein-barycenters]]).
 
 ## Related
 
@@ -45,3 +49,4 @@ map as their gradient). Knowing the primal/dual pair explains why methods look s
 - applies [[2023-korotin-neural-optimal-transport]] — maximin dual for strong/weak costs → stochastic maps
 - background-for [[2018-alvarez-melis-gromov-wasserstein-alignment]] — GW builds on the coupling polytope
 - extends [[balanced-vs-unbalanced-ot]] — unbalanced OT relaxes the Kantorovich marginal constraints
+- applies [[2011-agueh-wasserstein-barycenters]] — barycenters via dual Brenier maps and multi-marginal Kantorovich
