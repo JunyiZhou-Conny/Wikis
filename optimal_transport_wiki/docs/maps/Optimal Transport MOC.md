@@ -25,6 +25,10 @@ Topic index for optimal transport: from Monge/Kantorovich foundations to neural 
 
 - [[2018-alvarez-melis-gromov-wasserstein-alignment]] — Gromov-Wasserstein for aligning incomparable spaces (EMNLP 2018). Tier A.
 
+## Barycenters
+
+- [[2011-agueh-wasserstein-barycenters]] — existence, uniqueness, multi-marginal characterization of $W_2$ barycenters (SIAM J. Math. Anal. 2011). Tier A. Theory root.
+
 ## Neural / large-scale OT
 
 - [[2023-korotin-neural-optimal-transport]] — Neural OT: maximin dual solver for strong/weak costs and stochastic plans (ICLR 2023 spotlight). Tier A.
@@ -41,6 +45,7 @@ Topic index for optimal transport: from Monge/Kantorovich foundations to neural 
 
 - [[monge-kantorovich-formulations]]
 - [[wasserstein-distance]]
+- [[wasserstein-barycenters]]
 - [[entropic-regularization-sinkhorn]]
 - [[gromov-wasserstein-distance]]
 - [[balanced-vs-unbalanced-ot]]
