@@ -14,6 +14,7 @@ Single-cell VAE / autoencoder topic index.
 
 - [[2006-hinton-deep-autoencoder]] — the original **deep autoencoder** (encoder/decoder/bottleneck, beats PCA). Tier A. Root of the general-AE thread.
 - [[2013-kingma-vae]] — the original **VAE** (reparameterization trick, ELBO). Tier A. Root of the VAE thread below.
+- [[1999-tipping-probabilistic-pca]] — **PPCA**: PCA as MLE of isotropic-noise factor analysis. Tier A. Linear-Gaussian ancestor of the VAE.
 
 ### Perturbation prediction stack (refs 12–14)
 
@@ -39,6 +40,7 @@ Master notes: [[2026-06-17-002-vae-scrna-effectiveness-synthesis]] · Seed: [[20
 
 *Does PCA explained variance set a ceiling for the autoencoder latent dim?* Ingested sources:
 
+- [[1999-tipping-probabilistic-pca]] — **PPCA**: PCA as MLE of a linear-Gaussian density; \(\sigma^2_\mathrm{ML}\) averages discarded eigenvalues (JRSS-B 1999). Tier A.
 - [[2019-rolinek-vae-pca-directions]] — **why** VAE latents resemble PCA directions (CVPR 2019). Tier A.
 - [[2020-bao-regularized-lae-pca]] — LAEs recover *ordered* PCs only with regularization (NeurIPS 2020). Tier A.
 - [[2025-saha-ard-vae]] — ARD prior prunes irrelevant VAE latent axes (WACV 2025). Tier B.
@@ -50,12 +52,13 @@ Master notes: [[2026-06-17-002-vae-scrna-effectiveness-synthesis]] · Seed: [[20
 - [[2022-bonheme-fondue]] — FONDUE: intrinsic-dim divergence to size VAE latents. **Tier C (preprint)**.
 - [[2026-ritschel-vae-knowledge-compression]] — what VAEs forget first under compression. **Tier C (preprint)**.
 
-Concepts: [[choosing-latent-dimension]] · [[linear-autoencoder-pca-equivalence]] · [[intrinsic-dimension-latent-sizing]] · [[passive-latent-dimensions]]
+Concepts: [[choosing-latent-dimension]] · [[linear-autoencoder-pca-equivalence]] · [[probabilistic-pca]] · [[intrinsic-dimension-latent-sizing]] · [[passive-latent-dimensions]]
 
 ### Concepts (draft — interact to refine)
 
 - [[choosing-latent-dimension]]
 - [[linear-autoencoder-pca-equivalence]]
+- [[probabilistic-pca]]
 - [[intrinsic-dimension-latent-sizing]]
 - [[passive-latent-dimensions]]
 - [[scrna-dr-pipeline-hvg-to-latent]]

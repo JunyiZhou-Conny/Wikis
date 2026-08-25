@@ -56,6 +56,7 @@ components. It also analyzes convergence speed and proposes a gradient fix.
 
 ## Related
 
+- contrasts [[1999-tipping-probabilistic-pca]] — same PC subspace via a reconstruction LAE rather than a Gaussian likelihood; regularization here kills the leftover rotation PPCA leaves as \(R\)
 - extends [[2006-hinton-deep-autoencoder]] — sharpens the classic "AE generalizes PCA" claim into an exact ordered-recovery condition
 - introduces [[linear-autoencoder-pca-equivalence]] — the formal LAE↔PCA correspondence and when ordering is recovered
 - background-for [[choosing-latent-dimension]] — explains why variance-thresholding needs *ordered* latent axes

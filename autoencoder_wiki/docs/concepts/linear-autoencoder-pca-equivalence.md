@@ -12,6 +12,7 @@ distilled_from:
   - "[[2020-bao-regularized-lae-pca]]"
   - "[[2019-rolinek-vae-pca-directions]]"
   - "[[2022-pham-pca-ae]]"
+  - "[[1999-tipping-probabilistic-pca]]"
 ---
 
 # Autoencoder ↔ PCA equivalence (and where the ordering breaks)
@@ -37,10 +38,13 @@ PCA variance threshold is meaningful depends entirely on whether the AE's axes a
   ([[2019-rolinek-vae-pca-directions]]).
 - **Nonlinear, ordered by design:** PCA-AE enforces ordering + independence to keep the analogy in
   the nonlinear regime ([[2022-pham-pca-ae]]).
+- **Generative sibling:** PPCA recovers the same principal *subspace* as MLE of a linear-Gaussian
+  density, with leftover rotation \(R\) ([[1999-tipping-probabilistic-pca]], [[probabilistic-pca]]).
 
 ## Related
 
 - introduces [[2020-bao-regularized-lae-pca]] — exact condition for recovering ordered PCs from an LAE
 - background-for [[2019-rolinek-vae-pca-directions]] — why VAE latents resemble PCA directions
 - applies [[2022-pham-pca-ae]] — an AE built to keep PCA ordering nonlinearly
+- contrasts [[1999-tipping-probabilistic-pca]] — same PC subspace via a likelihood, not reconstruction; leftover \(R\) is the same axis ambiguity
 - background-for [[choosing-latent-dimension]] — explains when a PCA variance cutoff is even well-defined
