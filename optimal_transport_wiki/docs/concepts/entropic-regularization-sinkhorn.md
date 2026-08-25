@@ -13,6 +13,7 @@ distilled_from:
   - "[[2018-alvarez-melis-gromov-wasserstein-alignment]]"
   - "[[2018-chizat-scaling-algorithms-unbalanced]]"
   - "[[2019-sejourne-unbalanced-sinkhorn-divergences]]"
+  - "[[2025-nietert-stochastic-ot-maps]]"
 ---
 
 # Entropic regularization & the Sinkhorn algorithm
@@ -37,6 +38,8 @@ Gromov-Wasserstein and to unbalanced problems.
   ([[2018-chizat-scaling-algorithms-unbalanced]]).
 - Entropic OT is **biased** (nonzero for equal inputs); **Sinkhorn divergences** debias it
   ([[2019-sejourne-unbalanced-sinkhorn-divergences]]).
+- A single low-accuracy EOT solve is enough to build a near-optimal **rounding** kernel with
+  \(\tilde O(n^{-1/(d+2p)})\) transportation error ([[2025-nietert-stochastic-ot-maps]]).
 
 ## Related
 
@@ -44,3 +47,4 @@ Gromov-Wasserstein and to unbalanced problems.
 - applies [[2018-alvarez-melis-gromov-wasserstein-alignment]] — Sinkhorn as the inner GW solver
 - extends [[2018-chizat-scaling-algorithms-unbalanced]] — unbalanced generalization of the scaling iterations
 - contrasts [[2019-sejourne-unbalanced-sinkhorn-divergences]] — debiases the entropic estimate
+- applies [[2025-nietert-stochastic-ot-maps]] — EOT as the primitive inside the entropic and rounding map estimators
