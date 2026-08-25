@@ -14,6 +14,7 @@ distilled_from:
   - "[[2026-zhan-pcae-ordered-latent]]"
   - "[[2020-raimundo-dr-parameter-tuning]]"
   - "[[2022-bonheme-fondue]]"
+  - "[[1999-tipping-probabilistic-pca]]"
 ---
 
 # Choosing the latent dimension of an autoencoder / VAE
@@ -48,6 +49,9 @@ A common intuition: run PCA, count PCs for ~95% variance, use that as the latent
   ([[2022-bonheme-fondue]]) find relevant dims without full grid search.
 - **Track intrinsic dimension** — size to the data's ID ([[intrinsic-dimension-latent-sizing]]);
   one preprint argues **2–3× ID** to protect rare subtypes ([[2026-ritschel-vae-knowledge-compression]]).
+- **Likelihood / PPCA** — in the linear-Gaussian case, \(q\) is a covariance-complexity knob and
+  \(\sigma^2_\mathrm{ML}\) is the average discarded eigenvalue; Tipping & Bishop pick \(q\) by
+  predictive likelihood, not a 95% variance cutoff ([[1999-tipping-probabilistic-pca]]).
 
 ## Related
 
@@ -55,4 +59,5 @@ A common intuition: run PCA, count PCs for ~95% variance, use that as the latent
 - introduces [[2026-zhan-pcae-ordered-latent]] — cumulative-variance selection when latents are PCA-ordered
 - contrasts [[2025-saha-ard-vae]] — learn/prune relevant dims instead of a fixed rule
 - background-for [[intrinsic-dimension-latent-sizing]] — intrinsic dimension as the underlying target
+- applies [[1999-tipping-probabilistic-pca]] — PPCA treats \(q\) as a likelihood-based complexity choice
 - extends [[hyperparameter-sensitivity-vae-scrna]] — the vault's existing "sweep, don't default" note
