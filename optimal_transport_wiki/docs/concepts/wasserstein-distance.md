@@ -12,6 +12,7 @@ distilled_from:
   - "[[2023-bunne-cellot-neural-ot]]"
   - "[[2019-peyre-computational-optimal-transport]]"
   - "[[2023-korotin-neural-optimal-transport]]"
+  - "[[2025-nietert-stochastic-ot-maps]]"
 ---
 
 # Wasserstein distance
@@ -32,6 +33,8 @@ as a loss/geometry in generative modeling, alignment, and single-cell trajectory
 - Computing it exactly is an LP; entropic regularization gives the fast **Sinkhorn distance**
   surrogate ([[2013-cuturi-sinkhorn-distances]]).
 - Full definitions, metric properties, and geodesics: [[2019-peyre-computational-optimal-transport]].
+- Map quality can be scored without a unique Brenier map by splitting \(W_p\) into an optimality
+  gap plus a feasibility gap ([[2025-nietert-stochastic-ot-maps]]).
 
 ## Related
 
@@ -40,3 +43,4 @@ as a loss/geometry in generative modeling, alignment, and single-cell trajectory
 - applies [[2023-korotin-neural-optimal-transport]] — learns W₂ / γ-weak quadratic maps and plans
 - introduces [[2019-peyre-computational-optimal-transport]] — reference definitions and properties
 - extends [[monge-kantorovich-formulations]] — the distance is the optimal value of those problems
+- applies [[2025-nietert-stochastic-ot-maps]] — \(\mathcal{E}_p\) is built from \(W_p\) cost and \(W_p\) pushforward error
