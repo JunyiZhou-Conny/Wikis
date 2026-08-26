@@ -68,6 +68,7 @@ Concepts: [[choosing-latent-dimension]] · [[linear-autoencoder-pca-equivalence]
 - [[latent-arithmetic-vs-global-shift]]
 - [[sparse-autoencoder-dictionary-learning]]
 - [[monosemantic-features-vs-polysemantic-neurons]]
+- [[representation-autoencoder]]
 
 ### Sparse autoencoders & monosemantic features (2026-07-10)
 
@@ -77,11 +78,21 @@ Concepts: [[choosing-latent-dimension]] · [[linear-autoencoder-pca-equivalence]
 
 Concepts: [[sparse-autoencoder-dictionary-learning]] · [[monosemantic-features-vs-polysemantic-neurons]]
 
+### High-resolution image AEs / latent diffusion (2026-08-26)
+
+*Planned “applications beyond scRNA” thread — reconstructive AEs as spatial tokenizers:*
+
+- [[2026-zheng-representation-autoencoders]] — RAE: frozen DINO/SigLIP/MAE + trained ViT decoder as the DiT latent (ICLR 2026). Tier A.
+- [[2025-chen-dc-ae]] — DC-AE: residual space-to-channel shortcuts + decoupled HR adaptation push spatial compression to f64–f128 (ICLR 2025). Tier A. Grey until that PR merges.
+- [[2025-kouzelis-eq-vae]] — EQ-VAE: implicit scale/rotation equivariance on SD-VAE / VQ-GAN latents speeds DiT / SiT / MaskGIT (ICML 2025). Tier A. Grey until that PR merges.
+
+Concepts: [[representation-autoencoder]] · [[spatial-compression-autoencoder]] · [[equivariant-latent-regularization]] · [[choosing-latent-dimension]] · [[intrinsic-dimension-latent-sizing]]
+
 ## General topics (planned)
 
 - Vanilla autoencoder (encoder / decoder / bottleneck)
 - Denoising autoencoders (sparse AE thread started above)
-- Applications beyond scRNA
+- Applications beyond scRNA (image / latent-diffusion AE thread started above)
 
 ## All concepts
 

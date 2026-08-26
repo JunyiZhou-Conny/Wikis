@@ -60,5 +60,7 @@ is the **variational autoencoder**.
 - introduces [[vae-elbo-scrna-count-models]] — the ELBO / KL objective these count models adapt
 - contrasts [[probabilistic-vae-vs-count-autoencoder]] — defines the "variational" side of that split
 - contrasts [[2023-bricken-towards-monosemanticity]] — end-to-end ELBO latents vs post-hoc L1-sparse AE on frozen activations
+- contrasts [[2026-zheng-representation-autoencoders]] — RAE drops the KL / `N(μ,σ²)` bottleneck and inverts frozen semantic tokens instead
+- contrasts [[representation-autoencoder]] — the VAE latent RAEs replace for latent diffusion
 - [[Sources MOC]]
 - [[Autoencoder MOC]]

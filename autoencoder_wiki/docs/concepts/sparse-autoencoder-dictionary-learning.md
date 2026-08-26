@@ -44,3 +44,5 @@ interpretability of language-model MLPs ([[2023-bricken-towards-monosemanticity]
 - extends [[2006-hinton-deep-autoencoder]] — same reconstructive AE skeleton, opposite capacity regime (overcomplete + sparse vs bottleneck)
 - background-for [[monosemantic-features-vs-polysemantic-neurons]] — the tool used to obtain monosemantic units
 - contrasts [[linear-autoencoder-pca-equivalence]] — ordered PCA/LAE axes vs overcomplete sparse dictionary atoms
+- contrasts [[representation-autoencoder]] — L1 dictionary on frozen LM activations vs a frozen vision encoder used as a generative latent
+- contrasts [[2026-zheng-representation-autoencoders]] — RAE tokens are dense semantic patches, not sparse dictionary atoms
