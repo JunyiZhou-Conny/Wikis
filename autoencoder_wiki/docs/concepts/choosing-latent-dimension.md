@@ -56,3 +56,5 @@ A common intuition: run PCA, count PCs for ~95% variance, use that as the latent
 - contrasts [[2025-saha-ard-vae]] — learn/prune relevant dims instead of a fixed rule
 - background-for [[intrinsic-dimension-latent-sizing]] — intrinsic dimension as the underlying target
 - extends [[hyperparameter-sensitivity-vae-scrna]] — the vault's existing "sweep, don't default" note
+- contrasts [[2026-zheng-representation-autoencoders]] — RAE refuses the small-`C` VAE bottleneck; capacity is token channel dim, not a swept latent width
+- contrasts [[representation-autoencoder]] — frozen high-dim encoder tokens vs picking a compressive code size

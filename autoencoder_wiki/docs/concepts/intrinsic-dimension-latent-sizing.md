@@ -46,3 +46,5 @@ adds passive/unused dimensions. So ID is the natural anchor for choosing the bot
 - applies [[2019-bahadur-ae-dimension-estimation]] — singular-value proxies for AE dimension estimation
 - background-for [[2025-biondo-intrinsic-dimension-expression]] — scRNA intrinsic-dimension estimates
 - extends [[choosing-latent-dimension]] — the target quantity behind the latent-dim choice
+- contrasts [[2026-zheng-representation-autoencoders]] — Theorem 1: diffusion noise fills ambient `R^n`, so DiT width must track token dim even if the image manifold is low-ID
+- contrasts [[representation-autoencoder]] — high-dim semantic tokens are usable for generation once width/schedule match `n`

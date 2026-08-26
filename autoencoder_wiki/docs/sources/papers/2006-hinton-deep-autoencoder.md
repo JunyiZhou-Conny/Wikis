@@ -61,5 +61,7 @@ reconstruction and downstream visualization/classification.
 - background-for [[2023-bricken-towards-monosemanticity]] — SAE reuses AE reconstruction but targets overcomplete sparse features, not a compressive bottleneck
 - background-for [[sparse-autoencoder-dictionary-learning]] — the reconstructive AE skeleton SAEs inherit and invert (expand + sparsify)
 - background-for [[monosemantic-features-vs-polysemantic-neurons]] — useful codes ≠ monosemantic neuron axes
+- background-for [[2026-zheng-representation-autoencoders]] — RAE keeps reconstruction but freezes a pretrained ViT encoder instead of jointly training a small code
+- background-for [[representation-autoencoder]] — the reconstructive encoder/decoder pair RAEs reuse without a learned bottleneck
 - [[Sources MOC]]
 - [[Autoencoder MOC]]
