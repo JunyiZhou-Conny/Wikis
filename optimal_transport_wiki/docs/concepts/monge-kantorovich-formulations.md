@@ -13,6 +13,7 @@ distilled_from:
   - "[[2018-alvarez-melis-gromov-wasserstein-alignment]]"
   - "[[2019-peyre-computational-optimal-transport]]"
   - "[[2023-korotin-neural-optimal-transport]]"
+  - "[[1997-mccann-displacement-convexity]]"
 ---
 
 # Monge and Kantorovich formulations of OT
@@ -36,6 +37,8 @@ map as their gradient). Knowing the primal/dual pair explains why methods look s
   optimal map to ∇f*, which **neural OT** exploits ([[2023-bunne-cellot-neural-ot]]). Weak OT
   extends the dual via a \(C\)-transform over conditional measures, enabling stochastic plans
   ([[2023-korotin-neural-optimal-transport]]).
+- McCann uses that same monotone map as the velocity of **displacement interpolation**
+  ([[1997-mccann-displacement-convexity]]).
 - The monograph [[2019-peyre-computational-optimal-transport]] is the reference treatment.
 
 ## Related
@@ -45,3 +48,5 @@ map as their gradient). Knowing the primal/dual pair explains why methods look s
 - applies [[2023-korotin-neural-optimal-transport]] — maximin dual for strong/weak costs → stochastic maps
 - background-for [[2018-alvarez-melis-gromov-wasserstein-alignment]] — GW builds on the coupling polytope
 - extends [[balanced-vs-unbalanced-ot]] — unbalanced OT relaxes the Kantorovich marginal constraints
+- applies [[1997-mccann-displacement-convexity]] — interpolates along the Brenier map from the quadratic Monge problem
+- background-for [[displacement-convexity]] — the interpolant is that map's straight-line homotopy

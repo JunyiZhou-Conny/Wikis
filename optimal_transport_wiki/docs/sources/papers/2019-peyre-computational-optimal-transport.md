@@ -51,5 +51,7 @@ Sinkhorn algorithm, Wasserstein barycenters, Gromov-Wasserstein, and extensions 
 - background-for [[monge-kantorovich-formulations]] — textbook treatment of primal/dual OT
 - background-for [[gromov-wasserstein-distance]] — surveys GW among OT extensions
 - background-for [[balanced-vs-unbalanced-ot]] — situates unbalanced OT within computational OT
+- extends [[1997-mccann-displacement-convexity]] — textbook account of displacement interpolation as the \(W_2\) geodesic
+- background-for [[displacement-convexity]] — the computational-OT view of McCann's convex structure
 - [[Sources MOC]]
 - [[Optimal Transport MOC]]

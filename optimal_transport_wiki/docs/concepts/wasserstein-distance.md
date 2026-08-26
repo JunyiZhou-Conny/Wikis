@@ -12,6 +12,7 @@ distilled_from:
   - "[[2023-bunne-cellot-neural-ot]]"
   - "[[2019-peyre-computational-optimal-transport]]"
   - "[[2023-korotin-neural-optimal-transport]]"
+  - "[[1997-mccann-displacement-convexity]]"
 ---
 
 # Wasserstein distance
@@ -32,6 +33,9 @@ as a loss/geometry in generative modeling, alignment, and single-cell trajectory
 - Computing it exactly is an LP; entropic regularization gives the fast **Sinkhorn distance**
   surrogate ([[2013-cuturi-sinkhorn-distances]]).
 - Full definitions, metric properties, and geodesics: [[2019-peyre-computational-optimal-transport]].
+- The \(W_2\) geodesic between absolutely continuous measures is McCann's
+  **displacement interpolant**: push \(\mu\) along straight lines under Brenier's
+  map ([[1997-mccann-displacement-convexity]]).
 
 ## Related
 
@@ -40,3 +44,5 @@ as a loss/geometry in generative modeling, alignment, and single-cell trajectory
 - applies [[2023-korotin-neural-optimal-transport]] — learns W₂ / γ-weak quadratic maps and plans
 - introduces [[2019-peyre-computational-optimal-transport]] — reference definitions and properties
 - extends [[monge-kantorovich-formulations]] — the distance is the optimal value of those problems
+- applies [[1997-mccann-displacement-convexity]] — \(W_2\) geodesics are the displacement interpolants
+- background-for [[displacement-convexity]] — convexity is tested along those geodesics

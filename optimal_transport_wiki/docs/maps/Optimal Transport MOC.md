@@ -20,6 +20,7 @@ Topic index for optimal transport: from Monge/Kantorovich foundations to neural 
 
 - [[2013-cuturi-sinkhorn-distances]] — entropic regularization + Sinkhorn scaling (NeurIPS 2013). Tier A. The computational root of modern OT.
 - [[2019-peyre-computational-optimal-transport]] — the standard computational-OT monograph (Peyré & Cuturi). Tier A.
+- [[1997-mccann-displacement-convexity]] — displacement interpolation and displacement convexity (Advances in Mathematics 1997). Tier A. The convex structure on \(W_2\).
 
 ## Distances & couplings
 
@@ -46,6 +47,7 @@ Topic index for optimal transport: from Monge/Kantorovich foundations to neural 
 - [[balanced-vs-unbalanced-ot]]
 - [[wasserstein-fisher-rao-metric]]
 - [[neural-optimal-transport]]
+- [[displacement-convexity]]
 
 ## All sources
 
