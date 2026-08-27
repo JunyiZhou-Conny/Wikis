@@ -51,5 +51,7 @@ Sinkhorn algorithm, Wasserstein barycenters, Gromov-Wasserstein, and extensions 
 - background-for [[monge-kantorovich-formulations]] — textbook treatment of primal/dual OT
 - background-for [[gromov-wasserstein-distance]] — surveys GW among OT extensions
 - background-for [[balanced-vs-unbalanced-ot]] — situates unbalanced OT within computational OT
+- background-for [[low-rank-ot]] — the quadratic computational bottleneck that factored couplings address
+- background-for [[2025-halmos-hierarchical-refinement]] — HiRef is a discrete scaling method in this computational-OT lineage
 - [[Sources MOC]]
 - [[Optimal Transport MOC]]
