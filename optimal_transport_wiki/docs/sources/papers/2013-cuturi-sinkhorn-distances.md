@@ -55,5 +55,6 @@ solvers and trivially GPU-parallel.
 - applies [[monge-kantorovich-formulations]] — regularizes the Kantorovich primal
 - background-for [[2019-peyre-computational-optimal-transport]] — the algorithmic core that monograph systematizes
 - benchmarks [[2018-alvarez-melis-gromov-wasserstein-alignment]] — used there as the inner solver for GW
+- contrasts [[2025-halmos-hierarchical-refinement]] — HiRef matches Sinkhorn primal cost without storing an \(n\times n\) plan
 - [[Sources MOC]]
 - [[Optimal Transport MOC]]

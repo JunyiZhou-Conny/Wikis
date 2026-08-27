@@ -13,6 +13,7 @@ distilled_from:
   - "[[2018-alvarez-melis-gromov-wasserstein-alignment]]"
   - "[[2018-chizat-scaling-algorithms-unbalanced]]"
   - "[[2019-sejourne-unbalanced-sinkhorn-divergences]]"
+  - "[[2025-halmos-hierarchical-refinement]]"
 ---
 
 # Entropic regularization & the Sinkhorn algorithm
@@ -44,3 +45,4 @@ Gromov-Wasserstein and to unbalanced problems.
 - applies [[2018-alvarez-melis-gromov-wasserstein-alignment]] — Sinkhorn as the inner GW solver
 - extends [[2018-chizat-scaling-algorithms-unbalanced]] — unbalanced generalization of the scaling iterations
 - contrasts [[2019-sejourne-unbalanced-sinkhorn-divergences]] — debiases the entropic estimate
+- contrasts [[2025-halmos-hierarchical-refinement]] — HiRef keeps a sparse full-rank plan without \(O(n^2)\) Sinkhorn storage

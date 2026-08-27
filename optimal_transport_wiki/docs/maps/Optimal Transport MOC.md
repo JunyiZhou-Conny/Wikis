@@ -31,6 +31,10 @@ Topic index for optimal transport: from Monge/Kantorovich foundations to neural 
 - [[2023-bunne-cellot-neural-ot]] — CellOT: neural OT via input-convex nets for single-cell perturbations (Nature Methods 2023). Tier A.
 - [[2019-yang-scalable-unbalanced-ot-gans]] — unbalanced OT via a GAN-style transport map + scaling factor (ICLR 2019). Tier A.
 
+## Discrete scaling past Sinkhorn
+
+- [[2025-halmos-hierarchical-refinement]] — HiRef: hierarchical low-rank OT → bijective Monge maps in linear space / log-linear time, including \(n>10^6\) (ICML 2025 oral). Tier A.
+
 ## Unbalanced OT (mass creation / destruction)
 
 - [[2018-chizat-unbalanced-ot-formulations]] — dynamic & Kantorovich formulations for arbitrary positive measures (J. Functional Analysis 2018). Tier A. Theory root.
@@ -46,6 +50,7 @@ Topic index for optimal transport: from Monge/Kantorovich foundations to neural 
 - [[balanced-vs-unbalanced-ot]]
 - [[wasserstein-fisher-rao-metric]]
 - [[neural-optimal-transport]]
+- [[low-rank-ot]]
 
 ## All sources
 

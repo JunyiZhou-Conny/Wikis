@@ -12,6 +12,7 @@ distilled_from:
   - "[[2023-bunne-cellot-neural-ot]]"
   - "[[2019-yang-scalable-unbalanced-ot-gans]]"
   - "[[2023-korotin-neural-optimal-transport]]"
+  - "[[2025-halmos-hierarchical-refinement]]"
 ---
 
 # Neural optimal transport
@@ -43,4 +44,5 @@ generative modeling, unpaired translation, and single-cell perturbation predicti
 - introduces [[2023-bunne-cellot-neural-ot]] — ICNN dual potentials → Monge map
 - applies [[2019-yang-scalable-unbalanced-ot-gans]] — GAN-style neural solver, extended to unbalanced OT
 - introduces [[2023-korotin-neural-optimal-transport]] — maximin neural solver for strong/weak OT plans
+- contrasts [[2025-halmos-hierarchical-refinement]] — discrete hierarchical bijections vs a learned continuous map
 - extends [[monge-kantorovich-formulations]] — a neural parameterization of the OT dual
