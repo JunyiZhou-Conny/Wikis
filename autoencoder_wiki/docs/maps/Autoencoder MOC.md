@@ -15,6 +15,13 @@ Single-cell VAE / autoencoder topic index.
 - [[2006-hinton-deep-autoencoder]] — the original **deep autoencoder** (encoder/decoder/bottleneck, beats PCA). Tier A. Root of the general-AE thread.
 - [[2013-kingma-vae]] — the original **VAE** (reparameterization trick, ELBO). Tier A. Root of the VAE thread below.
 
+### Hierarchical image VAEs
+
+- [[2021-child-vdvae]] — **VDVAE**: top-down hierarchical VAE scaled to 45–78 stochastic layers. First to beat Gated PixelCNN likelihoods with one-eval sampling (ICLR 2021 spotlight, OpenAI). Tier A.
+- [[2020-vahdat-nvae]] — **NVAE**: deep hierarchical VAE that scales the original ELBO to 256×256 (NeurIPS 2020 spotlight). Grey until that PR merges.
+
+Concept: [[deep-vae-autoregressive-generalization]] — enough stochastic depth lets a VAE represent (and beat) autoregressive models
+
 ### Perturbation prediction stack (refs 12–14)
 
 - [[2018-lopez-scvi]] — scVI, foundational scRNA **VAE** (Lopez et al. 2018)
@@ -68,6 +75,7 @@ Concepts: [[choosing-latent-dimension]] · [[linear-autoencoder-pca-equivalence]
 - [[latent-arithmetic-vs-global-shift]]
 - [[sparse-autoencoder-dictionary-learning]]
 - [[monosemantic-features-vs-polysemantic-neurons]]
+- [[deep-vae-autoregressive-generalization]]
 
 ### Sparse autoencoders & monosemantic features (2026-07-10)
 

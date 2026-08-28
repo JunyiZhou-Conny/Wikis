@@ -56,3 +56,4 @@ A common intuition: run PCA, count PCs for ~95% variance, use that as the latent
 - contrasts [[2025-saha-ard-vae]] — learn/prune relevant dims instead of a fixed rule
 - background-for [[intrinsic-dimension-latent-sizing]] — intrinsic dimension as the underlying target
 - extends [[hyperparameter-sensitivity-vae-scrna]] — the vault's existing "sweep, don't default" note
+- contrasts [[2021-child-vdvae]] — hierarchical image VAEs over-provision spatial groups and add depth at high resolution rather than sweeping a small bottleneck

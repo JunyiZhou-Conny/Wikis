@@ -50,3 +50,4 @@ data, not the model).
 - background-for [[choosing-latent-dimension]] — passive-dimension signals as a way to pick/verify latent size
 - contrasts [[intrinsic-dimension-latent-sizing]] — model-side collapse vs data-side degrees of freedom
 - contrasts [[monosemantic-features-vs-polysemantic-neurons]] — collapsed unused VAE axes vs mixed-but-active polysemantic neurons
+- applies [[2021-child-vdvae]] — nearest-neighbor unpool and residual \(1/\sqrt{N}\) scaling keep coarse groups alive, so VDVAE trains 45–78 layers without free-bits or KL warmup
