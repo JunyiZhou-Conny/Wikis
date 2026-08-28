@@ -13,6 +13,7 @@ distilled_from:
   - "[[2018-alvarez-melis-gromov-wasserstein-alignment]]"
   - "[[2019-peyre-computational-optimal-transport]]"
   - "[[2023-korotin-neural-optimal-transport]]"
+  - "[[2000-rubner-emd-image-retrieval]]"
 ---
 
 # Monge and Kantorovich formulations of OT
@@ -32,6 +33,8 @@ map as their gradient). Knowing the primal/dual pair explains why methods look s
 - **Monge (1781):** minimize E‖X − T(X)‖² over maps with T#μ = ν. Non-convex; a map may not exist.
 - **Kantorovich (1942):** minimize ⟨γ, C⟩ over couplings γ ∈ Π(μ, ν) with the given marginals — a
   linear program, always solvable ([[2013-cuturi-sinkhorn-distances]], [[2018-alvarez-melis-gromov-wasserstein-alignment]]).
+  The discrete equal-mass case is Hitchcock's transportation problem; [[2000-rubner-emd-image-retrieval]]
+  solves it on variable-length signatures and allows a mass surplus (partial matching).
 - **Duality:** the dual is a concave problem over potentials (f, g); Brenier/Knott–Smith link the
   optimal map to ∇f*, which **neural OT** exploits ([[2023-bunne-cellot-neural-ot]]). Weak OT
   extends the dual via a \(C\)-transform over conditional measures, enabling stochastic plans
@@ -45,3 +48,4 @@ map as their gradient). Knowing the primal/dual pair explains why methods look s
 - applies [[2023-korotin-neural-optimal-transport]] — maximin dual for strong/weak costs → stochastic maps
 - background-for [[2018-alvarez-melis-gromov-wasserstein-alignment]] — GW builds on the coupling polytope
 - extends [[balanced-vs-unbalanced-ot]] — unbalanced OT relaxes the Kantorovich marginal constraints
+- applies [[2000-rubner-emd-image-retrieval]] — transportation LP on signatures, with a min-mass flow when totals differ

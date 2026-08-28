@@ -12,6 +12,7 @@ distilled_from:
   - "[[2018-chizat-scaling-algorithms-unbalanced]]"
   - "[[2019-sejourne-unbalanced-sinkhorn-divergences]]"
   - "[[2019-yang-scalable-unbalanced-ot-gans]]"
+  - "[[2000-rubner-emd-image-retrieval]]"
 ---
 
 # Balanced vs unbalanced optimal transport
@@ -48,3 +49,4 @@ robust to outliers/noise than balanced OT.
 - background-for [[2019-sejourne-unbalanced-sinkhorn-divergences]] — robust debiased losses for the regime
 - background-for [[wasserstein-fisher-rao-metric]] — its distinguished metric interpolating transport and growth
 - contrasts [[monge-kantorovich-formulations]] — the balanced, exact-marginal baseline
+- background-for [[2000-rubner-emd-image-retrieval]] — partial EMD ships min(mass) and leaves a surplus unmatched

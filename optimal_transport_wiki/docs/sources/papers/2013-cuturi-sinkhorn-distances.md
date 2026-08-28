@@ -55,5 +55,7 @@ solvers and trivially GPU-parallel.
 - applies [[monge-kantorovich-formulations]] — regularizes the Kantorovich primal
 - background-for [[2019-peyre-computational-optimal-transport]] — the algorithmic core that monograph systematizes
 - benchmarks [[2018-alvarez-melis-gromov-wasserstein-alignment]] — used there as the inner solver for GW
+- extends [[2000-rubner-emd-image-retrieval]] — entropic scaling of the same Kantorovich LP Rubner solved by transportation simplex
+- extends [[earth-movers-distance]] — Sinkhorn as a scalable solver for the EMD / discrete-$W_1$ LP
 - [[Sources MOC]]
 - [[Optimal Transport MOC]]
