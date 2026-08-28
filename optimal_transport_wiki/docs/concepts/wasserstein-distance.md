@@ -12,6 +12,7 @@ distilled_from:
   - "[[2023-bunne-cellot-neural-ot]]"
   - "[[2019-peyre-computational-optimal-transport]]"
   - "[[2023-korotin-neural-optimal-transport]]"
+  - "[[2000-rubner-emd-image-retrieval]]"
 ---
 
 # Wasserstein distance
@@ -29,8 +30,10 @@ as a loss/geometry in generative modeling, alignment, and single-cell trajectory
 
 - W₂ (squared-Euclidean cost) is the case used by most ML work, including neural OT
   ([[2023-bunne-cellot-neural-ot]], [[2023-korotin-neural-optimal-transport]]).
-- Computing it exactly is an LP; entropic regularization gives the fast **Sinkhorn distance**
-  surrogate ([[2013-cuturi-sinkhorn-distances]]).
+- Computing it exactly is an LP; the vision literature called the discrete $W_1$ case
+  **Earth Mover's Distance** and solved it with a transportation simplex on short signatures
+  ([[2000-rubner-emd-image-retrieval]]). Entropic regularization gives the fast **Sinkhorn
+  distance** surrogate for large histograms ([[2013-cuturi-sinkhorn-distances]]).
 - Full definitions, metric properties, and geodesics: [[2019-peyre-computational-optimal-transport]].
 
 ## Related
@@ -40,3 +43,5 @@ as a loss/geometry in generative modeling, alignment, and single-cell trajectory
 - applies [[2023-korotin-neural-optimal-transport]] — learns W₂ / γ-weak quadratic maps and plans
 - introduces [[2019-peyre-computational-optimal-transport]] — reference definitions and properties
 - extends [[monge-kantorovich-formulations]] — the distance is the optimal value of those problems
+- applies [[2000-rubner-emd-image-retrieval]] — discrete equal-mass EMD is $W_1$ on signatures
+- applies [[earth-movers-distance]] — the vision-era name and computational form of discrete $W_1$

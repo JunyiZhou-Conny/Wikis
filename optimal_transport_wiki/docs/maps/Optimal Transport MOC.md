@@ -23,6 +23,7 @@ Topic index for optimal transport: from Monge/Kantorovich foundations to neural 
 
 ## Distances & couplings
 
+- [[2000-rubner-emd-image-retrieval]] — Earth Mover's Distance on signatures (IJCV 2000). Tier A. Discrete $W_1$ as a transportation LP, the vision-era computational form of OT.
 - [[2018-alvarez-melis-gromov-wasserstein-alignment]] — Gromov-Wasserstein for aligning incomparable spaces (EMNLP 2018). Tier A.
 
 ## Neural / large-scale OT
@@ -41,6 +42,7 @@ Topic index for optimal transport: from Monge/Kantorovich foundations to neural 
 
 - [[monge-kantorovich-formulations]]
 - [[wasserstein-distance]]
+- [[earth-movers-distance]]
 - [[entropic-regularization-sinkhorn]]
 - [[gromov-wasserstein-distance]]
 - [[balanced-vs-unbalanced-ot]]
