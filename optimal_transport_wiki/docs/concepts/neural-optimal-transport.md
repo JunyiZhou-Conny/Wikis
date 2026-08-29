@@ -12,6 +12,7 @@ distilled_from:
   - "[[2023-bunne-cellot-neural-ot]]"
   - "[[2019-yang-scalable-unbalanced-ot-gans]]"
   - "[[2023-korotin-neural-optimal-transport]]"
+  - "[[2026-micheli-riemannian-neural-ot]]"
 ---
 
 # Neural optimal transport
@@ -35,6 +36,11 @@ generative modeling, unpaired translation, and single-cell perturbation predicti
   factor) with GAN-style or dual-maximin updates ([[2019-yang-scalable-unbalanced-ot-gans]],
   [[2023-korotin-neural-optimal-transport]]). Korotin et al. cover **weak** costs and stochastic
   plans \(T(x,z)\), recovering deterministic strong-cost maps as a special case.
+- **Manifold maps:** on compact Riemannian manifolds the same dual-potential idea uses a
+  c-transform of a landmark-embedded network and recovers the map as
+  \(T(x)=\exp_x(-\nabla\varphi(x))\) ([[2026-micheli-riemannian-neural-ot]],
+  [[riemannian-ot]]). Discrete-output parameterizations cannot escape a \(m^{-1/p}\) RMSE
+  barrier.
 - Both rest on OT **duality** ([[monge-kantorovich-formulations]]); stability comes from
   architectural inductive biases (convexity constraints) or saddle-point training schedules.
 
@@ -43,4 +49,6 @@ generative modeling, unpaired translation, and single-cell perturbation predicti
 - introduces [[2023-bunne-cellot-neural-ot]] — ICNN dual potentials → Monge map
 - applies [[2019-yang-scalable-unbalanced-ot-gans]] — GAN-style neural solver, extended to unbalanced OT
 - introduces [[2023-korotin-neural-optimal-transport]] — maximin neural solver for strong/weak OT plans
+- applies [[2026-micheli-riemannian-neural-ot]] — RNOT: continuous McCann maps on compact manifolds
 - extends [[monge-kantorovich-formulations]] — a neural parameterization of the OT dual
+- extends [[riemannian-ot]] — the manifold-geometry counterpart of Euclidean neural OT

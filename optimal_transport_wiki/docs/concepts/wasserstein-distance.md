@@ -12,6 +12,7 @@ distilled_from:
   - "[[2023-bunne-cellot-neural-ot]]"
   - "[[2019-peyre-computational-optimal-transport]]"
   - "[[2023-korotin-neural-optimal-transport]]"
+  - "[[2026-micheli-riemannian-neural-ot]]"
 ---
 
 # Wasserstein distance
@@ -29,6 +30,9 @@ as a loss/geometry in generative modeling, alignment, and single-cell trajectory
 
 - W₂ (squared-Euclidean cost) is the case used by most ML work, including neural OT
   ([[2023-bunne-cellot-neural-ot]], [[2023-korotin-neural-optimal-transport]]).
+- On a compact Riemannian manifold the same \(W_2\) uses geodesic distance; the OT map is
+  the exponential of a c-concave potential rather than a Euclidean gradient
+  ([[2026-micheli-riemannian-neural-ot]], [[riemannian-ot]]).
 - Computing it exactly is an LP; entropic regularization gives the fast **Sinkhorn distance**
   surrogate ([[2013-cuturi-sinkhorn-distances]]).
 - Full definitions, metric properties, and geodesics: [[2019-peyre-computational-optimal-transport]].
@@ -38,5 +42,6 @@ as a loss/geometry in generative modeling, alignment, and single-cell trajectory
 - background-for [[2013-cuturi-sinkhorn-distances]] — the smoothed, fast approximation
 - applies [[2023-bunne-cellot-neural-ot]] — optimizes the W₂ dual with neural potentials
 - applies [[2023-korotin-neural-optimal-transport]] — learns W₂ / γ-weak quadratic maps and plans
+- applies [[2026-micheli-riemannian-neural-ot]] — geodesic \(W_2\) on compact manifolds via RNOT maps
 - introduces [[2019-peyre-computational-optimal-transport]] — reference definitions and properties
 - extends [[monge-kantorovich-formulations]] — the distance is the optimal value of those problems

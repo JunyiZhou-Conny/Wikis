@@ -13,6 +13,7 @@ distilled_from:
   - "[[2018-alvarez-melis-gromov-wasserstein-alignment]]"
   - "[[2019-peyre-computational-optimal-transport]]"
   - "[[2023-korotin-neural-optimal-transport]]"
+  - "[[2026-micheli-riemannian-neural-ot]]"
 ---
 
 # Monge and Kantorovich formulations of OT
@@ -36,6 +37,10 @@ map as their gradient). Knowing the primal/dual pair explains why methods look s
   optimal map to ∇f*, which **neural OT** exploits ([[2023-bunne-cellot-neural-ot]]). Weak OT
   extends the dual via a \(C\)-transform over conditional measures, enabling stochastic plans
   ([[2023-korotin-neural-optimal-transport]]).
+- **On manifolds:** for \(c=\tfrac12 d^2\) on compact \((M,g)\), McCann's theorem gives a
+  \(\mu\)-a.e. unique map \(T(x)=\exp_x(-\nabla\varphi(x))\) from a c-concave potential.
+  The Kantorovich semi-dual is the training objective for Riemannian Neural OT
+  ([[2026-micheli-riemannian-neural-ot]], [[riemannian-ot]]).
 - The monograph [[2019-peyre-computational-optimal-transport]] is the reference treatment.
 
 ## Related
@@ -43,5 +48,6 @@ map as their gradient). Knowing the primal/dual pair explains why methods look s
 - introduces [[2013-cuturi-sinkhorn-distances]] — regularizes the Kantorovich primal
 - applies [[2023-bunne-cellot-neural-ot]] — parameterizes the dual potentials to recover a Monge map
 - applies [[2023-korotin-neural-optimal-transport]] — maximin dual for strong/weak costs → stochastic maps
+- applies [[2026-micheli-riemannian-neural-ot]] — semi-dual + McCann exponential map on compact manifolds
 - background-for [[2018-alvarez-melis-gromov-wasserstein-alignment]] — GW builds on the coupling polytope
 - extends [[balanced-vs-unbalanced-ot]] — unbalanced OT relaxes the Kantorovich marginal constraints
