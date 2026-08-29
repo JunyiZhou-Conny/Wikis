@@ -12,6 +12,7 @@ distilled_from:
   - "[[2025-saha-ard-vae]]"
   - "[[2022-bonheme-fondue]]"
   - "[[2026-ritschel-vae-knowledge-compression]]"
+  - "[[2019-maaloe-biva]]"
 ---
 
 # Passive latent dimensions & posterior collapse
@@ -41,6 +42,10 @@ data, not the model).
   dims — over-provisioned models are near-equivalent ([[2026-ritschel-vae-knowledge-compression]]).
 - **Caveat for scRNA:** don't equate "low variance / near-passive" with "useless" — such axes can
   still encode rare cell types, so pruning by variance alone is risky.
+- **Layer-level collapse in deep stacks:** a 15-layer Ladder VAE uses only its lowest 7
+  variables. Skip-connecting the generative path (BIVA's LVAE+ ablation) activates every
+  layer ([[2019-maaloe-biva]], Figure 2). That is collapse of a *group*, not a leftover
+  channel.
 
 ## Related
 
@@ -50,3 +55,4 @@ data, not the model).
 - background-for [[choosing-latent-dimension]] — passive-dimension signals as a way to pick/verify latent size
 - contrasts [[intrinsic-dimension-latent-sizing]] — model-side collapse vs data-side degrees of freedom
 - contrasts [[monosemantic-features-vs-polysemantic-neurons]] — collapsed unused VAE axes vs mixed-but-active polysemantic neurons
+- applies [[2019-maaloe-biva]] — skip connections stop whole layers from dying; Figure 2 is the KL-to-prior plot
