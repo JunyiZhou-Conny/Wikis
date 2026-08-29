@@ -14,6 +14,9 @@ Single-cell VAE / autoencoder topic index.
 
 - [[2006-hinton-deep-autoencoder]] — the original **deep autoencoder** (encoder/decoder/bottleneck, beats PCA). Tier A. Root of the general-AE thread.
 - [[2013-kingma-vae]] — the original **VAE** (reparameterization trick, ELBO). Tier A. Root of the VAE thread below.
+- [[2019-maaloe-biva]] — **BIVA**: skip-connected generative model + bidirectional stochastic inference; first non-autoregressive VAE to match Glow / Flow++ on CIFAR-10 (NeurIPS 2019). Tier A.
+
+Concept: [[bidirectional-skip-inference]] — stochastic bottom-up path + skip-connected top-down so a 15-layer stack stays alive
 
 ### Perturbation prediction stack (refs 12–14)
 
@@ -68,6 +71,7 @@ Concepts: [[choosing-latent-dimension]] · [[linear-autoencoder-pca-equivalence]
 - [[latent-arithmetic-vs-global-shift]]
 - [[sparse-autoencoder-dictionary-learning]]
 - [[monosemantic-features-vs-polysemantic-neurons]]
+- [[bidirectional-skip-inference]]
 
 ### Sparse autoencoders & monosemantic features (2026-07-10)
 
