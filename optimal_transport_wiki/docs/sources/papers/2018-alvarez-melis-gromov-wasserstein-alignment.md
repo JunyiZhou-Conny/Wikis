@@ -62,6 +62,7 @@ translations, with no post-hoc heuristics.
 - applies [[entropic-regularization-sinkhorn]] — each GW iteration is a Sinkhorn OT solve
 - background-for [[monge-kantorovich-formulations]] — builds on the Kantorovich coupling polytope
 - extends [[2013-cuturi-sinkhorn-distances]] — uses entropic OT as the inner solver
+- extends [[2016-peyre-gromov-wasserstein-averaging]] — uses that paper's cubic GW iteration for bilingual lexicon induction
 - benchmarks [[2023-bunne-cellot-neural-ot]] — sibling applied-OT source (biology vs NLP)
 - [[Sources MOC]]
 - [[Optimal Transport MOC]]

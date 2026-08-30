@@ -13,6 +13,7 @@ distilled_from:
   - "[[2018-alvarez-melis-gromov-wasserstein-alignment]]"
   - "[[2018-chizat-scaling-algorithms-unbalanced]]"
   - "[[2019-sejourne-unbalanced-sinkhorn-divergences]]"
+  - "[[2016-peyre-gromov-wasserstein-averaging]]"
 ---
 
 # Entropic regularization & the Sinkhorn algorithm
@@ -32,7 +33,10 @@ Gromov-Wasserstein and to unbalanced problems.
 - Solution form Γ* = diag(u) K diag(v), K = exp(−C/λ); Sinkhorn alternately rescales rows/columns
   ([[2013-cuturi-sinkhorn-distances]]).
 - Each **Gromov-Wasserstein** iteration is an inner Sinkhorn solve
-  ([[2018-alvarez-melis-gromov-wasserstein-alignment]]).
+  ([[2018-alvarez-melis-gromov-wasserstein-alignment]],
+  [[2016-peyre-gromov-wasserstein-averaging]]). Peyré et al. get this by KL-projected
+  gradient on entropic GW: at step 1/ε the update is exactly one Sinkhorn
+  projection.
 - Generalizes to **unbalanced** OT by scaling against soft marginal penalties
   ([[2018-chizat-scaling-algorithms-unbalanced]]).
 - Entropic OT is **biased** (nonzero for equal inputs); **Sinkhorn divergences** debias it
@@ -42,5 +46,6 @@ Gromov-Wasserstein and to unbalanced problems.
 
 - introduces [[2013-cuturi-sinkhorn-distances]] — the entropic-OT / Sinkhorn method
 - applies [[2018-alvarez-melis-gromov-wasserstein-alignment]] — Sinkhorn as the inner GW solver
+- applies [[2016-peyre-gromov-wasserstein-averaging]] — KL-projected GW and GW barycenters, one Sinkhorn solve per coupling update
 - extends [[2018-chizat-scaling-algorithms-unbalanced]] — unbalanced generalization of the scaling iterations
 - contrasts [[2019-sejourne-unbalanced-sinkhorn-divergences]] — debiases the entropic estimate
