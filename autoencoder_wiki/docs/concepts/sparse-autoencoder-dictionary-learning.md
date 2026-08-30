@@ -11,6 +11,7 @@ tags:
 distilled_from:
   - "[[2023-bricken-towards-monosemanticity]]"
   - "[[2006-hinton-deep-autoencoder]]"
+  - "[[2025-mcdougall-gemma-scope-2]]"
 ---
 
 # Sparse autoencoder as weak dictionary learning
@@ -42,5 +43,7 @@ interpretability of language-model MLPs ([[2023-bricken-towards-monosemanticity]
 
 - introduces [[2023-bricken-towards-monosemanticity]] — detailed SAE success on a 512-neuron MLP LM
 - extends [[2006-hinton-deep-autoencoder]] — same reconstructive AE skeleton, opposite capacity regime (overcomplete + sparse vs bottleneck)
+- applies [[2025-mcdougall-gemma-scope-2]] — JumpReLU + L0 dictionaries at every Gemma 3 layer, plus skip-transcoders that reuse the same sparse code for MLP-out
 - background-for [[monosemantic-features-vs-polysemantic-neurons]] — the tool used to obtain monosemantic units
 - contrasts [[linear-autoencoder-pca-equivalence]] — ordered PCA/LAE axes vs overcomplete sparse dictionary atoms
+- background-for [[skip-transcoder]] — the encoder is still this dictionary; the skip changes the reconstruction target
