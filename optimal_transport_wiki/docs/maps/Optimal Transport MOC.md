@@ -23,6 +23,7 @@ Topic index for optimal transport: from Monge/Kantorovich foundations to neural 
 
 ## Distances & couplings
 
+- [[2016-peyre-gromov-wasserstein-averaging]] — entropic GW + Fréchet barycenters of unaligned kernels/distances (ICML 2016). Tier A. The computational GW paper.
 - [[2018-alvarez-melis-gromov-wasserstein-alignment]] — Gromov-Wasserstein for aligning incomparable spaces (EMNLP 2018). Tier A.
 
 ## Neural / large-scale OT
