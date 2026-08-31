@@ -33,3 +33,4 @@ Plain MSE autoencoders treat expression as Gaussian — a poor match for sparse 
 - [[probabilistic-vae-vs-count-autoencoder]]
 - [[2018-lopez-scvi]]
 - [[2021-xu-scanvi]]
+- applies [[2016-kingma-iaf]] — IAF tightens the same ELBO by enriching \(q(z|x)\) (orthogonal to count likelihood choice)
