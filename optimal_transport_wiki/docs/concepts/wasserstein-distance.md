@@ -12,6 +12,7 @@ distilled_from:
   - "[[2023-bunne-cellot-neural-ot]]"
   - "[[2019-peyre-computational-optimal-transport]]"
   - "[[2023-korotin-neural-optimal-transport]]"
+  - "[[2009-lott-ricci-via-optimal-transport]]"
 ---
 
 # Wasserstein distance
@@ -32,6 +33,9 @@ as a loss/geometry in generative modeling, alignment, and single-cell trajectory
 - Computing it exactly is an LP; entropic regularization gives the fast **Sinkhorn distance**
   surrogate ([[2013-cuturi-sinkhorn-distances]]).
 - Full definitions, metric properties, and geodesics: [[2019-peyre-computational-optimal-transport]].
+- As a **length space**, \((P_2(X),W_2)\) carries its own geodesics (displacement interpolations).
+  Convexity of entropy-type functionals along those geodesics is a synthetic lower Ricci bound
+  ([[2009-lott-ricci-via-optimal-transport]]).
 
 ## Related
 
@@ -39,4 +43,5 @@ as a loss/geometry in generative modeling, alignment, and single-cell trajectory
 - applies [[2023-bunne-cellot-neural-ot]] — optimizes the W₂ dual with neural potentials
 - applies [[2023-korotin-neural-optimal-transport]] — learns W₂ / γ-weak quadratic maps and plans
 - introduces [[2019-peyre-computational-optimal-transport]] — reference definitions and properties
+- applies [[2009-lott-ricci-via-optimal-transport]] — synthetic Ricci = displacement convexity of entropy on \((P_2,W_2)\)
 - extends [[monge-kantorovich-formulations]] — the distance is the optimal value of those problems

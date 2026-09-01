@@ -55,5 +55,6 @@ solvers and trivially GPU-parallel.
 - applies [[monge-kantorovich-formulations]] — regularizes the Kantorovich primal
 - background-for [[2019-peyre-computational-optimal-transport]] — the algorithmic core that monograph systematizes
 - benchmarks [[2018-alvarez-melis-gromov-wasserstein-alignment]] — used there as the inner solver for GW
+- applies [[2009-lott-ricci-via-optimal-transport]] — Sinkhorn computes the \(W_2\) whose geodesic convexity that paper takes as Ricci
 - [[Sources MOC]]
 - [[Optimal Transport MOC]]
