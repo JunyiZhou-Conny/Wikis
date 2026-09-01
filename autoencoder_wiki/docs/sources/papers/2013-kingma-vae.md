@@ -60,5 +60,7 @@ is the **variational autoencoder**.
 - introduces [[vae-elbo-scrna-count-models]] — the ELBO / KL objective these count models adapt
 - contrasts [[probabilistic-vae-vs-count-autoencoder]] — defines the "variational" side of that split
 - contrasts [[2023-bricken-towards-monosemanticity]] — end-to-end ELBO latents vs post-hoc L1-sparse AE on frozen activations
+- background-for [[2025-yu-repa]] — REPA still diffuses in a pretrained VAE latent (SD-VAE); alignment is on DiT hidden states, not a new ELBO
+- applies [[representation-alignment-regularization]] — the VAE bottleneck is the diffusion input that REPA leaves untouched
 - [[Sources MOC]]
 - [[Autoencoder MOC]]
