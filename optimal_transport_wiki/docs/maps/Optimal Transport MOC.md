@@ -20,6 +20,7 @@ Topic index for optimal transport: from Monge/Kantorovich foundations to neural 
 
 - [[2013-cuturi-sinkhorn-distances]] — entropic regularization + Sinkhorn scaling (NeurIPS 2013). Tier A. The computational root of modern OT.
 - [[2019-peyre-computational-optimal-transport]] — the standard computational-OT monograph (Peyré & Cuturi). Tier A.
+- [[2009-lott-ricci-via-optimal-transport]] — synthetic Ricci via weak displacement convexity on \(P_2(X)\) (Annals of Mathematics 2009). Tier A. Lott–Sturm–Villani theory.
 
 ## Distances & couplings
 

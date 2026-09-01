@@ -13,6 +13,7 @@ distilled_from:
   - "[[2018-alvarez-melis-gromov-wasserstein-alignment]]"
   - "[[2019-peyre-computational-optimal-transport]]"
   - "[[2023-korotin-neural-optimal-transport]]"
+  - "[[2009-lott-ricci-via-optimal-transport]]"
 ---
 
 # Monge and Kantorovich formulations of OT
@@ -37,6 +38,9 @@ map as their gradient). Knowing the primal/dual pair explains why methods look s
   extends the dual via a \(C\)-transform over conditional measures, enabling stochastic plans
   ([[2023-korotin-neural-optimal-transport]]).
 - The monograph [[2019-peyre-computational-optimal-transport]] is the reference treatment.
+- On a length space, Kantorovich-optimal couplings **displace along geodesics** and yield
+  Wasserstein geodesics in \(P_2(X)\); Lott–Villani take convexity along those paths as the
+  definition of lower Ricci bounds ([[2009-lott-ricci-via-optimal-transport]]).
 
 ## Related
 
@@ -44,4 +48,5 @@ map as their gradient). Knowing the primal/dual pair explains why methods look s
 - applies [[2023-bunne-cellot-neural-ot]] — parameterizes the dual potentials to recover a Monge map
 - applies [[2023-korotin-neural-optimal-transport]] — maximin dual for strong/weak costs → stochastic maps
 - background-for [[2018-alvarez-melis-gromov-wasserstein-alignment]] — GW builds on the coupling polytope
+- applies [[2009-lott-ricci-via-optimal-transport]] — Wasserstein geodesics from optimal couplings are the convexity paths for synthetic Ricci
 - extends [[balanced-vs-unbalanced-ot]] — unbalanced OT relaxes the Kantorovich marginal constraints
