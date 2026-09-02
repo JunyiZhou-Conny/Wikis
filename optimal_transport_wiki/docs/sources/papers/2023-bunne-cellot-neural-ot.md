@@ -64,5 +64,6 @@ cells and patients.
 - background-for [[wasserstein-distance]] — the W₂ objective whose dual it optimizes
 - benchmarks [[2019-yang-scalable-unbalanced-ot-gans]] — sibling neural-OT approach; motivates unbalanced extensions for growth/death
 - extends [[2013-cuturi-sinkhorn-distances]] — cites entropic OT as the fast discrete solver it replaces with a neural dual
+- benchmarks [[2024-kassraie-progressive-entropic-ot]] — ProgOT reuses 4i perturbation data and beats ICNN map estimators of this lineage
 - [[Sources MOC]]
 - [[Optimal Transport MOC]]

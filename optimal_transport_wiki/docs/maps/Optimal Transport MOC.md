@@ -20,6 +20,7 @@ Topic index for optimal transport: from Monge/Kantorovich foundations to neural 
 
 - [[2013-cuturi-sinkhorn-distances]] — entropic regularization + Sinkhorn scaling (NeurIPS 2013). Tier A. The computational root of modern OT.
 - [[2019-peyre-computational-optimal-transport]] — the standard computational-OT monograph (Peyré & Cuturi). Tier A.
+- [[2024-kassraie-progressive-entropic-ot]] — ProgOT: Sinkhorn as a subroutine along McCann interpolants; couplings *and* consistent maps (NeurIPS 2024). Tier A.
 
 ## Distances & couplings
 
@@ -29,6 +30,7 @@ Topic index for optimal transport: from Monge/Kantorovich foundations to neural 
 
 - [[2023-korotin-neural-optimal-transport]] — Neural OT: maximin dual solver for strong/weak costs and stochastic plans (ICLR 2023 spotlight). Tier A.
 - [[2023-bunne-cellot-neural-ot]] — CellOT: neural OT via input-convex nets for single-cell perturbations (Nature Methods 2023). Tier A.
+- [[2024-kassraie-progressive-entropic-ot]] — ProgOT as a *non-neural* large-scale map estimator; outperforms ICNN / Monge-gap baselines on sci-Plex. Tier A.
 - [[2019-yang-scalable-unbalanced-ot-gans]] — unbalanced OT via a GAN-style transport map + scaling factor (ICLR 2019). Tier A.
 
 ## Unbalanced OT (mass creation / destruction)

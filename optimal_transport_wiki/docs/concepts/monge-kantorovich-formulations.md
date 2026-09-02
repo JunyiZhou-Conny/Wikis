@@ -13,6 +13,7 @@ distilled_from:
   - "[[2018-alvarez-melis-gromov-wasserstein-alignment]]"
   - "[[2019-peyre-computational-optimal-transport]]"
   - "[[2023-korotin-neural-optimal-transport]]"
+  - "[[2024-kassraie-progressive-entropic-ot]]"
 ---
 
 # Monge and Kantorovich formulations of OT
@@ -37,6 +38,8 @@ map as their gradient). Knowing the primal/dual pair explains why methods look s
   extends the dual via a \(C\)-transform over conditional measures, enabling stochastic plans
   ([[2023-korotin-neural-optimal-transport]]).
 - The monograph [[2019-peyre-computational-optimal-transport]] is the reference treatment.
+- **ProgOT** returns both objects from one progressive EOT run: a Kantorovich coupling (last-step
+  Sinkhorn plan) and a composed Monge-map estimator ([[2024-kassraie-progressive-entropic-ot]]).
 
 ## Related
 
@@ -45,3 +48,4 @@ map as their gradient). Knowing the primal/dual pair explains why methods look s
 - applies [[2023-korotin-neural-optimal-transport]] — maximin dual for strong/weak costs → stochastic maps
 - background-for [[2018-alvarez-melis-gromov-wasserstein-alignment]] — GW builds on the coupling polytope
 - extends [[balanced-vs-unbalanced-ot]] — unbalanced OT relaxes the Kantorovich marginal constraints
+- applies [[2024-kassraie-progressive-entropic-ot]] — one EOT path yields a coupling *and* a map
