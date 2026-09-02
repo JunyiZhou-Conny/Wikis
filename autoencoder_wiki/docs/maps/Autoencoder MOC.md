@@ -15,6 +15,14 @@ Single-cell VAE / autoencoder topic index.
 - [[2006-hinton-deep-autoencoder]] — the original **deep autoencoder** (encoder/decoder/bottleneck, beats PCA). Tier A. Root of the general-AE thread.
 - [[2013-kingma-vae]] — the original **VAE** (reparameterization trick, ELBO). Tier A. Root of the VAE thread below.
 
+### Disentangled inferred prior (2026-09-02)
+
+*Match moments of \(q(z)\) to a factorized prior instead of up-weighting the per-example KL:*
+
+- [[2018-kumar-dip-vae]] — **DIP-VAE**: inferred-prior moment matching; DIP-I / DIP-II; SAP metric (ICLR 2018). Tier A.
+
+Concept: [[inferred-prior-moment-matching]] — covariance match of the aggregate posterior to \(\mathcal{N}(0,I)\)
+
 ### Perturbation prediction stack (refs 12–14)
 
 - [[2018-lopez-scvi]] — scVI, foundational scRNA **VAE** (Lopez et al. 2018)
@@ -68,6 +76,7 @@ Concepts: [[choosing-latent-dimension]] · [[linear-autoencoder-pca-equivalence]
 - [[latent-arithmetic-vs-global-shift]]
 - [[sparse-autoencoder-dictionary-learning]]
 - [[monosemantic-features-vs-polysemantic-neurons]]
+- [[inferred-prior-moment-matching]]
 
 ### Sparse autoencoders & monosemantic features (2026-07-10)
 
