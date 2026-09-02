@@ -12,6 +12,7 @@ distilled_from:
   - "[[2025-saha-ard-vae]]"
   - "[[2022-bonheme-fondue]]"
   - "[[2026-ritschel-vae-knowledge-compression]]"
+  - "[[2018-kumar-dip-vae]]"
 ---
 
 # Passive latent dimensions & posterior collapse
@@ -37,6 +38,8 @@ data, not the model).
     passive variables appear — visible after only a few training steps ([[2022-bonheme-fondue]]).
   - Track **per-dimension KL** to count active dimensions; ELBO alone stays flat and hides it
     ([[2026-ritschel-vae-knowledge-compression]]).
+  - DIP-VAE-II matches \(\mathrm{Cov}\,q(z)\) to \(I\) without pinning every \(\mathrm{Var}(\mu_i)\) to 1, so surplus
+    axes can stay near the prior instead of splitting a factor ([[2018-kumar-dip-vae]]).
 - **Stability plateau:** given 8/20/50 dims, a VAE can converge to the *same* handful of active
   dims — over-provisioned models are near-equivalent ([[2026-ritschel-vae-knowledge-compression]]).
 - **Caveat for scRNA:** don't equate "low variance / near-passive" with "useless" — such axes can
@@ -50,3 +53,4 @@ data, not the model).
 - background-for [[choosing-latent-dimension]] — passive-dimension signals as a way to pick/verify latent size
 - contrasts [[intrinsic-dimension-latent-sizing]] — model-side collapse vs data-side degrees of freedom
 - contrasts [[monosemantic-features-vs-polysemantic-neurons]] — collapsed unused VAE axes vs mixed-but-active polysemantic neurons
+- applies [[2018-kumar-dip-vae]] — DIP-II is the inferred-prior regularizer that *keeps* unused axes passive; DIP-I fights collapse by forcing \(\mathrm{Var}(\mu_i)\approx 1\)
