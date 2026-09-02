@@ -51,5 +51,6 @@ Sinkhorn algorithm, Wasserstein barycenters, Gromov-Wasserstein, and extensions 
 - background-for [[monge-kantorovich-formulations]] — textbook treatment of primal/dual OT
 - background-for [[gromov-wasserstein-distance]] — surveys GW among OT extensions
 - background-for [[balanced-vs-unbalanced-ot]] — situates unbalanced OT within computational OT
+- background-for [[2024-kassraie-progressive-entropic-ot]] — ProgOT is a 2024 EOT solver in the computational-OT lineage this monograph set
 - [[Sources MOC]]
 - [[Optimal Transport MOC]]

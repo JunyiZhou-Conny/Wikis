@@ -44,3 +44,4 @@ generative modeling, unpaired translation, and single-cell perturbation predicti
 - applies [[2019-yang-scalable-unbalanced-ot-gans]] — GAN-style neural solver, extended to unbalanced OT
 - introduces [[2023-korotin-neural-optimal-transport]] — maximin neural solver for strong/weak OT plans
 - extends [[monge-kantorovich-formulations]] — a neural parameterization of the OT dual
+- contrasts [[2024-kassraie-progressive-entropic-ot]] — non-neural progressive entropic maps beat ICNN / Monge-gap nets on sci-Plex

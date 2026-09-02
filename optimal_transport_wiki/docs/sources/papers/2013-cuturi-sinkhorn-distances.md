@@ -55,5 +55,6 @@ solvers and trivially GPU-parallel.
 - applies [[monge-kantorovich-formulations]] — regularizes the Kantorovich primal
 - background-for [[2019-peyre-computational-optimal-transport]] — the algorithmic core that monograph systematizes
 - benchmarks [[2018-alvarez-melis-gromov-wasserstein-alignment]] — used there as the inner solver for GW
+- background-for [[2024-kassraie-progressive-entropic-ot]] — ProgOT calls Sinkhorn as a subroutine along a McCann path
 - [[Sources MOC]]
 - [[Optimal Transport MOC]]
