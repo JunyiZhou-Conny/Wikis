@@ -40,7 +40,8 @@ contribution. The **Wasserstein-Fisher-Rao** (WFR) metric is a distinguished mem
 - Dynamic and static formulations are **equivalent convex problems**; each is preferable for
   different tasks (geodesics vs couplings).
 - Recovers the **Wasserstein-Fisher-Rao / Hellinger-Kantorovich** metric, unifying independent
-  constructions (Chizat et al.; Kondratyev et al.; Liero et al.).
+  constructions (Chizat et al.; Kondratyev et al. [[2016-kondratyev-ot-distance-radon-measures]];
+  Liero et al.).
 
 ## Methodology
 
@@ -50,6 +51,7 @@ contribution. The **Wasserstein-Fisher-Rao** (WFR) metric is a distinguished mem
 
 - introduces [[balanced-vs-unbalanced-ot]] — defines the unbalanced problem via marginal relaxation
 - introduces [[wasserstein-fisher-rao-metric]] — defines this distinguished metric as a special member
+- extends [[2016-kondratyev-ot-distance-radon-measures]] — adds the static Kantorovich formulation to that concurrent dynamic WFR construction
 - extends [[monge-kantorovich-formulations]] — generalizes the Kantorovich coupling to unequal mass
 - background-for [[2018-chizat-scaling-algorithms-unbalanced]] — the theory its scaling algorithms solve
 - background-for [[2019-sejourne-unbalanced-sinkhorn-divergences]] — formal basis for unbalanced Sinkhorn divergences
