@@ -33,6 +33,7 @@ Topic index for optimal transport: from Monge/Kantorovich foundations to neural 
 
 ## Unbalanced OT (mass creation / destruction)
 
+- [[2016-kondratyev-ot-distance-radon-measures]] — dynamic WFR / Hellinger–Kantorovich metric on unequal-mass Radon measures (Advances in Differential Equations 2016). Tier A. One of the three independent introductions.
 - [[2018-chizat-unbalanced-ot-formulations]] — dynamic & Kantorovich formulations for arbitrary positive measures (J. Functional Analysis 2018). Tier A. Theory root.
 - [[2018-chizat-scaling-algorithms-unbalanced]] — Sinkhorn-type scaling algorithms for unbalanced OT (Mathematics of Computation 2018). Tier A.
 - [[2019-sejourne-unbalanced-sinkhorn-divergences]] — debiased Sinkhorn divergences for the unbalanced setting. **Tier C (preprint)**.

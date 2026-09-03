@@ -8,6 +8,7 @@ tags:
   - domain/math
   - topic/unbalanced-ot
 distilled_from:
+  - "[[2016-kondratyev-ot-distance-radon-measures]]"
   - "[[2018-chizat-unbalanced-ot-formulations]]"
   - "[[2018-chizat-scaling-algorithms-unbalanced]]"
   - "[[2019-sejourne-unbalanced-sinkhorn-divergences]]"
@@ -32,7 +33,8 @@ robust to outliers/noise than balanced OT.
 - **Mechanism:** replace the hard constraints γ1 = μ, γᵀ1 = ν with soft **divergence penalties**
   (KL / Fisher-Rao / TV) on the marginals ([[2018-chizat-unbalanced-ot-formulations]]).
 - **Distinguished metric:** Wasserstein-Fisher-Rao / Hellinger-Kantorovich interpolates transport
-  and growth ([[2018-chizat-unbalanced-ot-formulations]]).
+  and growth ([[2016-kondratyev-ot-distance-radon-measures]],
+  [[2018-chizat-unbalanced-ot-formulations]]).
 - **Algorithms:** Sinkhorn-style diagonal scaling against the soft penalties
   ([[2018-chizat-scaling-algorithms-unbalanced]]); debiased **unbalanced Sinkhorn divergences** as
   ML losses ([[2019-sejourne-unbalanced-sinkhorn-divergences]]).
@@ -42,6 +44,7 @@ robust to outliers/noise than balanced OT.
 
 ## Related
 
+- introduces [[2016-kondratyev-ot-distance-radon-measures]] — dynamic unequal-mass metric via a reaction term \(\rho u\) in the continuity equation
 - introduces [[2018-chizat-unbalanced-ot-formulations]] — dynamic & Kantorovich definitions of unbalanced OT
 - extends [[2018-chizat-scaling-algorithms-unbalanced]] — Sinkhorn scaling for the unbalanced problem
 - applies [[2019-yang-scalable-unbalanced-ot-gans]] — neural map + scaling factor for mass change

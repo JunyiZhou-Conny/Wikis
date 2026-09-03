@@ -8,6 +8,7 @@ tags:
   - domain/math
   - topic/unbalanced-ot
 distilled_from:
+  - "[[2016-kondratyev-ot-distance-radon-measures]]"
   - "[[2018-chizat-unbalanced-ot-formulations]]"
   - "[[2018-chizat-scaling-algorithms-unbalanced]]"
 ---
@@ -33,12 +34,16 @@ when supports or masses differ.
   create and destroy mass ([[2018-chizat-unbalanced-ot-formulations]]).
 - **Unifies independent constructions:** the same metric was introduced concurrently as
   Wasserstein-Fisher-Rao and as Hellinger-Kantorovich (Chizat et al.; Kondratyev et al.; Liero et
-  al.) ([[2018-chizat-unbalanced-ot-formulations]]).
+  al.). Kondratyev–Monsaingeon–Vorotnikov give the dynamic (modified Benamou–Brenier) construction
+  on \(\mathcal{M}^+(\mathbb{R}^d)\) ([[2016-kondratyev-ot-distance-radon-measures]]); Chizat et al.
+  add the equivalent static Kantorovich formulation
+  ([[2018-chizat-unbalanced-ot-formulations]]).
 - **Computation:** falls inside the generic unbalanced problem class solved by Sinkhorn-type
   diagonal-scaling iterations ([[2018-chizat-scaling-algorithms-unbalanced]]).
 
 ## Related
 
+- introduces [[2016-kondratyev-ot-distance-radon-measures]] — dynamic WFR construction via non-conservative continuity equations and a modified Benamou–Brenier formula
 - introduces [[2018-chizat-unbalanced-ot-formulations]] — defines WFR / Hellinger-Kantorovich as the distinguished member, via equivalent dynamic and static formulations
 - applies [[2018-chizat-scaling-algorithms-unbalanced]] — its scaling iterations compute WFR-type unbalanced transport
 - applies [[balanced-vs-unbalanced-ot]] — WFR is the canonical metric realizing the unbalanced (mass-changing) regime
