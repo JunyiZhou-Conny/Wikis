@@ -61,5 +61,7 @@ reconstruction and downstream visualization/classification.
 - background-for [[2023-bricken-towards-monosemanticity]] — SAE reuses AE reconstruction but targets overcomplete sparse features, not a compressive bottleneck
 - background-for [[sparse-autoencoder-dictionary-learning]] — the reconstructive AE skeleton SAEs inherit and invert (expand + sparsify)
 - background-for [[monosemantic-features-vs-polysemantic-neurons]] — useful codes ≠ monosemantic neuron axes
+- background-for [[2015-germain-made]] — MADE keeps this encoder/decoder pass but masks weights so reconstruction is a normalized joint
+- background-for [[masked-autoregressive-density-estimation]] — the unmasked AE loss this concept starts from (not a proper density)
 - [[Sources MOC]]
 - [[Autoencoder MOC]]
