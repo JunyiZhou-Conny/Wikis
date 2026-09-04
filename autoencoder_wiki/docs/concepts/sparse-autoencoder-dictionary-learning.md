@@ -11,6 +11,7 @@ tags:
 distilled_from:
   - "[[2023-bricken-towards-monosemanticity]]"
   - "[[2006-hinton-deep-autoencoder]]"
+  - "[[2015-germain-made]]"
 ---
 
 # Sparse autoencoder as weak dictionary learning
@@ -44,3 +45,5 @@ interpretability of language-model MLPs ([[2023-bricken-towards-monosemanticity]
 - extends [[2006-hinton-deep-autoencoder]] — same reconstructive AE skeleton, opposite capacity regime (overcomplete + sparse vs bottleneck)
 - background-for [[monosemantic-features-vs-polysemantic-neurons]] — the tool used to obtain monosemantic units
 - contrasts [[linear-autoencoder-pca-equivalence]] — ordered PCA/LAE axes vs overcomplete sparse dictionary atoms
+- contrasts [[2015-germain-made]] — L1 / overcomplete features vs binary masks that make reconstruction a normalized joint
+- contrasts [[masked-autoregressive-density-estimation]] — sparsity-for-interpretability vs masking-for-likelihood

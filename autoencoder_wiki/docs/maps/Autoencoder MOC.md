@@ -14,6 +14,13 @@ Single-cell VAE / autoencoder topic index.
 
 - [[2006-hinton-deep-autoencoder]] — the original **deep autoencoder** (encoder/decoder/bottleneck, beats PCA). Tier A. Root of the general-AE thread.
 - [[2013-kingma-vae]] — the original **VAE** (reparameterization trick, ELBO). Tier A. Root of the VAE thread below.
+- [[2015-germain-made]] — **MADE**: mask an autoencoder so one forward pass is a normalized autoregressive density (ICML 2015). Tier A. Root of the masked / flow-conditioner thread.
+
+### Autoregressive / density autoencoders
+
+- [[2015-germain-made]] — MADE (Germain et al. 2015). Exact test NLL in one masked AE pass; later IAF/MAF conditioners reuse the same block.
+
+Concept: [[masked-autoregressive-density-estimation]] — binary masks from per-unit connectivity integers.
 
 ### Perturbation prediction stack (refs 12–14)
 
@@ -68,6 +75,7 @@ Concepts: [[choosing-latent-dimension]] · [[linear-autoencoder-pca-equivalence]
 - [[latent-arithmetic-vs-global-shift]]
 - [[sparse-autoencoder-dictionary-learning]]
 - [[monosemantic-features-vs-polysemantic-neurons]]
+- [[masked-autoregressive-density-estimation]]
 
 ### Sparse autoencoders & monosemantic features (2026-07-10)
 
