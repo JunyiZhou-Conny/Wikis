@@ -68,6 +68,7 @@ Concepts: [[choosing-latent-dimension]] · [[linear-autoencoder-pca-equivalence]
 - [[latent-arithmetic-vs-global-shift]]
 - [[sparse-autoencoder-dictionary-learning]]
 - [[monosemantic-features-vs-polysemantic-neurons]]
+- [[discriminative-latent-structure]]
 
 ### Sparse autoencoders & monosemantic features (2026-07-10)
 
@@ -77,11 +78,33 @@ Concepts: [[choosing-latent-dimension]] · [[linear-autoencoder-pca-equivalence]
 
 Concepts: [[sparse-autoencoder-dictionary-learning]] · [[monosemantic-features-vs-polysemantic-neurons]]
 
+### Image AEs / latent diffusion (2026-09-05)
+
+*Planned “applications beyond scRNA” thread — reconstructive AEs as spatial / 1D tokenizers, and
+how diffusion generators use those codes:*
+
+- [[2025-chen-maetok]] — MAETok: plain 1D AE + MAE mask modeling / HOG·DINO·SigLIP aux
+  decoders; 128 tokens, no KL; claims fewer GMM modes beat variational form (ICML 2025 Spotlight).
+  Tier A.
+- [[2026-yang-ldetok]] — l-DeTok: train the tokenizer as a latent denoising AE (interpolative
+  noise + optional masking) so codes match downstream generation (ICLR 2026). Grey until that
+  PR merges.
+- [[2025-yu-repa]] — REPA: distill DINOv2/MAE/CLIP into early DiT/SiT blocks; SD-VAE unchanged
+  (ICLR 2025 Oral). Grey until that PR merges.
+- [[2026-zheng-representation-autoencoders]] — RAE: *replace* the VAE with frozen DINO/SigLIP/MAE
+  + trained decoder (ICLR 2026). Grey until that PR merges.
+- [[2025-chen-dc-ae]] — DC-AE: residual space-to-channel shortcuts push spatial compression to
+  f64–f128 (ICLR 2025). Grey until that PR merges.
+- [[2025-kouzelis-eq-vae]] — EQ-VAE: implicit scale/rotation equivariance on SD-VAE / VQ-GAN
+  latents (ICML 2025). Grey until that PR merges.
+
+Concepts: [[discriminative-latent-structure]] · [[choosing-latent-dimension]]
+
 ## General topics (planned)
 
 - Vanilla autoencoder (encoder / decoder / bottleneck)
 - Denoising autoencoders (sparse AE thread started above)
-- Applications beyond scRNA
+- Applications beyond scRNA (image / latent-diffusion AE thread started above)
 
 ## All concepts
 
