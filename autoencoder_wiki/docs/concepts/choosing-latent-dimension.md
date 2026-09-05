@@ -14,6 +14,7 @@ distilled_from:
   - "[[2026-zhan-pcae-ordered-latent]]"
   - "[[2020-raimundo-dr-parameter-tuning]]"
   - "[[2022-bonheme-fondue]]"
+  - "[[2025-chen-maetok]]"
 ---
 
 # Choosing the latent dimension of an autoencoder / VAE
@@ -56,3 +57,4 @@ A common intuition: run PCA, count PCs for ~95% variance, use that as the latent
 - contrasts [[2025-saha-ard-vae]] — learn/prune relevant dims instead of a fixed rule
 - background-for [[intrinsic-dimension-latent-sizing]] — intrinsic dimension as the underlying target
 - extends [[hyperparameter-sensitivity-vae-scrna]] — the vault's existing "sweep, don't default" note
+- applies [[2025-chen-maetok]] — image-tokenizer compression is *token count* (128 1D codes vs 256/1024 spatial tokens), not VAE-axis count
