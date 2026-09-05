@@ -10,6 +10,7 @@ tags:
 distilled_from:
   - "[[2018-chizat-unbalanced-ot-formulations]]"
   - "[[2018-chizat-scaling-algorithms-unbalanced]]"
+  - "[[2001-otto-geometry-porous-medium]]"
 ---
 
 # Wasserstein-Fisher-Rao metric
@@ -43,3 +44,4 @@ when supports or masses differ.
 - applies [[2018-chizat-scaling-algorithms-unbalanced]] — its scaling iterations compute WFR-type unbalanced transport
 - applies [[balanced-vs-unbalanced-ot]] — WFR is the canonical metric realizing the unbalanced (mass-changing) regime
 - extends [[wasserstein-distance]] — generalizes W₂ with a Fisher-Rao growth term for unequal mass
+- extends [[2001-otto-geometry-porous-medium]] — WFR adds a vertical (mass-creation) term to Otto's mass-preserving \(W_2\) geometry

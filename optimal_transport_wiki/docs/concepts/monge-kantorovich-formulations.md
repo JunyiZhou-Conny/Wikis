@@ -13,6 +13,7 @@ distilled_from:
   - "[[2018-alvarez-melis-gromov-wasserstein-alignment]]"
   - "[[2019-peyre-computational-optimal-transport]]"
   - "[[2023-korotin-neural-optimal-transport]]"
+  - "[[2001-otto-geometry-porous-medium]]"
 ---
 
 # Monge and Kantorovich formulations of OT
@@ -37,6 +38,9 @@ map as their gradient). Knowing the primal/dual pair explains why methods look s
   extends the dual via a \(C\)-transform over conditional measures, enabling stochastic plans
   ([[2023-korotin-neural-optimal-transport]]).
 - The monograph [[2019-peyre-computational-optimal-transport]] is the reference treatment.
+- Otto identifies Wasserstein geodesics with Monge maps (relaxed to Kantorovich plans) and uses
+  Brenier's \(\nabla\psi\) characterization to justify the relaxation
+  ([[2001-otto-geometry-porous-medium]]).
 
 ## Related
 
@@ -45,3 +49,4 @@ map as their gradient). Knowing the primal/dual pair explains why methods look s
 - applies [[2023-korotin-neural-optimal-transport]] — maximin dual for strong/weak costs → stochastic maps
 - background-for [[2018-alvarez-melis-gromov-wasserstein-alignment]] — GW builds on the coupling polytope
 - extends [[balanced-vs-unbalanced-ot]] — unbalanced OT relaxes the Kantorovich marginal constraints
+- applies [[2001-otto-geometry-porous-medium]] — Otto's induced distance is the quadratic Kantorovich problem; geodesics are Monge maps
