@@ -20,6 +20,7 @@ Topic index for optimal transport: from Monge/Kantorovich foundations to neural 
 
 - [[2013-cuturi-sinkhorn-distances]] — entropic regularization + Sinkhorn scaling (NeurIPS 2013). Tier A. The computational root of modern OT.
 - [[2019-peyre-computational-optimal-transport]] — the standard computational-OT monograph (Peyré & Cuturi). Tier A.
+- [[2001-otto-geometry-porous-medium]] — Otto calculus: \(W_2\) as a Riemannian distance on densities; PME as its gradient flow (Comm. PDE 2001). Tier A. Canonical geometry of Wasserstein space.
 
 ## Distances & couplings
 
