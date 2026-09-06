@@ -33,3 +33,4 @@ Plain MSE autoencoders treat expression as Gaussian — a poor match for sparse 
 - [[probabilistic-vae-vs-count-autoencoder]]
 - [[2018-lopez-scvi]]
 - [[2021-xu-scanvi]]
+- contrasts [[2017-papamakarios-maf]] — MAF reports exact test NLL of a change-of-variables density, not an ELBO
