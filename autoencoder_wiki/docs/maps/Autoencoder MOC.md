@@ -14,6 +14,15 @@ Single-cell VAE / autoencoder topic index.
 
 - [[2006-hinton-deep-autoencoder]] — the original **deep autoencoder** (encoder/decoder/bottleneck, beats PCA). Tier A. Root of the general-AE thread.
 - [[2013-kingma-vae]] — the original **VAE** (reparameterization trick, ELBO). Tier A. Root of the VAE thread below.
+- [[2017-papamakarios-maf]] — **MAF**: stack MADE-Gaussian layers into a one-pass-to-evaluate normalizing flow (NIPS 2017). Tier A.
+
+### Autoregressive / density autoencoders
+
+- [[2017-papamakarios-maf]] — MAF (Papamakarios, Pavlakou & Murray 2017). Exact test NLL by stacking masked AE flow layers; dual of IAF, generalization of Real NVP.
+- [[2015-germain-made]] — MADE, the per-layer conditioner (grey until that daily-paper lands).
+- [[2016-kingma-iaf]] — IAF, the sampling-side dual (grey until that daily-paper lands).
+
+Concept: [[masked-autoregressive-flow]] — stacked MADE-Gaussian maps as a normalizing flow for density estimation.
 
 ### Perturbation prediction stack (refs 12–14)
 
@@ -68,6 +77,7 @@ Concepts: [[choosing-latent-dimension]] · [[linear-autoencoder-pca-equivalence]
 - [[latent-arithmetic-vs-global-shift]]
 - [[sparse-autoencoder-dictionary-learning]]
 - [[monosemantic-features-vs-polysemantic-neurons]]
+- [[masked-autoregressive-flow]]
 
 ### Sparse autoencoders & monosemantic features (2026-07-10)
 
