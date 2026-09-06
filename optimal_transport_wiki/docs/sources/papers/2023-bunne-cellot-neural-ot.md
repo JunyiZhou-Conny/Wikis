@@ -64,5 +64,6 @@ cells and patients.
 - background-for [[wasserstein-distance]] — the W₂ objective whose dual it optimizes
 - benchmarks [[2019-yang-scalable-unbalanced-ot-gans]] — sibling neural-OT approach; motivates unbalanced extensions for growth/death
 - extends [[2013-cuturi-sinkhorn-distances]] — cites entropic OT as the fast discrete solver it replaces with a neural dual
+- background-for [[2026-buzun-hota-hamiltonian-ot-advection]] — static ICNN Monge map vs HOTA's time-dependent HJB dual
 - [[Sources MOC]]
 - [[Optimal Transport MOC]]
