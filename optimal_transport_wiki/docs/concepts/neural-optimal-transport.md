@@ -12,6 +12,7 @@ distilled_from:
   - "[[2023-bunne-cellot-neural-ot]]"
   - "[[2019-yang-scalable-unbalanced-ot-gans]]"
   - "[[2023-korotin-neural-optimal-transport]]"
+  - "[[2026-buzun-hota-hamiltonian-ot-advection]]"
 ---
 
 # Neural optimal transport
@@ -35,6 +36,9 @@ generative modeling, unpaired translation, and single-cell perturbation predicti
   factor) with GAN-style or dual-maximin updates ([[2019-yang-scalable-unbalanced-ot-gans]],
   [[2023-korotin-neural-optimal-transport]]). Korotin et al. cover **weak** costs and stochastic
   plans \(T(x,z)\), recovering deterministic strong-cost maps as a special case.
+- **HJB / dynamical dual:** parameterize a time-dependent value function that is simultaneously the
+  Kantorovich potential and the optimal-control Hamiltonian; the drift is \(-\nabla s\)
+  ([[2026-buzun-hota-hamiltonian-ot-advection]]).
 - Both rest on OT **duality** ([[monge-kantorovich-formulations]]); stability comes from
   architectural inductive biases (convexity constraints) or saddle-point training schedules.
 
@@ -43,4 +47,5 @@ generative modeling, unpaired translation, and single-cell perturbation predicti
 - introduces [[2023-bunne-cellot-neural-ot]] — ICNN dual potentials → Monge map
 - applies [[2019-yang-scalable-unbalanced-ot-gans]] — GAN-style neural solver, extended to unbalanced OT
 - introduces [[2023-korotin-neural-optimal-transport]] — maximin neural solver for strong/weak OT plans
+- applies [[2026-buzun-hota-hamiltonian-ot-advection]] — neural HJB value = Kantorovich potential for dynamical OT
 - extends [[monge-kantorovich-formulations]] — a neural parameterization of the OT dual

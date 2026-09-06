@@ -12,6 +12,7 @@ distilled_from:
   - "[[2023-bunne-cellot-neural-ot]]"
   - "[[2019-peyre-computational-optimal-transport]]"
   - "[[2023-korotin-neural-optimal-transport]]"
+  - "[[2026-buzun-hota-hamiltonian-ot-advection]]"
 ---
 
 # Wasserstein distance
@@ -28,7 +29,9 @@ as a loss/geometry in generative modeling, alignment, and single-cell trajectory
 ## Details
 
 - W₂ (squared-Euclidean cost) is the case used by most ML work, including neural OT
-  ([[2023-bunne-cellot-neural-ot]], [[2023-korotin-neural-optimal-transport]]).
+  ([[2023-bunne-cellot-neural-ot]], [[2023-korotin-neural-optimal-transport]]). HOTA reports
+  terminal matching as \(W_2(T_\#\alpha,\beta)\) while the *path* cost can add a state potential
+  \(U\) on top of kinetic energy ([[2026-buzun-hota-hamiltonian-ot-advection]]).
 - Computing it exactly is an LP; entropic regularization gives the fast **Sinkhorn distance**
   surrogate ([[2013-cuturi-sinkhorn-distances]]).
 - Full definitions, metric properties, and geodesics: [[2019-peyre-computational-optimal-transport]].
@@ -38,5 +41,6 @@ as a loss/geometry in generative modeling, alignment, and single-cell trajectory
 - background-for [[2013-cuturi-sinkhorn-distances]] — the smoothed, fast approximation
 - applies [[2023-bunne-cellot-neural-ot]] — optimizes the W₂ dual with neural potentials
 - applies [[2023-korotin-neural-optimal-transport]] — learns W₂ / γ-weak quadratic maps and plans
+- applies [[2026-buzun-hota-hamiltonian-ot-advection]] — feasibility metric is \(W_2\); path cost is kinetic \(+\,U\)
 - introduces [[2019-peyre-computational-optimal-transport]] — reference definitions and properties
 - extends [[monge-kantorovich-formulations]] — the distance is the optimal value of those problems
